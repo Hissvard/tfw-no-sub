@@ -1,0 +1,190 @@
+import { buildGameSearch, buildSearch, readParams, roundOffset } from './url.js';
+import { openGameView, showGameList } from './catalog.js';
+import { createPlayer, loadYouTubeApi } from './youtube.js';
+import { SyncEngine, SyncStatus } from './sync.js';
+import { Timeline } from './timeline.js';
+import { describePlayerError, LandingView, PlayerView } from './ui.js';
+
+const VOLUME_KEY = 'tfwnosub.volume';
+const DEFAULT_VOLUME = 80;
+const EDIT_HASH = '#edit';
+const APP_NAME = 'TfwNoSub';
+
+const params = readParams(location.search);
+const currentView = chooseView(params, location.hash);
+
+// The edit link differs from the share link only by its hash, which doesn't reload the page by itself.
+addEventListener('hashchange', () => {
+    if (chooseView(readParams(location.search), location.hash) !== currentView) {
+        location.reload();
+    }
+});
+
+if (currentView === 'player') {
+    openPlayer(params);
+} else if (currentView === 'game') {
+    openGameView(document.getElementById('game'), params.game);
+} else {
+    openHome(params);
+}
+
+function chooseView({ complete, game, video, audio }, hash) {
+    if (complete && hash !== EDIT_HASH) {
+        return 'player';
+    }
+    if (game && !video && !audio) {
+        return 'game';
+    }
+    return 'home';
+}
+
+function openHome(initial) {
+    const home = document.getElementById('home');
+    showGameList(home);
+    new LandingView(home, {
+        initial,
+        onSubmit: pair => location.assign(buildSearch({
+            ...pair,
+            captionLang: initial.captionLang,
+            debug: initial.debug,
+        })),
+    });
+}
+
+async function openPlayer({ video, audio, offset, captionLang, game, debug }) {
+    const pair = { video, audio, offset, captionLang, game };
+    const titles = { video: '', audio: '' };
+    const shareUrl = () => `${location.origin}${location.pathname}${buildSearch(pair)}`;
+
+    const view = new PlayerView(document.getElementById('player'), {
+        debug,
+        onStart: () => engine.start(),
+        onUnblock: () => engine.unblock(),
+        onResync: () => engine.resync(),
+        onOffset: applyOffset,
+        onNudge: delta => applyOffset(pair.offset + delta),
+        onVolume: level => {
+            engine.changeVolume(level);
+            storeVolume(level);
+        },
+        onCopy: async () => {
+            try {
+                await navigator.clipboard.writeText(shareUrl());
+                view.flashCopied(true);
+            } catch {
+                view.flashCopied(false);
+            }
+        },
+        onShare: () => navigator.share({ title: document.title, url: shareUrl() }).catch(() => {}),
+    });
+
+    const engine = new SyncEngine({
+        offset,
+        onStatus: status => view.showStatus(status),
+        onVolumeTakeover: level => {
+            view.showVolume(level);
+            storeVolume(level);
+        },
+        onTick: debug ? readout => view.showDebug(readout) : undefined,
+    });
+
+    const timeline = new Timeline(document.getElementById('timeline'), {
+        getSnapshot: () => engine.snapshot(),
+        onPreview: preview => view.showOffset(preview),
+        onCommit: applyOffset,
+        onNudge: delta => applyOffset(pair.offset + delta),
+    });
+
+    function applyOffset(next) {
+        pair.offset = roundOffset(next);
+        engine.changeOffset(pair.offset);
+        view.showOffset(pair.offset);
+        view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
+        history.replaceState(null, '', buildSearch({ ...pair, debug }));
+    }
+
+    function fail(message) {
+        engine.stop();
+        view.showFailure(message);
+    }
+
+    function refreshTitles(players) {
+        for (const [role, player] of Object.entries(players)) {
+            titles[role] ||= player?.getVideoData?.().title ?? '';
+        }
+        view.showTitles(titles);
+        timeline.setTitles(titles);
+        document.title = titles.video ? `${titles.video} · ${APP_NAME}` : APP_NAME;
+    }
+
+    if (game) {
+        view.showBackLink(buildGameSearch(game), 'Back to the list');
+    }
+    view.showOffset(offset);
+    view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
+    view.showVolume(readStoredVolume());
+    view.showStatus(SyncStatus.WAITING);
+    timeline.run();
+
+    let YT;
+    try {
+        YT = await loadYouTubeApi();
+    } catch {
+        view.showFailure("The YouTube player didn't load. Check the connection, or a content blocker.");
+        return;
+    }
+
+    const players = {};
+    const commonVars = { playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin };
+
+    [players.video, players.audio] = await Promise.all([
+        createPlayer(YT, 'video-player', {
+            videoId: video,
+            playerVars: { ...commonVars, cc_load_policy: 1, cc_lang_pref: captionLang, hl: captionLang },
+            events: {
+                onStateChange: event => {
+                    engine.handleVideoState(event.data);
+                    refreshTitles(players);
+                },
+                onPlaybackRateChange: event => engine.handleRateChange(event.data),
+                onError: event => fail(describePlayerError('video', event.data)),
+            },
+        }),
+        createPlayer(YT, 'audio-player', {
+            videoId: audio,
+            playerVars: { ...commonVars, controls: 0, disablekb: 1 },
+            events: {
+                onStateChange: event => {
+                    engine.handleAudioState(event.data);
+                    refreshTitles(players);
+                },
+                onError: event => fail(describePlayerError('audio', event.data)),
+            },
+        }),
+    ]);
+
+    players.audio.getIframe().tabIndex = -1;
+    players.audio.getIframe().title = 'Voice source (hidden)';
+    engine.attach(players.video, players.audio);
+    engine.changeVolume(readStoredVolume());
+    refreshTitles(players);
+    view.markReady();
+}
+
+function readStoredVolume() {
+    try {
+        const stored = localStorage.getItem(VOLUME_KEY);
+        const level = Number(stored);
+        return stored !== null && level >= 0 && level <= 100 ? level : DEFAULT_VOLUME;
+    } catch {
+        return DEFAULT_VOLUME;
+    }
+}
+
+function storeVolume(level) {
+    try {
+        localStorage.setItem(VOLUME_KEY, String(level));
+    } catch {
+        // Storage can be unavailable (private mode, blocked cookies); the volume just won't be remembered.
+    }
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TfwNoSub</title>
+    <meta name="description" content="Watch one YouTube video with the sound of another, kept in sync.">
+    <meta name="theme-color" content="#0d0e12">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <p id="announcer" class="visually-hidden" aria-live="polite"></p>
+
+    <header class="topbar">
+        <a class="brand" href="./">tfw<span class="brand__accent">no</span>sub</a>
+        <a class="topbar__link" href="./#pair">Pair two videos</a>
+    </header>
+
+    <main id="home" class="view" hidden>
+        <section class="section section--first" aria-labelledby="games-heading">
+            <h1 id="games-heading" class="section__title">Games</h1>
+            <ul id="games-list" class="game-grid"></ul>
+            <p id="games-empty" class="empty" hidden>No games yet.</p>
+        </section>
+
+        <section id="pair" class="section" aria-labelledby="pair-heading">
+            <h2 id="pair-heading" class="section__title">Pair two videos yourself</h2>
+            <form id="pair-form" class="pair-form" novalidate>
+                <div class="field">
+                    <label class="field__label" for="video-input">Video</label>
+                    <input id="video-input" class="input" name="v" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="YouTube link or video ID" aria-describedby="video-feedback">
+                    <p id="video-feedback" class="field__feedback"></p>
+                </div>
+
+                <button id="swap" class="button button--ghost pair-form__swap" type="button" aria-label="Swap video and voice">Swap <span aria-hidden="true">&#8645;</span></button>
+
+                <div class="field">
+                    <label class="field__label" for="audio-input">Voice</label>
+                    <input id="audio-input" class="input" name="a" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="YouTube link or video ID" aria-describedby="audio-feedback">
+                    <p id="audio-feedback" class="field__feedback"></p>
+                </div>
+
+                <div class="field field--offset">
+                    <label class="field__label" for="offset-input">Offset <span class="field__hint">seconds, optional</span></label>
+                    <input id="offset-input" class="input" name="o" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="offset-feedback">
+                    <p id="offset-feedback" class="field__feedback"></p>
+                </div>
+
+                <button class="button button--accent pair-form__submit" type="submit">Play</button>
+            </form>
+        </section>
+    </main>
+
+    <main id="game" class="view" hidden>
+        <header id="game-hero" class="game-hero">
+            <a class="back" href="./">All games</a>
+            <h1 id="game-name" class="game-hero__name">&#8230;</h1>
+            <p id="game-sources" class="game-hero__sources" hidden>
+                Video from <strong id="picture-channel"></strong>, voice from <strong id="voice-channel"></strong>
+            </p>
+        </header>
+        <p id="game-message" class="empty" hidden></p>
+        <ul id="pair-list" class="video-grid" hidden></ul>
+    </main>
+
+    <main id="player" class="view view--player" hidden>
+        <a id="player-back" class="back" href="./">Home</a>
+        <div class="player-layout">
+            <div class="player-main">
+                <div class="screen">
+                    <div class="screen__frame"><div id="video-player"></div></div>
+                    <button id="gate" class="screen__cover gate" type="button" disabled>
+                        <span class="gate__button">Loading&#8230;</span>
+                    </button>
+                    <button id="unblock" class="unblock" type="button" hidden>The browser held the voice back. Click to play it.</button>
+                    <div id="failure" class="screen__cover failure" hidden>
+                        <p id="failure-text" class="failure__text"></p>
+                        <a class="button button--ghost" href="./" data-edit-link>Change videos</a>
+                    </div>
+                </div>
+                <div class="timeline-strip">
+                    <div class="timeline-strip__labels" aria-hidden="true">
+                        <span class="timeline-strip__label timeline-strip__label--picture">Video</span>
+                        <span class="timeline-strip__label">Voice</span>
+                    </div>
+                    <canvas id="timeline" class="timeline" tabindex="0" role="slider"
+                        aria-label="Offset. Drag the voice track, or use the arrow keys"
+                        aria-valuemin="-3600" aria-valuemax="3600" aria-valuenow="0"></canvas>
+                </div>
+                <div class="player-titles">
+                    <h1 id="video-title" class="player-titles__picture">&#8230;</h1>
+                    <p id="audio-title" class="player-titles__voice">&#8230;</p>
+                </div>
+            </div>
+
+            <aside class="panel" aria-label="Playback controls">
+                <div class="panel__group" role="group" aria-labelledby="offset-label">
+                    <label id="offset-label" class="panel__label" for="offset-value">Voice offset <span class="panel__unit">seconds</span></label>
+                    <div class="nudge">
+                        <button class="button button--small" type="button" data-nudge="-1" aria-label="Offset minus 1 second">&minus;1</button>
+                        <button class="button button--small" type="button" data-nudge="-0.1" aria-label="Offset minus 0.1 seconds">&minus;0.1</button>
+                        <input id="offset-value" class="input nudge__value" type="text" inputmode="decimal" autocomplete="off">
+                        <button class="button button--small" type="button" data-nudge="0.1" aria-label="Offset plus 0.1 seconds">+0.1</button>
+                        <button class="button button--small" type="button" data-nudge="1" aria-label="Offset plus 1 second">+1</button>
+                    </div>
+                </div>
+
+                <div class="panel__group">
+                    <label class="panel__label" for="volume">Voice volume</label>
+                    <input id="volume" class="volume" type="range" min="0" max="100" step="1">
+                </div>
+
+                <div class="panel__actions">
+                    <button id="resync" class="button" type="button">Resync</button>
+                    <button id="copy" class="button" type="button">Copy link</button>
+                    <button id="share" class="button" type="button" hidden>Share</button>
+                    <a class="button button--ghost" href="./" data-edit-link>Change videos</a>
+                </div>
+
+                <dl id="debug" class="debug" hidden>
+                    <dt>video</dt><dd id="debug-video">0.00</dd>
+                    <dt>audio</dt><dd id="debug-audio">0.00</dd>
+                    <dt>drift</dt><dd id="debug-drift">0.000</dd>
+                    <dt>seek bias</dt><dd id="debug-bias">0.000</dd>
+                    <dt>last resync</dt><dd id="debug-reason">none yet</dd>
+                    <dt>status</dt><dd id="debug-status">waiting</dd>
+                </dl>
+            </aside>
+        </div>
+    </main>
+
+    <div id="voice-player" class="voice-player" aria-hidden="true" tabindex="-1">
+        <div id="audio-player"></div>
+    </div>
+</body>
+</html>

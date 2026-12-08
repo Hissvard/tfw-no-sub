@@ -1,0 +1,16 @@
+{
+    "games": [
+        {
+            "slug": "wuthering-waves",
+            "name": "Wuthering Waves",
+            "picture": "@WutheringWaves",
+            "voice": "@wutheringwaves3352",
+            "matching": {
+                "maxPublishGapHours": 48,
+                "maxDurationGapSeconds": 10
+            },
+            "pairs": [],
+            "ignore": []
+        }
+    ]
+}
