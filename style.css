@@ -109,16 +109,6 @@ img {
     color: transparent;
 }
 
-.topbar__link {
-    color: var(--muted);
-    text-decoration: none;
-    font-weight: 700;
-}
-
-.topbar__link:hover {
-    color: var(--text);
-}
-
 .view {
     width: var(--page);
     margin: 0 auto;
