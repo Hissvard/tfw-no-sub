@@ -37,7 +37,8 @@ export async function showGameList(home) {
     }
 
     empty.hidden = games.length > 0;
-    list.replaceChildren(...games.map(renderGameCard));
+    const byName = [...games].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+    list.replaceChildren(...byName.map(renderGameCard));
 }
 
 export async function openGameView(root, slug) {
