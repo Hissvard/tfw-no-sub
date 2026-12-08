@@ -10,6 +10,7 @@ const AUDIO_STALL_GRACE_MS = 500;
 const END_MARGIN_S = 0.1;
 const MAX_SEEK_BIAS_S = 0.5;
 const SEEK_BIAS_LEARNING_RATE = 0.5;
+const CATCH_UP_COOLDOWN_MS = 1500;
 
 export const SyncStatus = Object.freeze({
     WAITING: 'waiting',
@@ -36,6 +37,8 @@ export class SyncEngine {
     #blocked = false;
     #masterState = PlayerState.UNSTARTED;
     #holdingMaster = false;
+    #backgrounded = false;
+    #catchingUp = false;
     #lastSample = null;
     #cooldownUntil = 0;
     #consecutiveResyncs = 0;
@@ -124,6 +127,33 @@ export class SyncEngine {
         };
     }
 
+    /**
+     * Browsers pause muted, video-only playback in hidden tabs (and in covered windows on Windows).
+     * The picture is muted on purpose, so while hidden the voice keeps playing on its own,
+     * and the picture catches up with it when the page is visible again.
+     */
+    handleVisibilityChange(hidden) {
+        if (!this.#video || !this.#started) {
+            return;
+        }
+        if (hidden) {
+            this.#backgrounded = this.#masterState === PlayerState.PLAYING;
+            return;
+        }
+        if (!this.#backgrounded) {
+            return;
+        }
+        this.#backgrounded = false;
+        this.#catchingUp = true;
+        this.#lastResyncReason = 'back to the page';
+        this.#cooldownUntil = performance.now() + CATCH_UP_COOLDOWN_MS;
+
+        if (this.#audio.getPlayerState() === PlayerState.PLAYING) {
+            this.#video.seekTo(Math.max(0, this.#audio.getCurrentTime() - this.#offset), true);
+        }
+        this.#video.playVideo();
+    }
+
     handleVideoState(state) {
         if (!this.#video) {
             return;
@@ -131,11 +161,19 @@ export class SyncEngine {
         this.#masterState = state;
         this.#lastSample = null;
 
+        const ignoredPause = this.#backgrounded && state === PlayerState.PAUSED;
+        const ignoredBuffering = (this.#backgrounded || this.#catchingUp) && state === PlayerState.BUFFERING;
+        if (ignoredPause || ignoredBuffering) {
+            return;
+        }
+
         switch (state) {
             case PlayerState.PLAYING:
                 this.#started = true;
-                if (this.#holdingMaster) {
+                // After a hold or a catch-up the voice is already where it should be: re-seeking it would undo that.
+                if (this.#holdingMaster || this.#catchingUp) {
                     this.#holdingMaster = false;
+                    this.#catchingUp = false;
                     this.#requestAudioPlay();
                     return;
                 }
@@ -190,6 +228,13 @@ export class SyncEngine {
         const audioState = this.#audio.getPlayerState();
 
         this.#onTick({ videoTime, audioTime, drift, seekBias: this.#seekBias, reason: this.#lastResyncReason });
+
+        if (this.#backgrounded) {
+            return;
+        }
+        if (this.#catchingUp && performance.now() >= this.#cooldownUntil) {
+            this.#catchingUp = false;
+        }
 
         if (this.#masterState === PlayerState.PAUSED || this.#masterState === PlayerState.ENDED) {
             if (!this.#holdingMaster && audioState === PlayerState.PLAYING) {

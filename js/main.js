@@ -166,6 +166,7 @@ async function openPlayer({ video, audio, offset, captionLang, game, debug }) {
     players.audio.getIframe().tabIndex = -1;
     players.audio.getIframe().title = 'Voice source (hidden)';
     engine.attach(players.video, players.audio);
+    document.addEventListener('visibilitychange', () => engine.handleVisibilityChange(document.hidden));
     engine.changeVolume(readStoredVolume());
     refreshTitles(players);
     view.markReady();
