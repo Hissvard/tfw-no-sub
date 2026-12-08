@@ -140,7 +140,7 @@ async function openPlayer({ video, audio, offset, captionLang, game, debug }) {
     [players.video, players.audio] = await Promise.all([
         createPlayer(YT, 'video-player', {
             videoId: video,
-            playerVars: { ...commonVars, cc_load_policy: 1, cc_lang_pref: captionLang, hl: captionLang },
+            playerVars: { ...commonVars, cc_lang_pref: captionLang, hl: captionLang },
             events: {
                 onStateChange: event => {
                     engine.handleVideoState(event.data);
