@@ -1,12 +1,47 @@
 {
   "games": [
     {
-      "slug": "wuthering-waves",
+      "slug": "wuwer",
       "name": "Wuthering Waves",
       "pairCount": 671,
       "latest": "2026-12-08T04:00:28Z",
       "cover": "SRfd3lRPFaQ"
+    },
+    {
+      "slug": "nte",
+      "name": "Neverness to Everness",
+      "pairCount": 317,
+      "latest": "2026-12-08T03:00:36Z",
+      "cover": "6_XhFv9cFTo"
+    },
+    {
+      "slug": "honker",
+      "name": "Honkai: Star Rail",
+      "pairCount": 804,
+      "latest": "2026-11-15T04:00:17Z",
+      "cover": "aO9ScbBlito"
+    },
+    {
+      "slug": "zzz",
+      "name": "Zenless Zone Zero",
+      "pairCount": 628,
+      "latest": "2026-12-08T04:00:26Z",
+      "cover": "W90kuxizNCg"
+    },
+    {
+      "slug": "genshin",
+      "name": "Genshin Impact",
+      "pairCount": 2199,
+      "latest": "2026-12-08T10:00:28Z",
+      "cover": "Rlbmlj8yP78"
+    },
+    {
+      "slug": "czn",
+      "name": "Chaos Zero Nightmare",
+      "pairCount": 220,
+      "latest": "2026-12-06T07:23:51Z",
+      "cover": "9kar078OPrs"
     }
   ],
-  "updatedAt": "2026-12-08T14:51:01.119Z"
+  "updatedAt": "2026-12-08T15:30:11.124Z"
 }
