@@ -56,13 +56,12 @@ export function pairVideos(pictureVideos, voiceVideos, { matching = {}, manualPa
     return pairs.sort((a, b) => Date.parse(b.picture.publishedAt) - Date.parse(a.picture.publishedAt));
 }
 
-function toPair(pictureId, voiceId, picture, voice, offset) {
+function toPair(pictureId, voiceId, picture, voice, offset = 0) {
     const pictureVideo = picture.get(pictureId);
     const voiceVideo = voice.get(voiceId);
     return {
         picture: { id: pictureId, ...pictureVideo },
         voice: { id: voiceId, ...voiceVideo },
-        // A longer voice upload usually means a longer intro; a manual offset overrides the guess.
-        offset: offset ?? voiceVideo.duration - pictureVideo.duration,
+        offset,
     };
 }

@@ -23,6 +23,16 @@ export function describePlayerError(role, code) {
     return `The ${ROLE_NAMES[role]} source won't play: ${reason}.`;
 }
 
+/** Returns null when the two lengths match to the second. */
+export function describeLengthGap(videoDuration, audioDuration) {
+    const gap = Math.round(Math.abs(videoDuration - audioDuration));
+    if (gap === 0) {
+        return null;
+    }
+    const seconds = gap === 1 ? '1 second' : `${gap} seconds`;
+    return `The two videos differ in length by ${seconds}. If they're out of sync, adjust the offset.`;
+}
+
 export function formatSignedOffset(offset) {
     const sign = offset > 0 ? '+' : offset < 0 ? '−' : '';
     return `${sign}${Math.abs(offset).toFixed(2)}`;
@@ -147,6 +157,7 @@ export class PlayerView {
             failureText: root.querySelector('#failure-text'),
             debugStatus: root.querySelector('#debug-status'),
             back: root.querySelector('#player-back'),
+            lengthWarning: root.querySelector('#length-warning'),
             videoTitle: root.querySelector('#video-title'),
             audioTitle: root.querySelector('#audio-title'),
             debug: root.querySelector('#debug'),
@@ -235,6 +246,11 @@ export class PlayerView {
         this.#elements.offsetInput.value = label;
         this.#elements.timeline.setAttribute('aria-valuenow', String(offset));
         this.#elements.timeline.setAttribute('aria-valuetext', `${label} seconds`);
+    }
+
+    showLengthWarning(message) {
+        this.#elements.lengthWarning.textContent = message;
+        this.#elements.lengthWarning.hidden = false;
     }
 
     showVolume(level) {

@@ -629,6 +629,16 @@ img {
     font-variant-numeric: tabular-nums;
 }
 
+.panel__warning {
+    margin: 0;
+    padding: 0.55rem 0.7rem;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-small) var(--radius-small) 0;
+    background: rgb(255 210 63 / 0.08);
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
 .volume {
     width: 100%;
     accent-color: var(--accent);

@@ -3,7 +3,7 @@ import { openGameView, showGameList } from './catalog.js';
 import { createPlayer, loadYouTubeApi } from './youtube.js';
 import { SyncEngine, SyncStatus } from './sync.js';
 import { Timeline } from './timeline.js';
-import { describePlayerError, LandingView, PlayerView } from './ui.js';
+import { describeLengthGap, describePlayerError, LandingView, PlayerView } from './ui.js';
 
 const VOLUME_KEY = 'tfwnosub.volume';
 const DEFAULT_VOLUME = 80;
@@ -54,6 +54,7 @@ function openHome(initial) {
 async function openPlayer({ video, audio, offset, captionLang, subtitles, game, debug }) {
     const pair = { video, audio, offset, captionLang, subtitles, game };
     const titles = { video: '', audio: '' };
+    let lengthsChecked = false;
     const shareUrl = () => `${location.origin}${location.pathname}${buildSearch(pair)}`;
 
     const view = new PlayerView(document.getElementById('player'), {
@@ -108,6 +109,23 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
         view.showFailure(message);
     }
 
+    // Durations can read 0 until a player has loaded its video, so this retries on every state change.
+    function checkLengths(players) {
+        if (lengthsChecked) {
+            return;
+        }
+        const videoDuration = players.video?.getDuration?.() ?? 0;
+        const audioDuration = players.audio?.getDuration?.() ?? 0;
+        if (videoDuration <= 0 || audioDuration <= 0) {
+            return;
+        }
+        lengthsChecked = true;
+        const warning = describeLengthGap(videoDuration, audioDuration);
+        if (warning) {
+            view.showLengthWarning(warning);
+        }
+    }
+
     function refreshTitles(players) {
         for (const [role, player] of Object.entries(players)) {
             titles[role] ||= player?.getVideoData?.().title ?? '';
@@ -146,6 +164,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
                 onStateChange: event => {
                     engine.handleVideoState(event.data);
                     refreshTitles(players);
+                    checkLengths(players);
                 },
                 onPlaybackRateChange: event => engine.handleRateChange(event.data),
                 onError: event => fail(describePlayerError('video', event.data)),
@@ -158,6 +177,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
                 onStateChange: event => {
                     engine.handleAudioState(event.data);
                     refreshTitles(players);
+                    checkLengths(players);
                 },
                 onError: event => fail(describePlayerError('audio', event.data)),
             },
@@ -170,6 +190,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     document.addEventListener('visibilitychange', () => engine.handleVisibilityChange(document.hidden));
     engine.changeVolume(readStoredVolume());
     refreshTitles(players);
+    checkLengths(players);
     view.markReady();
 }
 

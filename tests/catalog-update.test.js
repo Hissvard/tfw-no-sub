@@ -71,7 +71,7 @@ test('first run backfills both channels from their full upload lists', async () 
     assert.equal(catalog.subtitles, false);
     assert.equal(calls.fetchFeed.length, 0);
     assert.deepEqual(catalog.unavailable, ['gone']);
-    assert.deepEqual(catalog.pairs.map(pair => [pair.picture.id, pair.voice.id, pair.offset]), [['en1', 'jp1', 1]]);
+    assert.deepEqual(catalog.pairs.map(pair => [pair.picture.id, pair.voice.id, pair.offset]), [['en1', 'jp1', 0]]);
 });
 
 test('later runs read the feed and only fetch details for new videos', async () => {

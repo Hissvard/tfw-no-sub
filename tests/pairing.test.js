@@ -29,7 +29,7 @@ test('pairs uploads published together with the same length', () => {
 
     assert.deepEqual(pairs.map(pair => [pair.picture.id, pair.voice.id, pair.offset]), [
         ['en1', 'jp1', 0],
-        ['en2', 'jp2', 2],
+        ['en2', 'jp2', 0],
     ]);
 });
 
