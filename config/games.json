@@ -1,7 +1,7 @@
 {
     "games": [
         {
-            "slug": "wuthering-waves",
+            "slug": "wuwer",
             "name": "Wuthering Waves",
             "picture": "@WutheringWaves",
             "voice": "@wutheringwaves3352",
@@ -11,6 +11,31 @@
             },
             "pairs": [],
             "ignore": []
+        }, {
+            "slug": "nte",
+            "name": "Neverness to Everness",
+            "picture": "@NTE_Official",
+            "voice": "@NevernesstoEvernessJP"
+        }, {
+            "slug": "honker",
+            "name": "Honkai: Star Rail",
+            "picture": "@HonkaiStarRail",
+            "voice": "@Houkaistarrail_jp"
+        }, {
+            "slug": "zzz",
+            "name": "Zenless Zone Zero",
+            "picture": "@ZZZ_Official",
+            "voice": "@ZZZ_JP"
+        }, {
+            "slug": "genshin",
+            "name": "Genshin Impact",
+            "picture": "@GenshinImpact",
+            "voice": "@Genshin_JP"
+        }, {
+            "slug": "czn",
+            "name": "Chaos Zero Nightmare",
+            "picture": "@ChaosZeroNightmare_EN",
+            "voice": "@ChaosZeroNightmare_JP"
         }
     ]
 }
