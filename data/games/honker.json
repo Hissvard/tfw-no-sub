@@ -1,6 +1,7 @@
 {
   "slug": "honker",
   "name": "Honkai: Star Rail",
+  "subtitles": false,
   "channels": {
     "picture": {
       "reference": "@HonkaiStarRail",
@@ -9071,7 +9072,7 @@
         "publishedAt": "2026-11-09T02:00:13Z",
         "duration": 162
       },
-      "offset": 3
+      "offset": 0
     },
     {
       "picture": {
@@ -9131,7 +9132,7 @@
         "publishedAt": "2026-11-08T02:00:33Z",
         "duration": 168
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -9206,7 +9207,7 @@
         "publishedAt": "2026-11-03T04:00:36Z",
         "duration": 725
       },
-      "offset": 8
+      "offset": 0
     },
     {
       "picture": {
@@ -9506,7 +9507,7 @@
         "publishedAt": "2026-09-26T04:00:08Z",
         "duration": 32
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -9536,7 +9537,7 @@
         "publishedAt": "2026-09-24T10:00:19Z",
         "duration": 125
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -9566,7 +9567,7 @@
         "publishedAt": "2026-09-22T04:00:08Z",
         "duration": 559
       },
-      "offset": 9
+      "offset": 0
     },
     {
       "picture": {
@@ -9746,7 +9747,7 @@
         "publishedAt": "2026-09-04T04:00:32Z",
         "duration": 393
       },
-      "offset": 3
+      "offset": 0
     },
     {
       "picture": {
@@ -9896,7 +9897,7 @@
         "publishedAt": "2026-08-19T04:00:19Z",
         "duration": 455
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -10181,7 +10182,7 @@
         "publishedAt": "2026-07-14T04:00:16Z",
         "duration": 200
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -10226,7 +10227,7 @@
         "publishedAt": "2026-07-09T04:00:10Z",
         "duration": 615
       },
-      "offset": -4
+      "offset": 0
     },
     {
       "picture": {
@@ -10241,7 +10242,7 @@
         "publishedAt": "2026-07-08T04:00:38Z",
         "duration": 271
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -10526,7 +10527,7 @@
         "publishedAt": "2026-05-27T04:00:15Z",
         "duration": 416
       },
-      "offset": 6
+      "offset": 0
     },
     {
       "picture": {
@@ -10646,7 +10647,7 @@
         "publishedAt": "2026-05-06T04:00:18Z",
         "duration": 425
       },
-      "offset": -4
+      "offset": 0
     },
     {
       "picture": {
@@ -10916,7 +10917,7 @@
         "publishedAt": "2026-04-16T04:00:58Z",
         "duration": 479
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -10991,7 +10992,7 @@
         "publishedAt": "2026-04-10T12:48:25Z",
         "duration": 4534
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -11126,7 +11127,7 @@
         "publishedAt": "2026-03-24T04:00:15Z",
         "duration": 469
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -11171,7 +11172,7 @@
         "publishedAt": "2026-03-18T04:00:58Z",
         "duration": 486
       },
-      "offset": -10
+      "offset": 0
     },
     {
       "picture": {
@@ -11411,7 +11412,7 @@
         "publishedAt": "2026-02-25T04:05:01Z",
         "duration": 22
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -11621,7 +11622,7 @@
         "publishedAt": "2026-02-11T10:30:08Z",
         "duration": 33
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -11636,7 +11637,7 @@
         "publishedAt": "2026-02-10T04:00:13Z",
         "duration": 579
       },
-      "offset": -5
+      "offset": 0
     },
     {
       "picture": {
@@ -11846,7 +11847,7 @@
         "publishedAt": "2025-12-31T10:00:25Z",
         "duration": 39
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -11876,7 +11877,7 @@
         "publishedAt": "2025-12-29T10:00:00Z",
         "duration": 40
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -12011,7 +12012,7 @@
         "publishedAt": "2025-12-10T04:00:17Z",
         "duration": 377
       },
-      "offset": 6
+      "offset": 0
     },
     {
       "picture": {
@@ -12041,7 +12042,7 @@
         "publishedAt": "2025-12-05T12:05:16Z",
         "duration": 2214
       },
-      "offset": 10
+      "offset": 0
     },
     {
       "picture": {
@@ -12296,7 +12297,7 @@
         "publishedAt": "2025-10-29T04:00:30Z",
         "duration": 716
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -12671,7 +12672,7 @@
         "publishedAt": "2025-09-17T04:00:52Z",
         "duration": 514
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -12806,7 +12807,7 @@
         "publishedAt": "2025-08-27T04:00:48Z",
         "duration": 431
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -12911,7 +12912,7 @@
         "publishedAt": "2025-08-06T04:00:57Z",
         "duration": 549
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -13061,7 +13062,7 @@
         "publishedAt": "2025-07-09T04:00:56Z",
         "duration": 456
       },
-      "offset": -5
+      "offset": 0
     },
     {
       "picture": {
@@ -13076,7 +13077,7 @@
         "publishedAt": "2025-07-08T04:00:17Z",
         "duration": 508
       },
-      "offset": 6
+      "offset": 0
     },
     {
       "picture": {
@@ -13271,7 +13272,7 @@
         "publishedAt": "2025-06-25T04:00:25Z",
         "duration": 586
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -13391,7 +13392,7 @@
         "publishedAt": "2025-06-12T12:01:09Z",
         "duration": 24
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -13451,7 +13452,7 @@
         "publishedAt": "2025-06-03T04:00:17Z",
         "duration": 515
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -13646,7 +13647,7 @@
         "publishedAt": "2025-05-15T04:00:09Z",
         "duration": 438
       },
-      "offset": 3
+      "offset": 0
     },
     {
       "picture": {
@@ -13886,7 +13887,7 @@
         "publishedAt": "2025-04-26T04:00:58Z",
         "duration": 177
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -14096,7 +14097,7 @@
         "publishedAt": "2025-04-02T04:00:19Z",
         "duration": 565
       },
-      "offset": -3
+      "offset": 0
     },
     {
       "picture": {
@@ -14156,7 +14157,7 @@
         "publishedAt": "2025-03-28T12:21:11Z",
         "duration": 3139
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -14351,7 +14352,7 @@
         "publishedAt": "2025-03-12T04:00:44Z",
         "duration": 472
       },
-      "offset": -8
+      "offset": 0
     },
     {
       "picture": {
@@ -14396,7 +14397,7 @@
         "publishedAt": "2025-02-28T12:00:50Z",
         "duration": 43
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -14426,7 +14427,7 @@
         "publishedAt": "2025-02-26T12:00:21Z",
         "duration": 32
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -14441,7 +14442,7 @@
         "publishedAt": "2025-02-26T04:00:37Z",
         "duration": 642
       },
-      "offset": 3
+      "offset": 0
     },
     {
       "picture": {
@@ -14531,7 +14532,7 @@
         "publishedAt": "2025-02-21T04:00:45Z",
         "duration": 182
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -14546,7 +14547,7 @@
         "publishedAt": "2025-02-19T04:00:31Z",
         "duration": 382
       },
-      "offset": -3
+      "offset": 0
     },
     {
       "picture": {
@@ -14711,7 +14712,7 @@
         "publishedAt": "2025-02-02T10:01:03Z",
         "duration": 52
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -15101,7 +15102,7 @@
         "publishedAt": "2025-01-08T04:00:04Z",
         "duration": 553
       },
-      "offset": -4
+      "offset": 0
     },
     {
       "picture": {
@@ -15116,7 +15117,7 @@
         "publishedAt": "2025-01-07T10:00:32Z",
         "duration": 578
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -15161,7 +15162,7 @@
         "publishedAt": "2025-01-01T12:46:34Z",
         "duration": 4119
       },
-      "offset": -5
+      "offset": 0
     },
     {
       "picture": {
@@ -15206,7 +15207,7 @@
         "publishedAt": "2024-12-31T13:00:01Z",
         "duration": 38
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -15266,7 +15267,7 @@
         "publishedAt": "2024-12-29T04:00:20Z",
         "duration": 14
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -15281,7 +15282,7 @@
         "publishedAt": "2024-12-28T04:00:02Z",
         "duration": 17
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -15836,7 +15837,7 @@
         "publishedAt": "2024-10-21T10:00:56Z",
         "duration": 23
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -15941,7 +15942,7 @@
         "publishedAt": "2024-10-11T12:14:40Z",
         "duration": 2769
       },
-      "offset": 10
+      "offset": 0
     },
     {
       "picture": {
@@ -16226,7 +16227,7 @@
         "publishedAt": "2024-09-09T12:01:00Z",
         "duration": 15
       },
-      "offset": 4
+      "offset": 0
     },
     {
       "picture": {
@@ -16391,7 +16392,7 @@
         "publishedAt": "2024-08-30T12:21:55Z",
         "duration": 3114
       },
-      "offset": -10
+      "offset": 0
     },
     {
       "picture": {
@@ -16601,7 +16602,7 @@
         "publishedAt": "2024-08-14T10:00:21Z",
         "duration": 44
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -16616,7 +16617,7 @@
         "publishedAt": "2024-08-14T04:00:29Z",
         "duration": 361
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -16736,7 +16737,7 @@
         "publishedAt": "2024-07-31T11:00:16Z",
         "duration": 37
       },
-      "offset": -3
+      "offset": 0
     },
     {
       "picture": {
@@ -16991,7 +16992,7 @@
         "publishedAt": "2024-07-10T10:10:43Z",
         "duration": 26
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -17051,7 +17052,7 @@
         "publishedAt": "2024-07-06T06:13:49Z",
         "duration": 23
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -17066,7 +17067,7 @@
         "publishedAt": "2024-07-03T04:00:10Z",
         "duration": 452
       },
-      "offset": -7
+      "offset": 0
     },
     {
       "picture": {
@@ -17186,7 +17187,7 @@
         "publishedAt": "2024-06-19T03:00:30Z",
         "duration": 623
       },
-      "offset": -6
+      "offset": 0
     },
     {
       "picture": {
@@ -17231,7 +17232,7 @@
         "publishedAt": "2024-06-14T10:32:36Z",
         "duration": 50
       },
-      "offset": -3
+      "offset": 0
     },
     {
       "picture": {
@@ -17501,7 +17502,7 @@
         "publishedAt": "2024-05-22T10:24:23Z",
         "duration": 51
       },
-      "offset": -4
+      "offset": 0
     },
     {
       "picture": {
@@ -17516,7 +17517,7 @@
         "publishedAt": "2024-05-22T04:00:00Z",
         "duration": 403
       },
-      "offset": -9
+      "offset": 0
     },
     {
       "picture": {
@@ -17621,7 +17622,7 @@
         "publishedAt": "2024-05-09T04:01:42Z",
         "duration": 204
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -17636,7 +17637,7 @@
         "publishedAt": "2024-05-08T12:00:03Z",
         "duration": 286
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -17951,7 +17952,7 @@
         "publishedAt": "2024-04-17T04:00:10Z",
         "duration": 408
       },
-      "offset": 7
+      "offset": 0
     },
     {
       "picture": {
@@ -18146,7 +18147,7 @@
         "publishedAt": "2024-03-28T04:00:41Z",
         "duration": 239
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -18326,7 +18327,7 @@
         "publishedAt": "2024-02-29T04:00:19Z",
         "duration": 427
       },
-      "offset": 8
+      "offset": 0
     },
     {
       "picture": {
@@ -19001,7 +19002,7 @@
         "publishedAt": "2024-01-24T04:00:41Z",
         "duration": 92
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -19046,7 +19047,7 @@
         "publishedAt": "2024-01-18T10:12:33Z",
         "duration": 20
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -19061,7 +19062,7 @@
         "publishedAt": "2024-01-17T04:00:34Z",
         "duration": 351
       },
-      "offset": -10
+      "offset": 0
     },
     {
       "picture": {
@@ -19151,7 +19152,7 @@
         "publishedAt": "2023-12-28T04:00:05Z",
         "duration": 488
       },
-      "offset": 6
+      "offset": 0
     },
     {
       "picture": {
@@ -19286,7 +19287,7 @@
         "publishedAt": "2023-12-07T04:01:03Z",
         "duration": 304
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -19301,7 +19302,7 @@
         "publishedAt": "2023-12-06T10:06:04Z",
         "duration": 31
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -19316,7 +19317,7 @@
         "publishedAt": "2023-12-06T04:00:00Z",
         "duration": 291
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -19541,7 +19542,7 @@
         "publishedAt": "2023-10-27T04:03:02Z",
         "duration": 422
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -19646,7 +19647,7 @@
         "publishedAt": "2023-10-11T01:00:40Z",
         "duration": 70
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -19766,7 +19767,7 @@
         "publishedAt": "2023-09-21T10:36:07Z",
         "duration": 26
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -20186,7 +20187,7 @@
         "publishedAt": "2023-07-08T12:10:40Z",
         "duration": 2487
       },
-      "offset": -10
+      "offset": 0
     },
     {
       "picture": {
@@ -20606,7 +20607,7 @@
         "publishedAt": "2023-04-30T12:01:27Z",
         "duration": 1703
       },
-      "offset": 4
+      "offset": 0
     },
     {
       "picture": {
@@ -20681,7 +20682,7 @@
         "publishedAt": "2023-04-26T10:00:14Z",
         "duration": 16
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -20696,7 +20697,7 @@
         "publishedAt": "2023-04-25T04:02:08Z",
         "duration": 107
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -20921,7 +20922,7 @@
         "publishedAt": "2022-05-25T02:00:09Z",
         "duration": 63
       },
-      "offset": -7
+      "offset": 0
     },
     {
       "picture": {
@@ -20936,7 +20937,7 @@
         "publishedAt": "2022-04-28T04:00:15Z",
         "duration": 139
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -20951,7 +20952,7 @@
         "publishedAt": "2022-04-21T04:00:08Z",
         "duration": 111
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -20966,8 +20967,8 @@
         "publishedAt": "2021-10-08T02:00:06Z",
         "duration": 117
       },
-      "offset": -1
+      "offset": 0
     }
   ],
-  "updatedAt": "2026-12-08T15:29:33.061Z"
+  "updatedAt": "2026-12-08T16:00:18.155Z"
 }
