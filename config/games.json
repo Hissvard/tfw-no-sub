@@ -15,7 +15,8 @@
             "slug": "nte",
             "name": "Neverness to Everness",
             "picture": "@NTE_Official",
-            "voice": "@NevernesstoEvernessJP"
+            "voice": "@NevernesstoEvernessJP",
+            "subtitles": true
         }, {
             "slug": "honker",
             "name": "Honkai: Star Rail",
@@ -30,7 +31,8 @@
             "slug": "genshin",
             "name": "Genshin Impact",
             "picture": "@GenshinImpact",
-            "voice": "@Genshin_JP"
+            "voice": "@Genshin_JP",
+            "subtitles": true
         }, {
             "slug": "czn",
             "name": "Chaos Zero Nightmare",

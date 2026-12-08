@@ -126,6 +126,7 @@ test('readParams reads a complete link', () => {
         offset: -1.5,
         captionLang: 'it',
         game: null,
+        subtitles: false,
         debug: true,
         complete: true,
     });
@@ -146,6 +147,7 @@ test('readParams keeps what is valid when the link is incomplete', () => {
         offset: 0,
         captionLang: 'en',
         game: null,
+        subtitles: false,
         debug: false,
         complete: false,
     });
@@ -169,7 +171,7 @@ test('buildSearch writes non-default values', () => {
 });
 
 test('buildSearch and readParams round-trip', () => {
-    const pair = { video: ID, audio: 'abc_def-ghi', offset: 3.07, captionLang: 'es', game: 'wuthering-waves', debug: false };
+    const pair = { video: ID, audio: 'abc_def-ghi', offset: 3.07, captionLang: 'es', game: 'wuthering-waves', subtitles: true, debug: false };
     const { complete, ...read } = readParams(buildSearch(pair));
     assert.equal(complete, true);
     assert.deepEqual(read, pair);
@@ -190,4 +192,11 @@ test('game links carry the slug', () => {
         buildSearch({ video: ID, audio: 'abcdefghijk', game: 'wuthering-waves' }),
         `?v=${ID}&a=abcdefghijk&g=wuthering-waves`,
     );
+});
+
+test('subtitles are off unless the link asks for them', () => {
+    assert.equal(readParams(`?v=${ID}&a=abcdefghijk`).subtitles, false);
+    assert.equal(readParams(`?v=${ID}&a=abcdefghijk&subs=1`).subtitles, true);
+    assert.equal(buildSearch({ video: ID, audio: 'abcdefghijk', subtitles: false }), `?v=${ID}&a=abcdefghijk`);
+    assert.equal(buildSearch({ video: ID, audio: 'abcdefghijk', subtitles: true }), `?v=${ID}&a=abcdefghijk&subs=1`);
 });

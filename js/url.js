@@ -74,12 +74,21 @@ export function readParams(search) {
         offset,
         captionLang: parseCaptionLang(params.get('cc')),
         game: parseGameSlug(params.get('g')),
+        subtitles: params.get('subs') === '1',
         debug: params.get('debug') === '1',
         complete: Boolean(video && audio && offset !== null),
     };
 }
 
-export function buildSearch({ video, audio, offset = DEFAULT_OFFSET, captionLang = DEFAULT_CAPTION_LANG, game = null, debug = false }) {
+export function buildSearch({
+    video,
+    audio,
+    offset = DEFAULT_OFFSET,
+    captionLang = DEFAULT_CAPTION_LANG,
+    subtitles = false,
+    game = null,
+    debug = false,
+}) {
     const params = new URLSearchParams({ v: video, a: audio });
 
     if (roundOffset(offset) !== DEFAULT_OFFSET) {
@@ -87,6 +96,9 @@ export function buildSearch({ video, audio, offset = DEFAULT_OFFSET, captionLang
     }
     if (captionLang !== DEFAULT_CAPTION_LANG) {
         params.set('cc', captionLang);
+    }
+    if (subtitles) {
+        params.set('subs', '1');
     }
     if (game) {
         params.set('g', game);

@@ -51,8 +51,8 @@ function openHome(initial) {
     });
 }
 
-async function openPlayer({ video, audio, offset, captionLang, game, debug }) {
-    const pair = { video, audio, offset, captionLang, game };
+async function openPlayer({ video, audio, offset, captionLang, subtitles, game, debug }) {
+    const pair = { video, audio, offset, captionLang, subtitles, game };
     const titles = { video: '', audio: '' };
     const shareUrl = () => `${location.origin}${location.pathname}${buildSearch(pair)}`;
 
@@ -136,11 +136,12 @@ async function openPlayer({ video, audio, offset, captionLang, game, debug }) {
 
     const players = {};
     const commonVars = { playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin };
+    const captionVars = { cc_lang_pref: captionLang, hl: captionLang, ...(subtitles ? { cc_load_policy: 1 } : {}) };
 
     [players.video, players.audio] = await Promise.all([
         createPlayer(YT, 'video-player', {
             videoId: video,
-            playerVars: { ...commonVars, cc_lang_pref: captionLang, hl: captionLang },
+            playerVars: { ...commonVars, ...captionVars },
             events: {
                 onStateChange: event => {
                     engine.handleVideoState(event.data);

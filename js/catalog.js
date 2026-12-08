@@ -70,7 +70,7 @@ export async function openGameView(root, slug) {
     }
 
     const list = root.querySelector('#pair-list');
-    list.replaceChildren(...catalog.pairs.map(pair => renderVideoCard(pair, slug)));
+    list.replaceChildren(...catalog.pairs.map(pair => renderVideoCard(pair, slug, catalog.subtitles)));
     list.hidden = false;
 }
 
@@ -88,9 +88,9 @@ function renderGameCard(game) {
     return wrapInItem(link);
 }
 
-function renderVideoCard({ picture, voice, offset }, slug) {
+function renderVideoCard({ picture, voice, offset }, slug, subtitles) {
     const link = element('a', 'video-card', {
-        href: buildSearch({ video: picture.id, audio: voice.id, offset, game: slug }),
+        href: buildSearch({ video: picture.id, audio: voice.id, offset, subtitles, game: slug }),
     });
 
     const thumb = element('span', 'video-card__thumb');

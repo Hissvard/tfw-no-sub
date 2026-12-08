@@ -68,6 +68,7 @@ test('first run backfills both channels from their full upload lists', async () 
     const catalog = await updateGame(GAME, null, { api, fetchFeed });
 
     assert.deepEqual(calls.resolveChannel, ['@en', '@jp']);
+    assert.equal(catalog.subtitles, false);
     assert.equal(calls.fetchFeed.length, 0);
     assert.deepEqual(catalog.unavailable, ['gone']);
     assert.deepEqual(catalog.pairs.map(pair => [pair.picture.id, pair.voice.id, pair.offset]), [['en1', 'jp1', 1]]);
@@ -130,4 +131,16 @@ test('premieres are left for a later run', async () => {
 
     assert.deepEqual(catalog.videos.picture, {});
     assert.deepEqual(catalog.unavailable, []);
+});
+
+test('the subtitles setting of a game reaches its catalog', async () => {
+    const { api, fetchFeed } = fakeSources({
+        uploads: { 'uploads@en': [], 'uploads@jp': [] },
+        feeds: {},
+        videos: {},
+    });
+
+    const catalog = await updateGame({ ...GAME, subtitles: true }, null, { api, fetchFeed });
+
+    assert.equal(catalog.subtitles, true);
 });

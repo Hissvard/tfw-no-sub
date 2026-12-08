@@ -10,6 +10,7 @@ export async function updateGame(game, previous, { api, fetchFeed }) {
     const catalog = {
         slug: game.slug,
         name: game.name,
+        subtitles: Boolean(game.subtitles),
         channels: { ...previous?.channels },
         videos: { picture: { ...previous?.videos?.picture }, voice: { ...previous?.videos?.voice } },
         unavailable: [...(previous?.unavailable ?? [])],
