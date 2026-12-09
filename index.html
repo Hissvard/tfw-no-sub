@@ -72,11 +72,18 @@
             </p>
         </header>
         <p id="game-message" class="empty" hidden></p>
-        <div id="game-tabs" class="tabs" role="tablist" aria-label="Video type" hidden>
-            <button id="tab-videos" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="videos">Videos <span class="tabs__count"></span></button>
-            <button id="tab-shorts" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="shorts">Shorts <span class="tabs__count"></span></button>
+        <div class="game-toolbar">
+            <div id="game-tabs" class="tabs" role="tablist" aria-label="Video type" hidden>
+                <button id="tab-videos" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="videos">Videos <span class="tabs__count"></span></button>
+                <button id="tab-shorts" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="shorts">Shorts <span class="tabs__count"></span></button>
+            </div>
+            <div id="game-periods" class="periods" hidden>
+                <select id="period-year" class="periods__select" aria-label="Year"></select>
+                <select id="period-month" class="periods__select" aria-label="Month"></select>
+            </div>
         </div>
         <ul id="pair-list" class="video-grid" hidden></ul>
+        <p id="period-empty" class="empty" hidden>Nothing from this period here.</p>
     </main>
 
     <main id="player" class="view view--player" hidden>

@@ -1,5 +1,6 @@
 import { gameHref, pairHref, pathWithinSite, youtubeChannelUrl } from './url.js';
 import { chooseVoiceLanguage, languageName, readPreferredLanguage } from './voices.js';
+import { ALL_TIME, isInPeriod, listMonths, listYears, monthName, readPeriod, writePeriod } from './periods.js';
 
 const GAMES_URL = 'data/games.json';
 const gameUrl = slug => `data/games/${slug}.json`;
@@ -98,17 +99,37 @@ export async function openGameView(root, slug) {
         shorts: catalog.pairs.filter(pair => pair.picture.short),
     };
     const list = root.querySelector('#pair-list');
+    const periodEmpty = root.querySelector('#period-empty');
+    const tablist = root.querySelector('#game-tabs');
+    const hasTabs = groups.videos.length > 0 && groups.shorts.length > 0;
     let shownGroup = null;
+    let period = readPeriod(location.search);
+
+    const draw = () => {
+        const shown = groups[shownGroup].filter(pair => isInPeriod(pair, period));
+        const preferred = readPreferredLanguage();
+        list.replaceChildren(...shown.map(pair => renderVideoCard(pair, catalog, preferred)));
+        list.classList.toggle('video-grid--shorts', shownGroup === 'shorts');
+        periodEmpty.hidden = shown.length > 0;
+        if (hasTabs) {
+            showTabCounts(tablist, groups, period);
+        }
+        drawPeriods(root.querySelector('#game-periods'), groups[shownGroup], period, choosePeriod);
+    };
     const showGroup = name => {
         shownGroup = name;
-        const preferred = readPreferredLanguage();
-        list.replaceChildren(...groups[name].map(pair => renderVideoCard(pair, catalog, preferred)));
-        list.classList.toggle('video-grid--shorts', name === 'shorts');
+        draw();
+    };
+    // The period lives in the query string, so going back from a video returns to the same filtered list.
+    const choosePeriod = chosen => {
+        period = chosen;
+        history.replaceState(null, '', `${location.pathname}${writePeriod(location.search, period)}${location.hash}`);
+        draw();
     };
     list.hidden = false;
 
-    if (groups.videos.length > 0 && groups.shorts.length > 0) {
-        setUpTabs(root.querySelector('#game-tabs'), groups, showGroup);
+    if (hasTabs) {
+        setUpTabs(tablist, showGroup);
     } else {
         showGroup(groups.videos.length > 0 ? 'videos' : 'shorts');
     }
@@ -119,7 +140,44 @@ export async function openGameView(root, slug) {
         }
     });
     restoreListPosition();
-    return { catalog, redraw: () => showGroup(shownGroup) };
+    return { catalog, redraw: draw };
+}
+
+/** Years of the shown group; once a year is chosen, its months, the empty ones disabled. */
+function drawPeriods(container, pairs, period, onChoose) {
+    const years = listYears(pairs);
+    if (period.year !== null && !years.includes(period.year)) {
+        years.push(period.year);
+        years.sort((a, b) => b - a);
+    }
+
+    const yearSelect = container.querySelector('#period-year');
+    yearSelect.replaceChildren(option('All years', ''), ...years.map(year => option(String(year), String(year))));
+    yearSelect.value = period.year === null ? '' : String(period.year);
+    yearSelect.onchange = () => onChoose(yearSelect.value ? { year: Number(yearSelect.value), month: null } : ALL_TIME);
+
+    const monthSelect = container.querySelector('#period-month');
+    const months = period.year === null ? [] : listMonths(pairs, period.year).map(({ month, count }) => {
+        const monthOption = option(monthName(month), String(month));
+        monthOption.disabled = count === 0 && period.month !== month;
+        return monthOption;
+    });
+    monthSelect.replaceChildren(option('All months', ''), ...months);
+    monthSelect.value = period.month === null ? '' : String(period.month);
+    monthSelect.disabled = period.year === null;
+    monthSelect.onchange = () => onChoose({ year: period.year, month: monthSelect.value ? Number(monthSelect.value) : null });
+
+    container.hidden = false;
+}
+
+function option(label, value) {
+    return element('option', '', { value }, label);
+}
+
+function showTabCounts(tablist, groups, period) {
+    for (const tab of tablist.querySelectorAll('[role="tab"]')) {
+        tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].filter(pair => isInPeriod(pair, period)).length;
+    }
 }
 
 function voiceChannelLinks({ languages, channels }) {
@@ -190,7 +248,7 @@ function currentListUrl() {
 }
 
 /** The selected tab lives in the hash, so going back from a Short returns to the Shorts tab. */
-function setUpTabs(tablist, groups, showGroup) {
+function setUpTabs(tablist, showGroup) {
     const tabs = [...tablist.querySelectorAll('[role="tab"]')];
     const select = (name, { focus = false } = {}) => {
         for (const tab of tabs) {
@@ -207,7 +265,6 @@ function setUpTabs(tablist, groups, showGroup) {
     };
 
     for (const tab of tabs) {
-        tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].length;
         tab.addEventListener('click', () => select(tab.dataset.tab));
         tab.addEventListener('keydown', event => {
             if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
