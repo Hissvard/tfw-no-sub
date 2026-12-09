@@ -66,10 +66,19 @@
     <main id="game" class="view" hidden>
         <header id="game-hero" class="game-hero">
             <a class="back" href="./">All games</a>
-            <h1 id="game-name" class="game-hero__name">&#8230;</h1>
-            <p id="game-sources" class="game-hero__sources" hidden>
-                Video from <strong id="picture-channel"></strong>, voice from <strong id="voice-channel"></strong>
-            </p>
+            <div class="game-hero__text">
+                <h1 id="game-name" class="game-hero__name">&#8230;</h1>
+                <div id="game-sources" class="game-sources" hidden>
+                    <div class="game-sources__group">
+                        <span class="game-sources__label">Video</span>
+                        <span id="picture-channel" class="game-sources__pills"></span>
+                    </div>
+                    <div class="game-sources__group">
+                        <span class="game-sources__label">Voice</span>
+                        <span id="voice-channel" class="game-sources__pills"></span>
+                    </div>
+                </div>
+            </div>
         </header>
         <p id="game-message" class="empty" hidden></p>
         <div class="game-toolbar">

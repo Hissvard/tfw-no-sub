@@ -80,8 +80,10 @@ export async function openGameView(root, slug) {
 
     document.title = `${catalog.name} · TfwNoSub`;
     root.querySelector('#game-name').textContent = catalog.name;
-    root.querySelector('#picture-channel').replaceChildren(channelLink(catalog.channels.picture));
-    root.querySelector('#voice-channel').replaceChildren(...voiceChannelLinks(catalog));
+    root.querySelector('#picture-channel').replaceChildren(sourcePill(catalog.channels.picture, 'en', 'video'));
+    root.querySelector('#voice-channel').replaceChildren(
+        ...catalog.languages.map(language => sourcePill(catalog.channels.voices[language], language, 'voice')),
+    );
     root.querySelector('#game-sources').hidden = false;
 
     const cover = coverOf(catalog.pairs);
@@ -180,19 +182,16 @@ function showTabCounts(tablist, groups, period) {
     }
 }
 
-function voiceChannelLinks({ languages, channels }) {
-    if (languages.length === 1) {
-        return [channelLink(channels.voices[languages[0]])];
-    }
-    return languages.flatMap((language, index) => [
-        ...(index > 0 ? [', '] : []),
-        channelLink(channels.voices[language]),
-        ` (${languageName(language)})`,
-    ]);
-}
-
-function channelLink({ id, title }) {
-    return element('a', 'source-link', { href: youtubeChannelUrl(id), target: '_blank', rel: 'noopener noreferrer' }, title);
+/** Named by language, never by flag: a language's channel can belong to any country (Chinese voices come from Taiwan too). */
+function sourcePill({ id, title }, language, role) {
+    const pill = element('a', 'source-pill', {
+        href: youtubeChannelUrl(id),
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        title: `${title} on YouTube`,
+    }, languageName(language));
+    pill.setAttribute('aria-label', `${languageName(language)} ${role}: ${title}`);
+    return pill;
 }
 
 /**
