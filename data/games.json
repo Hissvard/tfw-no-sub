@@ -16,9 +16,10 @@
       "slug": "nte",
       "name": "Neverness to Everness",
       "languages": [
-        "jp"
+        "jp",
+        "kr"
       ],
-      "pairCount": 317,
+      "pairCount": 319,
       "latest": "2026-12-08T03:00:36Z",
       "cover": "6_XhFv9cFTo"
     },
@@ -26,9 +27,11 @@
       "slug": "honker",
       "name": "Honkai: Star Rail",
       "languages": [
-        "jp"
+        "jp",
+        "kr",
+        "cn"
       ],
-      "pairCount": 804,
+      "pairCount": 819,
       "latest": "2026-11-15T04:00:17Z",
       "cover": "C8DuPjxUaAk"
     },
@@ -36,9 +39,11 @@
       "slug": "zzz",
       "name": "Zenless Zone Zero",
       "languages": [
-        "jp"
+        "jp",
+        "kr",
+        "cn"
       ],
-      "pairCount": 628,
+      "pairCount": 639,
       "latest": "2026-12-08T04:00:26Z",
       "cover": "W90kuxizNCg"
     },
@@ -58,9 +63,10 @@
       "slug": "czn",
       "name": "Chaos Zero Nightmare",
       "languages": [
-        "jp"
+        "jp",
+        "kr"
       ],
-      "pairCount": 220,
+      "pairCount": 238,
       "latest": "2026-12-06T07:23:51Z",
       "cover": "hvM62iSbvQI"
     },
@@ -68,9 +74,11 @@
       "slug": "nikke",
       "name": "Nikke",
       "languages": [
-        "jp"
+        "jp",
+        "kr",
+        "cn"
       ],
-      "pairCount": 833,
+      "pairCount": 877,
       "latest": "2026-12-08T09:00:16Z",
       "cover": "LmZvjnMNYcg"
     },
@@ -78,12 +86,13 @@
       "slug": "arknights",
       "name": "Arknights",
       "languages": [
-        "jp"
+        "jp",
+        "kr"
       ],
-      "pairCount": 664,
+      "pairCount": 711,
       "latest": "2026-12-04T08:00:08Z",
       "cover": "KJhaeFKapNI"
     }
   ],
-  "updatedAt": "2026-12-09T04:39:24.026Z"
+  "updatedAt": "2026-12-09T08:02:33.073Z"
 }

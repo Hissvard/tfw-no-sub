@@ -19,18 +19,29 @@
             "slug": "nte",
             "name": "Neverness to Everness",
             "picture": "@NTE_Official",
-            "voice": "@NevernesstoEvernessJP",
+            "voice": {
+                "jp": "@NevernesstoEvernessJP",
+                "kr": "@nte_ko"
+            },
             "subtitles": true
         }, {
             "slug": "honker",
             "name": "Honkai: Star Rail",
             "picture": "@HonkaiStarRail",
-            "voice": "@Houkaistarrail_jp"
+            "voice": {
+                "jp": "@Houkaistarrail_jp",
+                "kr": "@Honkaistarrail_kr",
+                "cn": "@HonkaiStarRail_ZH"
+            }
         }, {
             "slug": "zzz",
             "name": "Zenless Zone Zero",
             "picture": "@ZZZ_Official",
-            "voice": "@ZZZ_JP"
+            "voice": {
+                "jp": "@ZZZ_JP",
+                "kr": "@ZZZ_KO",
+                "cn": "@ZZZ_CHT"
+            }
         }, {
             "slug": "genshin",
             "name": "Genshin Impact",
@@ -45,17 +56,27 @@
             "slug": "czn",
             "name": "Chaos Zero Nightmare",
             "picture": "@ChaosZeroNightmare_EN",
-            "voice": "@ChaosZeroNightmare_JP"
+            "voice": {
+                "jp": "@ChaosZeroNightmare_JP",
+                "kr": "@ChaosZeroNightmare_KR"
+            }
         }, {
             "slug": "nikke",
             "name": "Nikke",
             "picture": "@NIKKEEN",
-            "voice": "@NIKKEJAPAN"
+            "voice": {
+                "jp": "@NIKKEJAPAN",
+                "kr": "@nikkekr",
+                "cn": "@NIKKE_TW"
+            }
         }, {
             "slug": "arknights",
             "name": "Arknights",
             "picture": "@ArknightsOfficialYostar",
-            "voice": "@ArknightsStaff_JP"
+            "voice": {
+                "jp": "@ArknightsStaff_JP",
+                "kr": "@Arknights_KR_Official"
+            }
         }
     ]
 }
