@@ -1,4 +1,4 @@
-import { buildGameSearch, buildSearch } from './url.js';
+import { buildGameSearch, buildSearch, readParams } from './url.js';
 
 const GAMES_URL = 'data/games.json';
 const gameUrl = slug => `data/games/${slug}.json`;
@@ -6,6 +6,7 @@ const gameUrl = slug => `data/games/${slug}.json`;
 const thumbnailUrl = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 
 const SHORTS_HASH = '#shorts';
+const LIST_POSITION_KEY = 'tfwnosub.listPosition';
 
 const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 
@@ -83,11 +84,69 @@ export async function openGameView(root, slug) {
     };
     list.hidden = false;
 
-    if (groups.videos.length === 0 || groups.shorts.length === 0) {
+    if (groups.videos.length > 0 && groups.shorts.length > 0) {
+        setUpTabs(root.querySelector('#game-tabs'), groups, showGroup);
+    } else {
         showGroup(groups.videos.length > 0 ? 'videos' : 'shorts');
+    }
+
+    list.addEventListener('click', event => {
+        if (event.target.closest('.video-card')) {
+            rememberListPosition();
+        }
+    });
+    restoreListPosition();
+}
+
+/**
+ * Where the list was left when a video was opened. The list is drawn after its data arrives,
+ * too late for the browser's own scroll restoration, so the position is kept here instead.
+ */
+function rememberListPosition() {
+    writeStorage(LIST_POSITION_KEY, JSON.stringify({ url: currentListUrl(), scrollY }));
+}
+
+function restoreListPosition() {
+    const saved = readListPosition();
+    if (saved?.url !== currentListUrl()) {
         return;
     }
-    setUpTabs(root.querySelector('#game-tabs'), groups, showGroup);
+    forgetListPosition();
+    scrollTo(0, saved.scrollY);
+}
+
+export function forgetListPosition() {
+    try {
+        sessionStorage.removeItem(LIST_POSITION_KEY);
+    } catch {
+        // Without storage the list simply opens at the top.
+    }
+}
+
+/** Back from a video, to the list and tab it was opened from when there is one. */
+export function listHrefFor(game) {
+    const saved = readListPosition();
+    return saved && readParams(saved.url.split('#')[0]).game === game ? saved.url : buildGameSearch(game);
+}
+
+function readListPosition() {
+    try {
+        return JSON.parse(sessionStorage.getItem(LIST_POSITION_KEY));
+    } catch {
+        return null;
+    }
+}
+
+function writeStorage(key, value) {
+    try {
+        sessionStorage.setItem(key, value);
+    } catch {
+        // Without storage the list simply opens at the top.
+    }
+}
+
+function currentListUrl() {
+    return `${location.search}${location.hash}`;
 }
 
 /** The selected tab lives in the hash, so going back from a Short returns to the Shorts tab. */

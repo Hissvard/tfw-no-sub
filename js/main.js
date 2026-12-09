@@ -1,5 +1,5 @@
-import { buildGameSearch, buildSearch, readParams, roundOffset } from './url.js';
-import { openGameView, showGameList } from './catalog.js';
+import { buildSearch, readParams, roundOffset } from './url.js';
+import { forgetListPosition, listHrefFor, openGameView, showGameList } from './catalog.js';
 import { createPlayer, loadYouTubeApi } from './youtube.js';
 import { SyncEngine, SyncStatus } from './sync.js';
 import { Timeline } from './timeline.js';
@@ -23,6 +23,8 @@ addEventListener('hashchange', () => {
 if (currentView === 'player') {
     openPlayer(params);
 } else if (currentView === 'game') {
+    // The list restores its own scroll position once it is drawn; the browser's would apply too early.
+    history.scrollRestoration = 'manual';
     openGameView(document.getElementById('game'), params.game);
 } else {
     openHome(params);
@@ -39,6 +41,7 @@ function chooseView({ complete, game, video, audio }, hash) {
 }
 
 function openHome(initial) {
+    forgetListPosition();
     const home = document.getElementById('home');
     showGameList(home);
     new LandingView(home, {
@@ -136,7 +139,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     }
 
     if (game) {
-        view.showBackLink(buildGameSearch(game), 'Back to the list');
+        view.showBackLink(listHrefFor(game), 'Back to the list');
     }
     view.showOffset(offset);
     view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
