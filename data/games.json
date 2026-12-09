@@ -5,9 +5,10 @@
       "name": "Wuthering Waves",
       "languages": [
         "jp",
-        "cn"
+        "cn",
+        "kr"
       ],
-      "pairCount": 696,
+      "pairCount": 702,
       "latest": "2026-12-09T04:00:32Z",
       "cover": "b3n6VvCsGxg"
     },
@@ -45,9 +46,11 @@
       "slug": "genshin",
       "name": "Genshin Impact",
       "languages": [
-        "jp"
+        "jp",
+        "kr",
+        "cn"
       ],
-      "pairCount": 2203,
+      "pairCount": 2267,
       "latest": "2026-12-09T04:03:01Z",
       "cover": "XzL_w0Phkfk"
     },
@@ -82,5 +85,5 @@
       "cover": "KJhaeFKapNI"
     }
   ],
-  "updatedAt": "2026-12-09T04:32:28.829Z"
+  "updatedAt": "2026-12-09T04:39:24.026Z"
 }

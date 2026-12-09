@@ -6,7 +6,8 @@
             "picture": "@WutheringWaves",
             "voice": {
                 "jp": "@wutheringwaves3352",
-                "cn": "@WutheringWaves.ZH.official"
+                "cn": "@WutheringWaves.ZH.official",
+                "kr": "@WW_KR_Official"
             },
             "matching": {
                 "maxPublishGapHours": 48,
@@ -34,7 +35,11 @@
             "slug": "genshin",
             "name": "Genshin Impact",
             "picture": "@GenshinImpact",
-            "voice": "@Genshin_JP",
+            "voice": {
+                "jp": "@Genshin_JP",
+                "kr": "@Genshinimpact_KR",
+                "cn": "@Genshinimpact_ZH"
+            },
             "subtitles": true
         }, {
             "slug": "czn",
