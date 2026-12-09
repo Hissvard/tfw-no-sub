@@ -38,6 +38,16 @@
             "name": "Chaos Zero Nightmare",
             "picture": "@ChaosZeroNightmare_EN",
             "voice": "@ChaosZeroNightmare_JP"
+        }, {
+            "slug": "nikke",
+            "name": "Nikke",
+            "picture": "@NIKKEEN",
+            "voice": "@NIKKEJAPAN"
+        }, {
+            "slug": "arknights",
+            "name": "Arknights",
+            "picture": "@ArknightsOfficialYostar",
+            "voice": "@ArknightsStaff_JP"
         }
     ]
 }
