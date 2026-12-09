@@ -2360,6 +2360,27 @@
         "duration": 234,
         "short": false,
         "maxres": true
+      },
+      "5fXPEFeXMdA": {
+        "title": "NTE Esper Files | Inside Ghroth Island",
+        "publishedAt": "2026-12-09T12:15:15Z",
+        "duration": 110,
+        "short": false,
+        "maxres": true
+      },
+      "k_AKfB5slCA": {
+        "title": "Impressions of Dvořák | Sinclair",
+        "publishedAt": "2026-12-09T12:10:08Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "347on91Y0GM": {
+        "title": "NTE Version 1.6 Preview Special Program",
+        "publishedAt": "2026-12-09T11:19:11Z",
+        "duration": 3193,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -4183,6 +4204,21 @@
           "title": "『NTE』トレーラー「異常」に面白い「日常」に染まれ",
           "publishedAt": "2024-07-16T02:33:30Z",
           "duration": 234
+        },
+        "tjyosUMovcE": {
+          "title": "『NTE』Ver.1.6予告番組",
+          "publishedAt": "2026-12-09T12:22:06Z",
+          "duration": 3488
+        },
+        "aG3ZQPqond0": {
+          "title": "【NTE】異能者の群像丨グーヘロス島探訪",
+          "publishedAt": "2026-12-09T12:15:17Z",
+          "duration": 110
+        },
+        "wHY6b9E4JSk": {
+          "title": "【NTE】ドヴォルザークについて | シグレイ",
+          "publishedAt": "2026-12-09T12:10:07Z",
+          "duration": 10
         }
       },
       "kr": {
@@ -5795,12 +5831,79 @@
           "title": "공식 PV「이상」 도시에서의 「일상」 생활 | 이환",
           "publishedAt": "2024-07-16T02:33:10Z",
           "duration": 234
+        },
+        "NVOMzgo9Bl4": {
+          "title": "「이환」1.6 버전 프리뷰 특별 방송",
+          "publishedAt": "2026-12-09T12:18:07Z",
+          "duration": 3281
+        },
+        "sAkOKhmkwww": {
+          "title": "「이환」 이능력자 IMPRESSIONS丨게흐로스 섬 방문",
+          "publishedAt": "2026-12-09T12:15:31Z",
+          "duration": 110
+        },
+        "2cWsP5AxZLE": {
+          "title": "드보르자크 IMPRESSION | 싱클레어",
+          "publishedAt": "2026-12-09T12:10:10Z",
+          "duration": 10
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "5fXPEFeXMdA",
+        "title": "NTE Esper Files | Inside Ghroth Island",
+        "publishedAt": "2026-12-09T12:15:15Z",
+        "duration": 110,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "aG3ZQPqond0",
+          "title": "【NTE】異能者の群像丨グーヘロス島探訪",
+          "publishedAt": "2026-12-09T12:15:17Z",
+          "duration": 110,
+          "offset": 0
+        },
+        "kr": {
+          "id": "sAkOKhmkwww",
+          "title": "「이환」 이능력자 IMPRESSIONS丨게흐로스 섬 방문",
+          "publishedAt": "2026-12-09T12:15:31Z",
+          "duration": 110,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "k_AKfB5slCA",
+        "title": "Impressions of Dvořák | Sinclair",
+        "publishedAt": "2026-12-09T12:10:08Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "wHY6b9E4JSk",
+          "title": "【NTE】ドヴォルザークについて | シグレイ",
+          "publishedAt": "2026-12-09T12:10:07Z",
+          "duration": 10,
+          "offset": 0
+        },
+        "kr": {
+          "id": "2cWsP5AxZLE",
+          "title": "드보르자크 IMPRESSION | 싱클레어",
+          "publishedAt": "2026-12-09T12:10:10Z",
+          "duration": 10,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "6_XhFv9cFTo",
@@ -13984,5 +14087,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T08:01:01.544Z"
+  "updatedAt": "2026-12-09T12:32:33.345Z"
 }

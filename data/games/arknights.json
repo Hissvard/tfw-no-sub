@@ -5657,6 +5657,13 @@
         "duration": 181,
         "short": false,
         "maxres": true
+      },
+      "vD0ghiulGaY": {
+        "title": "Arknights Official Trailer - #ContingencyContract Season #5 Battleplan Obliteration",
+        "publishedAt": "2026-12-09T09:00:19Z",
+        "duration": 104,
+        "short": false,
+        "maxres": false
       }
     },
     "voices": {
@@ -10105,6 +10112,11 @@
           "title": "事前登録開始記念 アニメPV 30秒",
           "publishedAt": "2019-11-20T02:58:16Z",
           "duration": 30
+        },
+        "yYOeumGeAR0": {
+          "title": "アークナイツ「危機契約#5」イベントPV",
+          "publishedAt": "2026-12-09T09:00:20Z",
+          "duration": 105
         }
       },
       "kr": {
@@ -15137,12 +15149,43 @@
           "title": "명일방주 한글 로고 공개",
           "publishedAt": "2019-09-06T09:34:07Z",
           "duration": 11
+        },
+        "4Bc94IpHk7c": {
+          "title": "[위기 협약 시즌 #5] '적묵 작전' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-09T09:02:35Z",
+          "duration": 104
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "vD0ghiulGaY",
+        "title": "Arknights Official Trailer - #ContingencyContract Season #5 Battleplan Obliteration",
+        "publishedAt": "2026-12-09T09:00:19Z",
+        "duration": 104,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "yYOeumGeAR0",
+          "title": "アークナイツ「危機契約#5」イベントPV",
+          "publishedAt": "2026-12-09T09:00:20Z",
+          "duration": 105,
+          "offset": 0
+        },
+        "kr": {
+          "id": "4Bc94IpHk7c",
+          "title": "[위기 협약 시즌 #5] '적묵 작전' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-09T09:02:35Z",
+          "duration": 104,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "KJhaeFKapNI",
@@ -33224,5 +33267,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T08:02:33.064Z"
+  "updatedAt": "2026-12-09T12:32:46.050Z"
 }

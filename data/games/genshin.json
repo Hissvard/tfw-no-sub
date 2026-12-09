@@ -16612,6 +16612,13 @@
         "duration": 164,
         "short": false,
         "maxres": true
+      },
+      "3VQ2cYJihYA": {
+        "title": "Softly snow. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-09T10:00:35Z",
+        "duration": 21,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -29900,6 +29907,11 @@
           "title": "【原神】エピソード ダニカ「氷鋒の海」",
           "publishedAt": "2026-12-09T04:00:23Z",
           "duration": 164
+        },
+        "oJRB6oPEgPo": {
+          "title": "【原神】雪は音もなく舞い落ちる。 #アナスターシャ #天理に反逆を #原神",
+          "publishedAt": "2026-12-09T10:00:20Z",
+          "duration": 21
         }
       },
       "kr": {
@@ -41817,6 +41829,11 @@
           "title": "원신 | 미호요 《원신》 트레일러 영상 첫 공개",
           "publishedAt": "2019-06-08T04:00:46Z",
           "duration": 114
+        },
+        "qGUZrAXGLJY": {
+          "title": "눈은 고요하지 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-09T10:00:23Z",
+          "duration": 21
         }
       },
       "cn": {
@@ -44585,6 +44602,32 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "3VQ2cYJihYA",
+        "title": "Softly snow. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-09T10:00:35Z",
+        "duration": 21,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "oJRB6oPEgPo",
+          "title": "【原神】雪は音もなく舞い落ちる。 #アナスターシャ #天理に反逆を #原神",
+          "publishedAt": "2026-12-09T10:00:20Z",
+          "duration": 21,
+          "offset": 0
+        },
+        "kr": {
+          "id": "qGUZrAXGLJY",
+          "title": "눈은 고요하지 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-09T10:00:23Z",
+          "duration": 21,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "GIdX66jRMM0",
@@ -106734,5 +106777,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T06:00:52.272Z"
+  "updatedAt": "2026-12-09T12:32:42.901Z"
 }
