@@ -254,8 +254,8 @@ export class PlayerView {
     }
 
     showTitles({ video, audio }) {
-        this.#elements.videoTitle.textContent = video || '…';
-        this.#elements.audioTitle.textContent = audio || '…';
+        showTitleOrPlaceholder(this.#elements.videoTitle, video, 'skeleton skeleton-line');
+        showTitleOrPlaceholder(this.#elements.audioTitle, audio, 'skeleton skeleton-line skeleton-line--short');
     }
 
     showSources({ video, audio }) {
@@ -277,6 +277,22 @@ export class PlayerView {
 
     hideLengthWarning() {
         this.#elements.lengthWarning.hidden = true;
+    }
+
+    /** Holds the group's place while the game's list is checked for other languages. */
+    showVoiceLanguagesLoading() {
+        const { voiceLanguages, voiceLanguageOptions } = this.#elements;
+        voiceLanguageOptions.replaceChildren(...[1, 2].map(() => {
+            const placeholder = document.createElement('span');
+            placeholder.className = 'segmented__option skeleton';
+            placeholder.textContent = ' ';
+            return placeholder;
+        }));
+        voiceLanguages.hidden = false;
+    }
+
+    hideVoiceLanguages() {
+        this.#elements.voiceLanguages.hidden = true;
     }
 
     showVoiceLanguages(languages, current, onChoose) {
@@ -345,4 +361,14 @@ export class PlayerView {
             onOffset(offset);
         }
     }
+}
+
+function showTitleOrPlaceholder(link, title, placeholderClass) {
+    if (title) {
+        link.textContent = title;
+        return;
+    }
+    const placeholder = document.createElement('span');
+    placeholder.className = placeholderClass;
+    link.replaceChildren(placeholder);
 }

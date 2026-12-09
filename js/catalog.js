@@ -42,6 +42,7 @@ export async function showGameList(home) {
     }
 
     empty.hidden = games.length > 0;
+    list.removeAttribute('aria-busy');
     const byName = [...games].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
     list.replaceChildren(...byName.map(renderGameCard));
     return games;
@@ -75,6 +76,7 @@ export async function openGameView(root, slug) {
     } catch {
         root.querySelector('#game-name').textContent = 'Unknown game';
         showMessage(message, `There's no list for "${slug}" here.`);
+        hideSkeletons(root);
         return { catalog: null, redraw: () => {} };
     }
 
@@ -84,7 +86,6 @@ export async function openGameView(root, slug) {
     root.querySelector('#voice-channel').replaceChildren(
         ...catalog.languages.map(language => sourcePill(catalog.channels.voices[language], language, 'voice')),
     );
-    root.querySelector('#game-sources').hidden = false;
 
     const cover = coverOf(catalog.pairs);
     if (cover) {
@@ -93,6 +94,7 @@ export async function openGameView(root, slug) {
 
     if (catalog.pairs.length === 0) {
         showMessage(message, 'No pairs yet. The list checks for new uploads every half hour.');
+        hideSkeletons(root);
         return { catalog, redraw: () => {} };
     }
 
@@ -128,7 +130,10 @@ export async function openGameView(root, slug) {
         history.replaceState(null, '', `${location.pathname}${writePeriod(location.search, period)}${location.hash}`);
         draw();
     };
-    list.hidden = false;
+    for (const placeholder of root.querySelectorAll('[data-toolbar-skeleton]')) {
+        placeholder.hidden = true;
+    }
+    list.removeAttribute('aria-busy');
 
     if (hasTabs) {
         setUpTabs(tablist, showGroup);
@@ -180,6 +185,15 @@ function showTabCounts(tablist, groups, period) {
     for (const tab of tablist.querySelectorAll('[role="tab"]')) {
         tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].filter(pair => isInPeriod(pair, period)).length;
     }
+}
+
+/** When there is no list to show, its placeholders go too. */
+function hideSkeletons(root) {
+    for (const placeholder of root.querySelectorAll('[data-toolbar-skeleton]')) {
+        placeholder.hidden = true;
+    }
+    root.querySelector('#game-sources').hidden = true;
+    root.querySelector('#pair-list').hidden = true;
 }
 
 /** Named by language, never by flag: a language's channel can belong to any country (Chinese voices come from Taiwan too). */

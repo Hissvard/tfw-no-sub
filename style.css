@@ -974,6 +974,64 @@ img {
     outline: 2px solid var(--accent);
 }
 
+/* Placeholders for what loads after the page, so the layout doesn't jump when it arrives. */
+.skeleton {
+    background: linear-gradient(90deg, var(--surface) 30%, var(--surface-raised) 50%, var(--surface) 70%) 0 0 / 300% 100%;
+    animation: skeleton 1.4s ease-in-out infinite;
+}
+
+@keyframes skeleton {
+    from {
+        background-position: 100% 0;
+    }
+
+    to {
+        background-position: 0 0;
+    }
+}
+
+.skeleton-card {
+    display: block;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius);
+}
+
+.skeleton-line {
+    display: inline-block;
+    width: min(24rem, 70%);
+    height: 0.9em;
+    border-radius: 6px;
+    vertical-align: middle;
+}
+
+.skeleton-line--short {
+    width: min(16rem, 45%);
+}
+
+.video-grid .skeleton-line {
+    display: block;
+    margin-top: 0.6rem;
+}
+
+.skeleton-pill {
+    display: inline-block;
+    width: 6.25rem;
+    height: 1.85rem;
+    border-radius: 999px;
+}
+
+.skeleton-tabs {
+    width: 13rem;
+    height: 3.1rem;
+    border-radius: 999px;
+}
+
+.skeleton-filters {
+    width: 15rem;
+    height: 2.5rem;
+    border-radius: 999px;
+}
+
 @media (max-width: 64rem) {
     .player-layout {
         grid-template-columns: minmax(0, 1fr);
@@ -1042,5 +1100,9 @@ img {
     *::before,
     *::after {
         transition: none !important;
+    }
+
+    .skeleton {
+        animation: none;
     }
 }

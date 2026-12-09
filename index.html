@@ -31,7 +31,16 @@
     <main id="home" class="view" hidden>
         <section class="section section--first" aria-labelledby="games-heading">
             <h1 id="games-heading" class="section__title">Games</h1>
-            <ul id="games-list" class="game-grid"></ul>
+            <ul id="games-list" class="game-grid" aria-busy="true">
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+                <li><span class="skeleton skeleton-card"></span></li>
+            </ul>
             <p id="games-empty" class="empty" hidden>No games yet.</p>
         </section>
 
@@ -68,20 +77,22 @@
             <a class="back" href="./">All games</a>
             <div class="game-hero__text">
                 <h1 id="game-name" class="game-hero__name">&#8230;</h1>
-                <div id="game-sources" class="game-sources" hidden>
+                <div id="game-sources" class="game-sources">
                     <div class="game-sources__group">
                         <span class="game-sources__label">Video</span>
-                        <span id="picture-channel" class="game-sources__pills"></span>
+                        <span id="picture-channel" class="game-sources__pills"><span class="skeleton skeleton-pill"></span></span>
                     </div>
                     <div class="game-sources__group">
                         <span class="game-sources__label">Voice</span>
-                        <span id="voice-channel" class="game-sources__pills"></span>
+                        <span id="voice-channel" class="game-sources__pills"><span class="skeleton skeleton-pill"></span><span class="skeleton skeleton-pill"></span><span class="skeleton skeleton-pill"></span></span>
                     </div>
                 </div>
             </div>
         </header>
         <p id="game-message" class="empty" hidden></p>
         <div class="game-toolbar">
+            <span class="skeleton skeleton-tabs" data-toolbar-skeleton></span>
+            <span class="skeleton skeleton-filters" data-toolbar-skeleton></span>
             <div id="game-tabs" class="tabs" role="tablist" aria-label="Video type" hidden>
                 <button id="tab-videos" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="videos">Videos <span class="tabs__count"></span></button>
                 <button id="tab-shorts" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="shorts">Shorts <span class="tabs__count"></span></button>
@@ -91,7 +102,38 @@
                 <select id="period-month" class="periods__select" aria-label="Month"></select>
             </div>
         </div>
-        <ul id="pair-list" class="video-grid" hidden></ul>
+        <ul id="pair-list" class="video-grid" aria-busy="true">
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+            <li>
+                <span class="skeleton skeleton-card"></span>
+                <span class="skeleton skeleton-line"></span>
+                <span class="skeleton skeleton-line skeleton-line--short"></span>
+            </li>
+        </ul>
         <p id="period-empty" class="empty" hidden>Nothing from this period here.</p>
     </main>
 
@@ -120,8 +162,8 @@
                         aria-valuemin="-3600" aria-valuemax="3600" aria-valuenow="0"></canvas>
                 </div>
                 <div class="player-titles">
-                    <h1 class="player-titles__picture"><a id="video-title" class="source-link" target="_blank" rel="noopener noreferrer">&#8230;</a></h1>
-                    <p class="player-titles__voice"><a id="audio-title" class="source-link" target="_blank" rel="noopener noreferrer">&#8230;</a></p>
+                    <h1 class="player-titles__picture"><a id="video-title" class="source-link" target="_blank" rel="noopener noreferrer"><span class="skeleton skeleton-line"></span></a></h1>
+                    <p class="player-titles__voice"><a id="audio-title" class="source-link" target="_blank" rel="noopener noreferrer"><span class="skeleton skeleton-line skeleton-line--short"></span></a></p>
                 </div>
             </div>
 

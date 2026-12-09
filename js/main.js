@@ -129,6 +129,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
         try {
             catalog = await loadCatalog(game);
         } catch {
+            view.hideVoiceLanguages();
             return;
         }
         const entry = catalog.pairs.find(candidate => candidate.picture.id === video);
@@ -137,6 +138,8 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
         const available = catalog.languages.filter(language => Object.hasOwn(voices, language));
         if (playing && available.length > 1) {
             view.showVoiceLanguages(available, playing, language => switchVoice(language, voices[language]));
+        } else {
+            view.hideVoiceLanguages();
         }
     }
 
@@ -188,6 +191,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
 
     if (game) {
         view.showBackLink(listHrefFor(game), 'Back to the list');
+        view.showVoiceLanguagesLoading();
     }
     view.showSources(pair);
     view.showOffset(offset);
