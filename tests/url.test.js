@@ -1,7 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-    buildGameSearch,
+    gameHref,
+    pairHref,
+    pathWithinSite,
+    readLocation,
     buildSearch,
     formatOffset,
     parseCaptionLang,
@@ -186,7 +189,7 @@ test('parseGameSlug accepts config slugs only', () => {
 });
 
 test('game links carry the slug', () => {
-    assert.equal(buildGameSearch('wuthering-waves'), '?g=wuthering-waves');
+    assert.equal(gameHref('wuthering-waves'), 'g/wuthering-waves/');
     assert.equal(readParams('?g=wuthering-waves').game, 'wuthering-waves');
     assert.equal(
         buildSearch({ video: ID, audio: 'abcdefghijk', game: 'wuthering-waves' }),
@@ -199,4 +202,24 @@ test('subtitles are off unless the link asks for them', () => {
     assert.equal(readParams(`?v=${ID}&a=abcdefghijk&subs=1`).subtitles, true);
     assert.equal(buildSearch({ video: ID, audio: 'abcdefghijk', subtitles: false }), `?v=${ID}&a=abcdefghijk`);
     assert.equal(buildSearch({ video: ID, audio: 'abcdefghijk', subtitles: true }), `?v=${ID}&a=abcdefghijk&subs=1`);
+});
+
+test('game and catalog video pages are read from the path', () => {
+    assert.equal(readLocation('g/wuwer/', '').game, 'wuwer');
+    const pair = readLocation(`w/${ID}/`, '?a=abcdefghijk&o=1.5&g=wuwer');
+    assert.deepEqual([pair.video, pair.audio, pair.offset, pair.game, pair.complete], [ID, 'abcdefghijk', 1.5, 'wuwer', true]);
+    assert.equal(readLocation('', `?v=${ID}&a=abcdefghijk`).complete, true);
+    assert.equal(readLocation('w/not-an-id/', '?a=abcdefghijk').complete, false);
+    assert.equal(readLocation('g/../secrets/', '').game, null);
+});
+
+test('catalog videos link to their own page, other pairs to the root', () => {
+    assert.equal(pairHref({ video: ID, audio: 'abcdefghijk', offset: 2, game: 'wuwer' }), `w/${ID}/?a=abcdefghijk&o=2&g=wuwer`);
+    assert.equal(pairHref({ video: ID, audio: 'abcdefghijk' }), `?v=${ID}&a=abcdefghijk`);
+});
+
+test('the path within the site ignores where the site is hosted', () => {
+    assert.equal(pathWithinSite('/tfw-no-sub/w/abc/', 'https://x.github.io/tfw-no-sub/'), 'w/abc/');
+    assert.equal(pathWithinSite('/tfw-no-sub/', 'https://x.github.io/tfw-no-sub/?g=a'), '');
+    assert.equal(pathWithinSite('/g/zzz/', 'http://localhost:8417/'), 'g/zzz/');
 });

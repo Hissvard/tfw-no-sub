@@ -80,7 +80,46 @@ export function readParams(search) {
     };
 }
 
-export function buildSearch({
+/**
+ * Game and catalog video pages also live at `g/<slug>/` and `w/<video ID>/`, so a shared link gets
+ * a preview of its own (see scripts/build-site.js). The path is relative to the site root.
+ */
+export function readLocation(path, search) {
+    const params = new URLSearchParams(search);
+    const [, kind, value] = /^([gw])\/([^/]+)\/?$/.exec(path) ?? [];
+    if (kind === 'g') {
+        params.set('g', value);
+    } else if (kind === 'w') {
+        params.set('v', value);
+    }
+    return readParams(`?${params}`);
+}
+
+/** The part of a page's path after the site root, which the page's base URL points to. */
+export function pathWithinSite(pathname, baseUri) {
+    const root = new URL('.', baseUri).pathname;
+    return pathname.startsWith(root) ? pathname.slice(root.length) : '';
+}
+
+export function buildSearch(pair) {
+    return `?${pairParams(pair)}`;
+}
+
+/** Relative to the site root. Only catalog videos have a page of their own; other pairs stay on the root. */
+export function pairHref(pair) {
+    if (!pair.game) {
+        return buildSearch(pair);
+    }
+    const params = pairParams(pair);
+    params.delete('v');
+    return `w/${encodeURIComponent(pair.video)}/?${params}`;
+}
+
+export function gameHref(game) {
+    return `g/${encodeURIComponent(game)}/`;
+}
+
+function pairParams({
     video,
     audio,
     offset = DEFAULT_OFFSET,
@@ -106,8 +145,7 @@ export function buildSearch({
     if (debug) {
         params.set('debug', '1');
     }
-
-    return `?${params}`;
+    return params;
 }
 
 export function youtubeVideoUrl(id) {
@@ -116,10 +154,6 @@ export function youtubeVideoUrl(id) {
 
 export function youtubeChannelUrl(channelId) {
     return `https://www.youtube.com/channel/${encodeURIComponent(channelId)}`;
-}
-
-export function buildGameSearch(game) {
-    return `?${new URLSearchParams({ g: game })}`;
 }
 
 function toUrl(text) {

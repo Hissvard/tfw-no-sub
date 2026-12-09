@@ -1,4 +1,4 @@
-import { buildGameSearch, buildSearch, readParams, youtubeChannelUrl } from './url.js';
+import { gameHref, pairHref, pathWithinSite, youtubeChannelUrl } from './url.js';
 import { chooseVoiceLanguage, languageName, readPreferredLanguage } from './voices.js';
 
 const GAMES_URL = 'data/games.json';
@@ -115,7 +115,7 @@ export async function openGameView(root, slug) {
 
     list.addEventListener('click', event => {
         if (event.target.closest('.video-card')) {
-            rememberListPosition();
+            rememberListPosition(slug);
         }
     });
     restoreListPosition();
@@ -141,8 +141,8 @@ function channelLink({ id, title }) {
  * Where the list was left when a video was opened. The list is drawn after its data arrives,
  * too late for the browser's own scroll restoration, so the position is kept here instead.
  */
-function rememberListPosition() {
-    writeStorage(LIST_POSITION_KEY, JSON.stringify({ url: currentListUrl(), scrollY }));
+function rememberListPosition(game) {
+    writeStorage(LIST_POSITION_KEY, JSON.stringify({ game, url: currentListUrl(), scrollY }));
 }
 
 function restoreListPosition() {
@@ -165,7 +165,7 @@ export function forgetListPosition() {
 /** Back from a video, to the list and tab it was opened from when there is one. */
 export function listHrefFor(game) {
     const saved = readListPosition();
-    return saved && readParams(saved.url.split('#')[0]).game === game ? saved.url : buildGameSearch(game);
+    return saved?.game === game ? saved.url : gameHref(game);
 }
 
 function readListPosition() {
@@ -184,8 +184,9 @@ function writeStorage(key, value) {
     }
 }
 
+/** Relative to the site root, like every link the site makes. */
 function currentListUrl() {
-    return `${location.search}${location.hash}`;
+    return `${pathWithinSite(location.pathname, document.baseURI)}${location.search}${location.hash}`;
 }
 
 /** The selected tab lives in the hash, so going back from a Short returns to the Shorts tab. */
@@ -221,7 +222,7 @@ function setUpTabs(tablist, groups, showGroup) {
 }
 
 function renderGameCard(game) {
-    const link = element('a', 'game-card', { href: buildGameSearch(game.slug) });
+    const link = element('a', 'game-card', { href: gameHref(game.slug) });
     if (game.cover) {
         link.append(element('img', 'game-card__image', { src: thumbnailUrl(game.cover), alt: '' }));
     }
@@ -238,7 +239,7 @@ function renderVideoCard({ picture, voices }, { slug, subtitles, languages }, pr
     const language = chooseVoiceLanguage(voices, languages, preferred);
     const voice = voices[language];
     const link = element('a', 'video-card', {
-        href: buildSearch({ video: picture.id, audio: voice.id, offset: voice.offset, subtitles, game: slug }),
+        href: pairHref({ video: picture.id, audio: voice.id, offset: voice.offset, subtitles, game: slug }),
     });
 
     const thumb = element('span', 'video-card__thumb');

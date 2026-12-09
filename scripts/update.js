@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { updateGame } from './lib/game-update.js';
 import { fetchFeed } from './lib/rss.js';
 import { checkShort } from './lib/shorts.js';
+import { checkMaxresThumbnail } from './lib/thumbnails.js';
 import { YouTubeApi } from './lib/youtube-api.js';
 import { coverOf } from '../js/catalog.js';
 
@@ -37,7 +38,7 @@ for (const game of games) {
     let catalog = previous;
 
     try {
-        catalog = await updateGame(game, previous, { api, fetchFeed, checkShort });
+        catalog = await updateGame(game, previous, { api, fetchFeed, checkShort, checkMaxresThumbnail });
         const changed = await writeIfChanged(file, catalog, previous);
         console.log(`${game.slug}: ${catalog.pairs.length} pairs${changed ? ', updated' : ', unchanged'}`);
     } catch (error) {

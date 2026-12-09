@@ -1,4 +1,4 @@
-import { buildSearch, readParams, roundOffset } from './url.js';
+import { buildSearch, pairHref, pathWithinSite, readLocation, roundOffset } from './url.js';
 import { forgetListPosition, listHrefFor, loadCatalog, openGameView, showGameList } from './catalog.js';
 import { createPlayer, loadYouTubeApi } from './youtube.js';
 import { SyncEngine, SyncStatus } from './sync.js';
@@ -11,12 +11,13 @@ const DEFAULT_VOLUME = 80;
 const EDIT_HASH = '#edit';
 const APP_NAME = 'TfwNoSub';
 
-const params = readParams(location.search);
+const readCurrentLocation = () => readLocation(pathWithinSite(location.pathname, document.baseURI), location.search);
+const params = readCurrentLocation();
 const currentView = chooseView(params, location.hash);
 
 // The edit link differs from the share link only by its hash, which doesn't reload the page by itself.
 addEventListener('hashchange', () => {
-    if (chooseView(readParams(location.search), location.hash) !== currentView) {
+    if (chooseView(readCurrentLocation(), location.hash) !== currentView) {
         location.reload();
     }
 });
@@ -68,7 +69,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     const pair = { video, audio, offset, captionLang, subtitles, game };
     const titles = { video: '', audio: '' };
     let lengthsChecked = false;
-    const shareUrl = () => `${location.origin}${location.pathname}${buildSearch(pair)}`;
+    const shareUrl = () => new URL(pairHref(pair), document.baseURI).href;
 
     const view = new PlayerView(document.getElementById('player'), {
         debug,
@@ -119,7 +120,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
         view.showSources(pair);
         view.showOffset(pair.offset);
         view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
-        history.replaceState(null, '', buildSearch({ ...pair, debug }));
+        history.replaceState(null, '', pairHref({ ...pair, debug }));
     }
 
     /** Only for a video from a game's list, and only when the list has it in more than one language. */

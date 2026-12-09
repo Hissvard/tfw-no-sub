@@ -30,8 +30,8 @@ test('parseFeed reads entries and skips the channel header', () => {
     ]);
 });
 
-function fakeSources({ uploads, feeds, videos, shorts = {} }) {
-    const calls = { resolveChannel: [], listUploadIds: [], fetchVideos: [], fetchFeed: [], checkShort: [] };
+function fakeSources({ uploads, feeds, videos, shorts = {}, maxres = {} }) {
+    const calls = { resolveChannel: [], listUploadIds: [], fetchVideos: [], fetchFeed: [], checkShort: [], checkMaxresThumbnail: [] };
     const api = {
         async resolveChannel(reference) {
             calls.resolveChannel.push(reference);
@@ -54,7 +54,11 @@ function fakeSources({ uploads, feeds, videos, shorts = {} }) {
         calls.checkShort.push(id);
         return id in shorts ? shorts[id] : false;
     };
-    return { api, fetchFeed, checkShort, calls };
+    const checkMaxresThumbnail = async id => {
+        calls.checkMaxresThumbnail.push(id);
+        return id in maxres ? maxres[id] : true;
+    };
+    return { api, fetchFeed, checkShort, checkMaxresThumbnail, calls };
 }
 
 const finished = (publishedAt, duration) => ({ title: 't', publishedAt, duration, finished: true });
@@ -245,4 +249,29 @@ test('videos already classified are not checked again', async () => {
     await updateGame(GAME, previous, sources);
 
     assert.equal(calls.checkShort.length, 0);
+});
+
+test('each picture video is checked once for a large thumbnail', async () => {
+    const { calls, ...sources } = fakeSources({
+        uploads: { 'uploads@en': ['big', 'small', 'unknown'], 'uploads@jp': ['jp1'] },
+        feeds: {},
+        videos: {
+            big: finished('2026-01-01T00:00:00Z', 600),
+            small: finished('2026-01-02T00:00:00Z', 600),
+            unknown: finished('2026-01-03T00:00:00Z', 600),
+            jp1: finished('2026-01-01T00:00:01Z', 600),
+        },
+        maxres: { small: false, unknown: null },
+    });
+
+    const catalog = await updateGame(GAME, null, sources);
+
+    assert.deepEqual(calls.checkMaxresThumbnail.sort(), ['big', 'small', 'unknown']);
+    const { picture } = catalog.videos;
+    assert.deepEqual([picture.big.maxres, picture.small.maxres, picture.unknown.maxres], [true, false, undefined]);
+    assert.equal(catalog.pairs.find(pair => pair.picture.id === 'big').picture.maxres, true);
+
+    const { calls: later, ...again } = fakeSources({ uploads: {}, feeds: { 'id@en': ['big'], 'id@jp': [] }, videos: {} });
+    await updateGame(GAME, catalog, again);
+    assert.deepEqual(later.checkMaxresThumbnail, ['unknown']);
 });

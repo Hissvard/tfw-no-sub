@@ -1,9 +1,9 @@
 import { pairVideos } from './pairing.js';
 import { SHORT_MAX_SECONDS } from './shorts.js';
 
-// Spreads the first classification of a big channel over a few runs instead of one burst of requests.
-const MAX_SHORT_CHECKS_PER_RUN = 2500;
-const SHORT_CHECK_CONCURRENCY = 8;
+// Spreads the first checks of a big channel over a few runs instead of one burst of requests.
+const MAX_CHECKS_PER_RUN = 2500;
+const CHECK_CONCURRENCY = 8;
 const DEFAULT_VOICE_LANGUAGE = 'jp';
 
 /** `voice` is a single channel (Japanese) or one channel per language, in the order they are offered. */
@@ -26,6 +26,7 @@ export async function updateGame(game, previous, sources) {
     }
 
     await classifyShorts(picture.videos, sources.checkShort);
+    await checkEach(picture.videos, 'maxres', sources.checkMaxresThumbnail);
 
     const catalog = {
         slug: game.slug,
@@ -103,28 +104,26 @@ function previousVoice(previous, reference) {
 
 /** A pair is a Short when the video side is: that's the one the page shows. */
 async function classifyShorts(videos, checkShort) {
-    const pending = [];
-    for (const [id, video] of Object.entries(videos)) {
-        if (video.short !== undefined) {
-            continue;
-        }
-        if (video.duration > SHORT_MAX_SECONDS) {
+    for (const video of Object.values(videos)) {
+        if (video.short === undefined && video.duration > SHORT_MAX_SECONDS) {
             video.short = false;
-        } else {
-            pending.push(id);
         }
     }
+    await checkEach(videos, 'short', checkShort);
+}
 
-    const queue = pending.slice(0, MAX_SHORT_CHECKS_PER_RUN);
+/** Sets `field` on each video that doesn't have it yet. A null answer leaves it unset, for a later run. */
+async function checkEach(videos, field, check) {
+    const queue = Object.keys(videos).filter(id => videos[id][field] === undefined).slice(0, MAX_CHECKS_PER_RUN);
     const worker = async () => {
         for (let id = queue.shift(); id; id = queue.shift()) {
-            const short = await checkShort(id).catch(() => null);
-            if (short !== null) {
-                videos[id].short = short;
+            const answer = await check(id).catch(() => null);
+            if (answer !== null) {
+                videos[id][field] = answer;
             }
         }
     };
-    await Promise.all(Array.from({ length: SHORT_CHECK_CONCURRENCY }, worker));
+    await Promise.all(Array.from({ length: CHECK_CONCURRENCY }, worker));
 }
 
 async function addVideos(api, ids, known, unavailable) {
