@@ -33,6 +33,11 @@
     box-sizing: border-box;
 }
 
+/* Room for the scrollbar is kept on every page, so the centred layout doesn't shift when a list makes the page scroll. */
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     margin: 0;
     min-height: 100svh;
@@ -87,13 +92,14 @@ img {
     border: 0;
 }
 
+/* A fixed height: the voice dropdown, taller than the logo, only shows on some pages and after the data loads. */
 .topbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: var(--page);
+    height: 4.375rem;
     margin: 0 auto;
-    padding: 1.1rem 0;
 }
 
 .brand {
