@@ -116,6 +116,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     }
 
     function showPair() {
+        view.showSources(pair);
         view.showOffset(pair.offset);
         view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
         history.replaceState(null, '', buildSearch({ ...pair, debug }));
@@ -187,6 +188,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     if (game) {
         view.showBackLink(listHrefFor(game), 'Back to the list');
     }
+    view.showSources(pair);
     view.showOffset(offset);
     view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
     view.showVolume(readStoredVolume());

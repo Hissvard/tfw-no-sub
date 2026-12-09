@@ -1,4 +1,4 @@
-import { formatOffset, parseOffset, parseVideoId } from './url.js';
+import { formatOffset, parseOffset, parseVideoId, youtubeVideoUrl } from './url.js';
 import { SyncStatus } from './sync.js';
 import { languageName } from './voices.js';
 
@@ -256,6 +256,11 @@ export class PlayerView {
     showTitles({ video, audio }) {
         this.#elements.videoTitle.textContent = video || '…';
         this.#elements.audioTitle.textContent = audio || '…';
+    }
+
+    showSources({ video, audio }) {
+        this.#elements.videoTitle.href = youtubeVideoUrl(video);
+        this.#elements.audioTitle.href = youtubeVideoUrl(audio);
     }
 
     showOffset(offset) {

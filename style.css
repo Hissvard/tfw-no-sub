@@ -386,6 +386,16 @@ img {
     color: #d2d6df;
 }
 
+.source-link {
+    text-decoration: none;
+}
+
+.source-link:hover,
+.source-link:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
 .tabs {
     display: flex;
     gap: 0.35rem;

@@ -110,6 +110,14 @@ export function buildSearch({
     return `?${params}`;
 }
 
+export function youtubeVideoUrl(id) {
+    return `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+}
+
+export function youtubeChannelUrl(channelId) {
+    return `https://www.youtube.com/channel/${encodeURIComponent(channelId)}`;
+}
+
 export function buildGameSearch(game) {
     return `?${new URLSearchParams({ g: game })}`;
 }

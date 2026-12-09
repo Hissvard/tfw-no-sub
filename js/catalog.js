@@ -1,4 +1,4 @@
-import { buildGameSearch, buildSearch, readParams } from './url.js';
+import { buildGameSearch, buildSearch, readParams, youtubeChannelUrl } from './url.js';
 import { chooseVoiceLanguage, languageName, readPreferredLanguage } from './voices.js';
 
 const GAMES_URL = 'data/games.json';
@@ -79,8 +79,8 @@ export async function openGameView(root, slug) {
 
     document.title = `${catalog.name} · TfwNoSub`;
     root.querySelector('#game-name').textContent = catalog.name;
-    root.querySelector('#picture-channel').textContent = catalog.channels.picture.title;
-    root.querySelector('#voice-channel').textContent = describeVoiceChannels(catalog);
+    root.querySelector('#picture-channel').replaceChildren(channelLink(catalog.channels.picture));
+    root.querySelector('#voice-channel').replaceChildren(...voiceChannelLinks(catalog));
     root.querySelector('#game-sources').hidden = false;
 
     const cover = coverOf(catalog.pairs);
@@ -122,11 +122,19 @@ export async function openGameView(root, slug) {
     return { catalog, redraw: () => showGroup(shownGroup) };
 }
 
-function describeVoiceChannels({ languages, channels }) {
+function voiceChannelLinks({ languages, channels }) {
     if (languages.length === 1) {
-        return channels.voices[languages[0]].title;
+        return [channelLink(channels.voices[languages[0]])];
     }
-    return languages.map(language => `${channels.voices[language].title} (${languageName(language)})`).join(', ');
+    return languages.flatMap((language, index) => [
+        ...(index > 0 ? [', '] : []),
+        channelLink(channels.voices[language]),
+        ` (${languageName(language)})`,
+    ]);
+}
+
+function channelLink({ id, title }) {
+    return element('a', 'source-link', { href: youtubeChannelUrl(id), target: '_blank', rel: 'noopener noreferrer' }, title);
 }
 
 /**
