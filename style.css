@@ -47,7 +47,8 @@ body {
 }
 
 button,
-input {
+input,
+select {
     font: inherit;
     color: inherit;
 }
@@ -99,6 +100,31 @@ img {
     font: 700 1.6rem/1 var(--display);
     text-decoration: none;
     letter-spacing: 0.01em;
+}
+
+.voice-preference {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.92rem;
+}
+
+.voice-preference__select {
+    padding: 0.4rem 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-small);
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.voice-preference__select:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgb(255 210 63 / 0.2);
 }
 
 .brand__accent {
@@ -475,9 +501,66 @@ img {
     text-overflow: ellipsis;
 }
 
+.video-card__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
 .video-card__date {
     color: #8a90a0;
     font-size: 0.85rem;
+}
+
+.language-tags {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.language-tag {
+    padding: 0.05rem 0.35rem;
+    border-radius: 4px;
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: #8a90a0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.language-tag--playing {
+    background: var(--surface-raised);
+    box-shadow: none;
+    color: var(--text);
+}
+
+.segmented {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border-radius: var(--radius-small);
+    background: var(--surface);
+    box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.segmented__option {
+    flex: 1;
+    padding: 0.45rem 0.6rem;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 700;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.segmented__option:hover {
+    color: var(--text);
+}
+
+.segmented__option[aria-pressed="true"] {
+    background: var(--accent-gradient);
+    color: var(--on-accent);
 }
 
 .view--player {

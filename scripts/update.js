@@ -49,6 +49,7 @@ for (const game of games) {
         index.push({
             slug: game.slug,
             name: game.name,
+            languages: catalog.languages ?? ['jp'],
             pairCount: catalog.pairs.length,
             latest: catalog.pairs[0]?.picture.publishedAt ?? null,
             cover: coverOf(catalog.pairs),

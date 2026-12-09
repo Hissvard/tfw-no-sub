@@ -4,7 +4,10 @@
             "slug": "wuwer",
             "name": "Wuthering Waves",
             "picture": "@WutheringWaves",
-            "voice": "@wutheringwaves3352",
+            "voice": {
+                "jp": "@wutheringwaves3352",
+                "cn": "@WutheringWaves.ZH.official"
+            },
             "matching": {
                 "maxPublishGapHours": 48,
                 "maxDurationGapSeconds": 10

@@ -95,6 +95,22 @@ export class SyncEngine {
         }
     }
 
+    /** Swaps the voice for another upload of the same video, picking up where the picture is. */
+    switchAudio(videoId, offset) {
+        this.#offset = offset;
+        this.#consecutiveResyncs = 0;
+        this.#lastResyncReason = 'voice switched';
+        const startSeconds = Math.max(0, this.#video.getCurrentTime() + offset);
+
+        if (this.#masterState === PlayerState.PLAYING) {
+            // The new video starts playing on its own; the cooldown leaves it time to load before drift is measured.
+            this.#cooldownUntil = performance.now() + RESYNC_COOLDOWN_MS;
+            this.#audio.loadVideoById({ videoId, startSeconds });
+        } else {
+            this.#audio.cueVideoById({ videoId, startSeconds });
+        }
+    }
+
     changeVolume(level) {
         this.#audio.setVolume(level);
         if (level === 0) {

@@ -1,5 +1,6 @@
 import { formatOffset, parseOffset, parseVideoId } from './url.js';
 import { SyncStatus } from './sync.js';
+import { languageName } from './voices.js';
 
 const COPIED_LABEL_MS = 2000;
 
@@ -45,6 +46,20 @@ export function announce(message) {
     requestAnimationFrame(() => {
         region.textContent = message;
     });
+}
+
+/** The site-wide voice language, in the top bar. Only shown when there is more than one to pick from. */
+export function showVoicePreference(languages, current, onChange) {
+    const root = document.getElementById('voice-preference');
+    const select = document.getElementById('voice-preference-select');
+    if (languages.length < 2) {
+        root.hidden = true;
+        return;
+    }
+    select.replaceChildren(...languages.map(language => new Option(languageName(language), language)));
+    select.value = languages.includes(current) ? current : languages[0];
+    select.onchange = () => onChange(select.value);
+    root.hidden = false;
 }
 
 export class LandingView {
@@ -158,6 +173,8 @@ export class PlayerView {
             debugStatus: root.querySelector('#debug-status'),
             back: root.querySelector('#player-back'),
             lengthWarning: root.querySelector('#length-warning'),
+            voiceLanguages: root.querySelector('#voice-languages'),
+            voiceLanguageOptions: root.querySelector('#voice-language-options'),
             videoTitle: root.querySelector('#video-title'),
             audioTitle: root.querySelector('#audio-title'),
             debug: root.querySelector('#debug'),
@@ -251,6 +268,31 @@ export class PlayerView {
     showLengthWarning(message) {
         this.#elements.lengthWarning.textContent = message;
         this.#elements.lengthWarning.hidden = false;
+    }
+
+    hideLengthWarning() {
+        this.#elements.lengthWarning.hidden = true;
+    }
+
+    showVoiceLanguages(languages, current, onChoose) {
+        const { voiceLanguages, voiceLanguageOptions } = this.#elements;
+        voiceLanguageOptions.replaceChildren(...languages.map(language => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'segmented__option';
+            button.dataset.language = language;
+            button.textContent = languageName(language);
+            button.addEventListener('click', () => onChoose(language));
+            return button;
+        }));
+        voiceLanguages.hidden = false;
+        this.showVoiceLanguage(current);
+    }
+
+    showVoiceLanguage(current) {
+        for (const button of this.#elements.voiceLanguageOptions.children) {
+            button.setAttribute('aria-pressed', String(button.dataset.language === current));
+        }
     }
 
     showVolume(level) {

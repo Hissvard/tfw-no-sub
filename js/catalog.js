@@ -1,4 +1,5 @@
 import { buildGameSearch, buildSearch, readParams } from './url.js';
+import { chooseVoiceLanguage, languageName, readPreferredLanguage } from './voices.js';
 
 const GAMES_URL = 'data/games.json';
 const gameUrl = slug => `data/games/${slug}.json`;
@@ -42,25 +43,44 @@ export async function showGameList(home) {
     empty.hidden = games.length > 0;
     const byName = [...games].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
     list.replaceChildren(...byName.map(renderGameCard));
+    return games;
 }
 
+export async function loadCatalog(slug) {
+    return normalizeCatalog(await fetchJson(gameUrl(slug)));
+}
+
+/** Catalogs written before games had several voice languages have a single Japanese voice per pair. */
+function normalizeCatalog(catalog) {
+    if (catalog.languages) {
+        return catalog;
+    }
+    return {
+        ...catalog,
+        languages: ['jp'],
+        channels: { picture: catalog.channels.picture, voices: { jp: catalog.channels.voice } },
+        pairs: catalog.pairs.map(({ picture, voice, offset }) => ({ picture, voices: { jp: { ...voice, offset } } })),
+    };
+}
+
+/** Resolves to the game's catalog and a function that redraws the list after the voice preference changes. */
 export async function openGameView(root, slug) {
     root.hidden = false;
     const message = root.querySelector('#game-message');
     let catalog;
 
     try {
-        catalog = await fetchJson(gameUrl(slug));
+        catalog = await loadCatalog(slug);
     } catch {
         root.querySelector('#game-name').textContent = 'Unknown game';
         showMessage(message, `There's no list for "${slug}" here.`);
-        return;
+        return { catalog: null, redraw: () => {} };
     }
 
     document.title = `${catalog.name} · TfwNoSub`;
     root.querySelector('#game-name').textContent = catalog.name;
     root.querySelector('#picture-channel').textContent = catalog.channels.picture.title;
-    root.querySelector('#voice-channel').textContent = catalog.channels.voice.title;
+    root.querySelector('#voice-channel').textContent = describeVoiceChannels(catalog);
     root.querySelector('#game-sources').hidden = false;
 
     const cover = coverOf(catalog.pairs);
@@ -70,7 +90,7 @@ export async function openGameView(root, slug) {
 
     if (catalog.pairs.length === 0) {
         showMessage(message, 'No pairs yet. The list checks for new uploads every half hour.');
-        return;
+        return { catalog, redraw: () => {} };
     }
 
     const groups = {
@@ -78,8 +98,11 @@ export async function openGameView(root, slug) {
         shorts: catalog.pairs.filter(pair => pair.picture.short),
     };
     const list = root.querySelector('#pair-list');
+    let shownGroup = null;
     const showGroup = name => {
-        list.replaceChildren(...groups[name].map(pair => renderVideoCard(pair, slug, catalog.subtitles)));
+        shownGroup = name;
+        const preferred = readPreferredLanguage();
+        list.replaceChildren(...groups[name].map(pair => renderVideoCard(pair, catalog, preferred)));
         list.classList.toggle('video-grid--shorts', name === 'shorts');
     };
     list.hidden = false;
@@ -96,6 +119,14 @@ export async function openGameView(root, slug) {
         }
     });
     restoreListPosition();
+    return { catalog, redraw: () => showGroup(shownGroup) };
+}
+
+function describeVoiceChannels({ languages, channels }) {
+    if (languages.length === 1) {
+        return channels.voices[languages[0]].title;
+    }
+    return languages.map(language => `${channels.voices[language].title} (${languageName(language)})`).join(', ');
 }
 
 /**
@@ -195,9 +226,11 @@ function renderGameCard(game) {
     return wrapInItem(link);
 }
 
-function renderVideoCard({ picture, voice, offset }, slug, subtitles) {
+function renderVideoCard({ picture, voices }, { slug, subtitles, languages }, preferred) {
+    const language = chooseVoiceLanguage(voices, languages, preferred);
+    const voice = voices[language];
     const link = element('a', 'video-card', {
-        href: buildSearch({ video: picture.id, audio: voice.id, offset, subtitles, game: slug }),
+        href: buildSearch({ video: picture.id, audio: voice.id, offset: voice.offset, subtitles, game: slug }),
     });
 
     const thumb = element('span', 'video-card__thumb');
@@ -206,13 +239,27 @@ function renderVideoCard({ picture, voice, offset }, slug, subtitles) {
         element('span', 'video-card__length', {}, formatDuration(picture.duration)),
     );
 
+    const meta = element('span', 'video-card__meta');
+    meta.append(element('time', 'video-card__date', { dateTime: picture.publishedAt }, formatDate(picture.publishedAt)));
+    if (languages.length > 1) {
+        meta.append(renderLanguageTags(languages.filter(code => Object.hasOwn(voices, code)), language));
+    }
+
     link.append(
         thumb,
         element('span', 'video-card__title', {}, picture.title),
         element('span', 'video-card__voice', {}, voice.title),
-        element('time', 'video-card__date', { dateTime: picture.publishedAt }, formatDate(picture.publishedAt)),
+        meta,
     );
     return wrapInItem(link);
+}
+
+function renderLanguageTags(available, playing) {
+    const tags = element('span', 'language-tags', { title: `Voice in ${available.map(languageName).join(', ')}` });
+    for (const code of available) {
+        tags.append(element('span', code === playing ? 'language-tag language-tag--playing' : 'language-tag', {}, code.toUpperCase()));
+    }
+    return tags;
 }
 
 /** Shorts have vertical thumbnails, so the latest regular video makes a better wide cover. */

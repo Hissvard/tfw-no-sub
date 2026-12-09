@@ -3,13 +3,20 @@
     {
       "slug": "wuwer",
       "name": "Wuthering Waves",
-      "pairCount": 671,
-      "latest": "2026-12-08T04:00:28Z",
+      "languages": [
+        "jp",
+        "cn"
+      ],
+      "pairCount": 696,
+      "latest": "2026-12-09T04:00:32Z",
       "cover": "b3n6VvCsGxg"
     },
     {
       "slug": "nte",
       "name": "Neverness to Everness",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 317,
       "latest": "2026-12-08T03:00:36Z",
       "cover": "6_XhFv9cFTo"
@@ -17,6 +24,9 @@
     {
       "slug": "honker",
       "name": "Honkai: Star Rail",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 804,
       "latest": "2026-11-15T04:00:17Z",
       "cover": "C8DuPjxUaAk"
@@ -24,6 +34,9 @@
     {
       "slug": "zzz",
       "name": "Zenless Zone Zero",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 628,
       "latest": "2026-12-08T04:00:26Z",
       "cover": "W90kuxizNCg"
@@ -31,13 +44,19 @@
     {
       "slug": "genshin",
       "name": "Genshin Impact",
-      "pairCount": 2199,
-      "latest": "2026-12-08T10:00:28Z",
-      "cover": "OCC5F4cqTdc"
+      "languages": [
+        "jp"
+      ],
+      "pairCount": 2203,
+      "latest": "2026-12-09T04:03:01Z",
+      "cover": "XzL_w0Phkfk"
     },
     {
       "slug": "czn",
       "name": "Chaos Zero Nightmare",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 220,
       "latest": "2026-12-06T07:23:51Z",
       "cover": "hvM62iSbvQI"
@@ -45,6 +64,9 @@
     {
       "slug": "nikke",
       "name": "Nikke",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 833,
       "latest": "2026-12-08T09:00:16Z",
       "cover": "LmZvjnMNYcg"
@@ -52,10 +74,13 @@
     {
       "slug": "arknights",
       "name": "Arknights",
+      "languages": [
+        "jp"
+      ],
       "pairCount": 664,
       "latest": "2026-12-04T08:00:08Z",
       "cover": "KJhaeFKapNI"
     }
   ],
-  "updatedAt": "2026-12-09T03:31:19.638Z"
+  "updatedAt": "2026-12-09T04:32:28.829Z"
 }

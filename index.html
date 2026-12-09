@@ -18,6 +18,10 @@
 
     <header class="topbar">
         <a class="brand" href="./">tfw<span class="brand__accent">no</span>sub</a>
+        <label id="voice-preference" class="voice-preference" hidden>
+            <span class="voice-preference__label">Voice</span>
+            <select id="voice-preference-select" class="voice-preference__select"></select>
+        </label>
     </header>
 
     <main id="home" class="view" hidden>
@@ -112,6 +116,11 @@
                         <button class="button button--small" type="button" data-nudge="1" aria-label="Offset plus 1 second">+1</button>
                     </div>
                     <p id="length-warning" class="panel__warning" hidden></p>
+                </div>
+
+                <div id="voice-languages" class="panel__group" role="group" aria-labelledby="voice-languages-label" hidden>
+                    <span id="voice-languages-label" class="panel__label">Voice language</span>
+                    <div id="voice-language-options" class="segmented"></div>
                 </div>
 
                 <div class="panel__group">

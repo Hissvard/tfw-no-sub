@@ -1,9 +1,10 @@
 import { buildSearch, readParams, roundOffset } from './url.js';
-import { forgetListPosition, listHrefFor, openGameView, showGameList } from './catalog.js';
+import { forgetListPosition, listHrefFor, loadCatalog, openGameView, showGameList } from './catalog.js';
 import { createPlayer, loadYouTubeApi } from './youtube.js';
 import { SyncEngine, SyncStatus } from './sync.js';
 import { Timeline } from './timeline.js';
-import { describeLengthGap, describePlayerError, LandingView, PlayerView } from './ui.js';
+import { describeLengthGap, describePlayerError, LandingView, PlayerView, showVoicePreference } from './ui.js';
+import { collectLanguages, readPreferredLanguage, storePreferredLanguage } from './voices.js';
 
 const VOLUME_KEY = 'tfwnosub.volume';
 const DEFAULT_VOLUME = 80;
@@ -25,7 +26,14 @@ if (currentView === 'player') {
 } else if (currentView === 'game') {
     // The list restores its own scroll position once it is drawn; the browser's would apply too early.
     history.scrollRestoration = 'manual';
-    openGameView(document.getElementById('game'), params.game);
+    openGameView(document.getElementById('game'), params.game).then(({ catalog, redraw }) => {
+        if (catalog) {
+            showVoicePreference(catalog.languages, readPreferredLanguage(), language => {
+                storePreferredLanguage(language);
+                redraw();
+            });
+        }
+    });
 } else {
     openHome(params);
 }
@@ -43,7 +51,9 @@ function chooseView({ complete, game, video, audio }, hash) {
 function openHome(initial) {
     forgetListPosition();
     const home = document.getElementById('home');
-    showGameList(home);
+    showGameList(home).then(games => {
+        showVoicePreference(collectLanguages(games), readPreferredLanguage(), storePreferredLanguage);
+    });
     new LandingView(home, {
         initial,
         onSubmit: pair => location.assign(buildSearch({
@@ -102,9 +112,45 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     function applyOffset(next) {
         pair.offset = roundOffset(next);
         engine.changeOffset(pair.offset);
+        showPair();
+    }
+
+    function showPair() {
         view.showOffset(pair.offset);
         view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
         history.replaceState(null, '', buildSearch({ ...pair, debug }));
+    }
+
+    /** Only for a video from a game's list, and only when the list has it in more than one language. */
+    async function offerVoiceLanguages() {
+        let catalog;
+        try {
+            catalog = await loadCatalog(game);
+        } catch {
+            return;
+        }
+        const entry = catalog.pairs.find(candidate => candidate.picture.id === video);
+        const voices = entry?.voices ?? {};
+        const playing = Object.keys(voices).find(language => voices[language].id === pair.audio);
+        const available = catalog.languages.filter(language => Object.hasOwn(voices, language));
+        if (playing && available.length > 1) {
+            view.showVoiceLanguages(available, playing, language => switchVoice(language, voices[language]));
+        }
+    }
+
+    function switchVoice(language, voice) {
+        storePreferredLanguage(language);
+        view.showVoiceLanguage(language);
+        if (voice.id === pair.audio) {
+            return;
+        }
+        pair.audio = voice.id;
+        pair.offset = voice.offset;
+        titles.audio = '';
+        lengthsChecked = false;
+        view.hideLengthWarning();
+        engine.switchAudio(voice.id, voice.offset);
+        showPair();
     }
 
     function fail(message) {
@@ -195,6 +241,9 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     refreshTitles(players);
     checkLengths(players);
     view.markReady();
+    if (game) {
+        offerVoiceLanguages();
+    }
 }
 
 function readStoredVolume() {

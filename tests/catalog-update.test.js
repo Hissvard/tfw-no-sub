@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parseFeed } from '../scripts/lib/rss.js';
-import { updateGame } from '../scripts/lib/game-update.js';
+import { updateGame, voiceChannels } from '../scripts/lib/game-update.js';
 
 const FEED = `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns="http://www.w3.org/2005/Atom">
@@ -75,18 +75,75 @@ test('first run backfills both channels from their full upload lists', async () 
     assert.equal(catalog.subtitles, false);
     assert.equal(calls.fetchFeed.length, 0);
     assert.deepEqual(catalog.unavailable, ['gone']);
-    assert.deepEqual(catalog.pairs.map(pair => [pair.picture.id, pair.voice.id, pair.offset]), [['en1', 'jp1', 0]]);
+    assert.deepEqual(catalog.languages, ['jp']);
+    assert.deepEqual(catalog.pairs.map(pair => [pair.picture.id, pair.voices.jp.id, pair.voices.jp.offset]), [['en1', 'jp1', 0]]);
+});
+
+test('each voice language is paired on its own and merged by picture video', async () => {
+    const sources = fakeSources({
+        uploads: { 'uploads@en': ['en1', 'en2'], 'uploads@jp': ['jp1', 'jp2'], 'uploads@kr': ['kr2'] },
+        feeds: {},
+        videos: {
+            en1: finished('2026-01-01T00:00:00Z', 60),
+            en2: finished('2026-02-01T00:00:00Z', 90),
+            jp1: finished('2026-01-01T00:00:05Z', 60),
+            jp2: finished('2026-02-01T00:00:05Z', 90),
+            kr2: finished('2026-02-01T00:01:00Z', 91),
+        },
+    });
+
+    const catalog = await updateGame({ ...GAME, voice: { jp: '@jp', kr: '@kr' } }, null, sources);
+
+    assert.deepEqual(catalog.languages, ['jp', 'kr']);
+    assert.deepEqual(Object.keys(catalog.channels.voices), ['jp', 'kr']);
+    assert.deepEqual(
+        catalog.pairs.map(pair => [pair.picture.id, Object.fromEntries(Object.entries(pair.voices).map(([language, voice]) => [language, voice.id]))]),
+        [['en2', { jp: 'jp2', kr: 'kr2' }], ['en1', { jp: 'jp1' }]],
+    );
+});
+
+test('a catalog from before several voice languages keeps its Japanese videos', async () => {
+    const previous = {
+        channels: {
+            picture: { reference: '@en', id: 'idEN' },
+            voice: { reference: '@jp', id: 'idJP' },
+        },
+        videos: {
+            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600 } },
+            voice: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600 } },
+        },
+        unavailable: [],
+        pairs: [],
+    };
+    const { calls, ...sources } = fakeSources({
+        uploads: { 'uploads@kr': [] },
+        feeds: { idEN: ['en1'], idJP: ['jp1'] },
+        videos: {},
+    });
+
+    const catalog = await updateGame({ ...GAME, voice: { jp: '@jp', kr: '@kr' } }, previous, sources);
+
+    assert.deepEqual(calls.resolveChannel, ['@kr']);
+    assert.equal(calls.fetchVideos.length, 0);
+    assert.equal(catalog.channels.voices.jp.id, 'idJP');
+    assert.equal(catalog.pairs[0].voices.jp.id, 'jp1');
+    assert.equal('voice' in catalog.channels, false);
+});
+
+test('a single voice channel is the Japanese one', () => {
+    assert.deepEqual(voiceChannels({ voice: '@jp' }), [['jp', '@jp']]);
+    assert.deepEqual(voiceChannels({ voice: { kr: '@kr', jp: '@jp' } }), [['kr', '@kr'], ['jp', '@jp']]);
 });
 
 test('later runs read the feed and only fetch details for new videos', async () => {
     const previous = {
         channels: {
             picture: { reference: '@en', id: 'idEN', uploadsPlaylistId: 'uEN' },
-            voice: { reference: '@jp', id: 'idJP', uploadsPlaylistId: 'uJP' },
+            voices: { jp: { reference: '@jp', id: 'idJP', uploadsPlaylistId: 'uJP' } },
         },
         videos: {
             picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } },
-            voice: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } },
+            voices: { jp: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } } },
         },
         unavailable: [],
     };
