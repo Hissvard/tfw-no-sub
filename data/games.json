@@ -41,7 +41,21 @@
       "pairCount": 220,
       "latest": "2026-12-06T07:23:51Z",
       "cover": "hvM62iSbvQI"
+    },
+    {
+      "slug": "nikke",
+      "name": "Nikke",
+      "pairCount": 833,
+      "latest": "2026-12-08T09:00:16Z",
+      "cover": "LmZvjnMNYcg"
+    },
+    {
+      "slug": "arknights",
+      "name": "Arknights",
+      "pairCount": 664,
+      "latest": "2026-12-04T08:00:08Z",
+      "cover": "KJhaeFKapNI"
     }
   ],
-  "updatedAt": "2026-12-09T03:20:08.452Z"
+  "updatedAt": "2026-12-09T03:31:19.638Z"
 }

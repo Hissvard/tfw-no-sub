@@ -495,7 +495,8 @@
       "Q-ipLPGL8Qg": {
         "title": "Commander Vesna of the Druzhna, pleasure to meet you. #Vesna #StoriesofFrostSnow #GenshinSnezhnaya",
         "publishedAt": "2026-09-30T10:00:32Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "CQmxJqv4QnM": {
         "title": "\"Night is falling... Since I can't hold a candle to you, perhaps this lamp will do the trick?\"",
@@ -28709,7 +28710,8 @@
         "id": "Q-ipLPGL8Qg",
         "title": "Commander Vesna of the Druzhna, pleasure to meet you. #Vesna #StoriesofFrostSnow #GenshinSnezhnaya",
         "publishedAt": "2026-09-30T10:00:32Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "K9GkZ20D7zM",
@@ -62656,5 +62658,5 @@
       "offset": 0
     }
   ],
-  "updatedAt": "2026-12-09T03:19:45.084Z"
+  "updatedAt": "2026-12-09T03:29:26.053Z"
 }
