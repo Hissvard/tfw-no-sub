@@ -13,6 +13,7 @@ const CONFIG_FILE = join(ROOT, 'config', 'games.json');
 const DATA_DIR = join(ROOT, 'data');
 const GAMES_DIR = join(DATA_DIR, 'games');
 const SLUG = /^[a-z0-9-]+$/;
+const SKIP_RSS = process.argv.includes('--skip-rss');
 
 const key = process.env.YOUTUBE_API_KEY;
 if (!key) {
@@ -22,6 +23,11 @@ if (!key) {
 
 const { games } = JSON.parse(await readFile(CONFIG_FILE, 'utf8'));
 const api = new YouTubeApi(key);
+// For when YouTube's RSS feeds are down: one page of the uploads playlist instead, 1 quota unit per channel.
+// A channel's uploads playlist ID is its channel ID with UU in place of UC.
+const latestUploads = SKIP_RSS
+    ? async channelId => (await api.listUploadIds(`UU${channelId.slice(2)}`, 1)).map(id => ({ id }))
+    : fetchFeed;
 const index = [];
 
 await mkdir(GAMES_DIR, { recursive: true });
@@ -38,7 +44,7 @@ for (const game of games) {
     let catalog = previous;
 
     try {
-        catalog = await updateGame(game, previous, { api, fetchFeed, checkShort, checkMaxresThumbnail });
+        catalog = await updateGame(game, previous, { api, fetchFeed: latestUploads, checkShort, checkMaxresThumbnail });
         const changed = await writeIfChanged(file, catalog, previous);
         console.log(`${game.slug}: ${catalog.pairs.length} pairs${changed ? ', updated' : ', unchanged'}`);
     } catch (error) {

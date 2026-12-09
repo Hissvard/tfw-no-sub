@@ -26,9 +26,11 @@ export class YouTubeApi {
         };
     }
 
-    async listUploadIds(uploadsPlaylistId) {
+    /** Newest first; `maxPages` stops after that many pages of 50. */
+    async listUploadIds(uploadsPlaylistId, maxPages = Infinity) {
         const ids = [];
         let pageToken;
+        let pages = 0;
         do {
             const page = await this.#get('playlistItems', {
                 part: 'contentDetails',
@@ -38,7 +40,8 @@ export class YouTubeApi {
             });
             ids.push(...page.items.map(item => item.contentDetails.videoId));
             pageToken = page.nextPageToken;
-        } while (pageToken);
+            pages += 1;
+        } while (pageToken && pages < maxPages);
         return ids;
     }
 
