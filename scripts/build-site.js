@@ -1,6 +1,7 @@
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { contentVersion, versionModuleImports, versionPageAssets } from './lib/asset-versions.js';
 import { gamePageMeta, pageWithMeta, previewImage, videoPageMeta } from './lib/site-pages.js';
 
 /**
@@ -13,13 +14,23 @@ const OUT = resolve(process.argv[2] ?? join(ROOT, '_site'));
 const SITE_FILES = ['index.html', 'style.css', 'favicon.svg', 'js', 'data'];
 const PAGE_BASE = '../../';
 
-const template = await readFile(join(ROOT, 'index.html'), 'utf8');
+const modules = (await readdir(join(ROOT, 'js'))).filter(name => name.endsWith('.js')).sort();
+const moduleSources = await Promise.all(modules.map(name => readFile(join(ROOT, 'js', name), 'utf8')));
+const version = contentVersion([
+    ...await Promise.all(['style.css', 'favicon.svg'].map(file => readFile(join(ROOT, file)))),
+    ...moduleSources,
+]);
+const template = versionPageAssets(await readFile(join(ROOT, 'index.html'), 'utf8'), version);
 const { games } = JSON.parse(await readFile(join(ROOT, 'data', 'games.json'), 'utf8'));
 
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 for (const file of SITE_FILES) {
     await cp(join(ROOT, file), join(OUT, file), { recursive: true });
+}
+await writeFile(join(OUT, 'index.html'), template);
+for (const [index, name] of modules.entries()) {
+    await writeFile(join(OUT, 'js', name), versionModuleImports(moduleSources[index], version));
 }
 
 let pageCount = 0;
@@ -37,7 +48,7 @@ for (const game of games) {
     }
 }
 
-console.log(`Built ${pageCount} pages into ${OUT}`);
+console.log(`Built ${pageCount} pages into ${OUT}, app files at version ${version}`);
 
 async function writePage(path, meta) {
     await mkdir(join(OUT, path), { recursive: true });

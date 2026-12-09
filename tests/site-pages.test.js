@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { gamePageMeta, pageWithMeta, previewImage, videoPageMeta } from '../scripts/lib/site-pages.js';
+import { contentVersion, versionModuleImports, versionPageAssets } from '../scripts/lib/asset-versions.js';
 
 const TEMPLATE = `<!doctype html>
 <html>
@@ -48,4 +49,36 @@ test('the large thumbnail is used only when the catalog found one', () => {
     assert.equal(previewImage('abc', true), 'https://i.ytimg.com/vi/abc/maxresdefault.jpg');
     assert.equal(previewImage('abc', false), 'https://i.ytimg.com/vi/abc/hqdefault.jpg');
     assert.equal(previewImage('abc', undefined), 'https://i.ytimg.com/vi/abc/hqdefault.jpg');
+});
+
+test('app files are requested with their version, external ones untouched', () => {
+    const html = [
+        '<link rel="icon" href="favicon.svg" type="image/svg+xml">',
+        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=X">',
+        '<link rel="stylesheet" href="style.css">',
+        '<script type="module" src="js/main.js"></script>',
+        '<a class="brand" href="./">home</a>',
+    ].join('\n');
+
+    assert.equal(versionPageAssets(html, 'abc'), [
+        '<link rel="icon" href="favicon.svg?v=abc" type="image/svg+xml">',
+        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=X">',
+        '<link rel="stylesheet" href="style.css?v=abc">',
+        '<script type="module" src="js/main.js?v=abc"></script>',
+        '<a class="brand" href="./">home</a>',
+    ].join('\n'));
+});
+
+test('module imports carry the same version as the page', () => {
+    const source = "import { a } from './url.js';\nimport {\n    b,\n} from \"../x/y.js\";\nconst s = 'from ./z.js';";
+
+    assert.equal(
+        versionModuleImports(source, 'abc'),
+        "import { a } from './url.js?v=abc';\nimport {\n    b,\n} from \"../x/y.js?v=abc\";\nconst s = 'from ./z.js';",
+    );
+});
+
+test('the version changes only with the contents', () => {
+    assert.equal(contentVersion(['a', 'b']), contentVersion(['a', 'b']));
+    assert.notEqual(contentVersion(['a', 'b']), contentVersion(['a', 'c']));
 });
