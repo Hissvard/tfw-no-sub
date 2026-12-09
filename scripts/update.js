@@ -3,7 +3,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { updateGame } from './lib/game-update.js';
 import { fetchFeed } from './lib/rss.js';
+import { checkShort } from './lib/shorts.js';
 import { YouTubeApi } from './lib/youtube-api.js';
+import { coverOf } from '../js/catalog.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_FILE = join(ROOT, 'config', 'games.json');
@@ -35,7 +37,7 @@ for (const game of games) {
     let catalog = previous;
 
     try {
-        catalog = await updateGame(game, previous, { api, fetchFeed });
+        catalog = await updateGame(game, previous, { api, fetchFeed, checkShort });
         const changed = await writeIfChanged(file, catalog, previous);
         console.log(`${game.slug}: ${catalog.pairs.length} pairs${changed ? ', updated' : ', unchanged'}`);
     } catch (error) {
@@ -49,7 +51,7 @@ for (const game of games) {
             name: game.name,
             pairCount: catalog.pairs.length,
             latest: catalog.pairs[0]?.picture.publishedAt ?? null,
-            cover: catalog.pairs[0]?.picture.id ?? null,
+            cover: coverOf(catalog.pairs),
         });
     }
 }

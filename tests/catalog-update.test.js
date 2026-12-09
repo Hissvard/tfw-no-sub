@@ -30,8 +30,8 @@ test('parseFeed reads entries and skips the channel header', () => {
     ]);
 });
 
-function fakeSources({ uploads, feeds, videos }) {
-    const calls = { resolveChannel: [], listUploadIds: [], fetchVideos: [], fetchFeed: [] };
+function fakeSources({ uploads, feeds, videos, shorts = {} }) {
+    const calls = { resolveChannel: [], listUploadIds: [], fetchVideos: [], fetchFeed: [], checkShort: [] };
     const api = {
         async resolveChannel(reference) {
             calls.resolveChannel.push(reference);
@@ -50,13 +50,17 @@ function fakeSources({ uploads, feeds, videos }) {
         calls.fetchFeed.push(channelId);
         return feeds[channelId].map(id => ({ id }));
     };
-    return { api, fetchFeed, calls };
+    const checkShort = async id => {
+        calls.checkShort.push(id);
+        return id in shorts ? shorts[id] : false;
+    };
+    return { api, fetchFeed, checkShort, calls };
 }
 
 const finished = (publishedAt, duration) => ({ title: 't', publishedAt, duration, finished: true });
 
 test('first run backfills both channels from their full upload lists', async () => {
-    const { api, fetchFeed, calls } = fakeSources({
+    const { calls, ...sources } = fakeSources({
         uploads: { 'uploads@en': ['en1'], 'uploads@jp': ['jp1', 'gone'] },
         feeds: {},
         videos: {
@@ -65,7 +69,7 @@ test('first run backfills both channels from their full upload lists', async () 
         },
     });
 
-    const catalog = await updateGame(GAME, null, { api, fetchFeed });
+    const catalog = await updateGame(GAME, null, sources);
 
     assert.deepEqual(calls.resolveChannel, ['@en', '@jp']);
     assert.equal(catalog.subtitles, false);
@@ -86,13 +90,13 @@ test('later runs read the feed and only fetch details for new videos', async () 
         },
         unavailable: [],
     };
-    const { api, fetchFeed, calls } = fakeSources({
+    const { calls, ...sources } = fakeSources({
         uploads: {},
         feeds: { idEN: ['en2', 'en1'], idJP: ['jp1'] },
         videos: { en2: finished('2026-02-01T00:00:00Z', 30) },
     });
 
-    const catalog = await updateGame(GAME, previous, { api, fetchFeed });
+    const catalog = await updateGame(GAME, previous, sources);
 
     assert.equal(calls.resolveChannel.length, 0);
     assert.deepEqual(calls.fetchVideos, [['en2']]);
@@ -109,38 +113,79 @@ test('nothing new in the feed means no API call at all', async () => {
         videos: { picture: { en1: finished('2026-01-01T00:00:00Z', 60) }, voice: {} },
         unavailable: ['old'],
     };
-    const { api, fetchFeed, calls } = fakeSources({
+    const { calls, ...sources } = fakeSources({
         uploads: {},
         feeds: { idEN: ['en1'], idJP: ['old'] },
         videos: {},
     });
 
-    await updateGame(GAME, previous, { api, fetchFeed });
+    await updateGame(GAME, previous, sources);
 
     assert.equal(calls.fetchVideos.length, 0);
 });
 
 test('premieres are left for a later run', async () => {
-    const { api, fetchFeed } = fakeSources({
+    const sources = fakeSources({
         uploads: { 'uploads@en': ['live'], 'uploads@jp': [] },
         feeds: {},
         videos: { live: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 0, finished: false } },
     });
 
-    const catalog = await updateGame(GAME, null, { api, fetchFeed });
+    const catalog = await updateGame(GAME, null, sources);
 
     assert.deepEqual(catalog.videos.picture, {});
     assert.deepEqual(catalog.unavailable, []);
 });
 
 test('the subtitles setting of a game reaches its catalog', async () => {
-    const { api, fetchFeed } = fakeSources({
+    const sources = fakeSources({
         uploads: { 'uploads@en': [], 'uploads@jp': [] },
         feeds: {},
         videos: {},
     });
 
-    const catalog = await updateGame({ ...GAME, subtitles: true }, null, { api, fetchFeed });
+    const catalog = await updateGame({ ...GAME, subtitles: true }, null, sources);
 
     assert.equal(catalog.subtitles, true);
+});
+
+test('only short-length videos are checked for being Shorts', async () => {
+    const { calls, ...sources } = fakeSources({
+        uploads: { 'uploads@en': ['clip', 'trailer', 'long', 'unknown'], 'uploads@jp': ['jpClip'] },
+        feeds: {},
+        videos: {
+            clip: finished('2026-01-01T00:00:00Z', 30),
+            trailer: finished('2026-01-02T00:00:00Z', 120),
+            long: finished('2026-01-03T00:00:00Z', 600),
+            unknown: finished('2026-01-04T00:00:00Z', 45),
+            jpClip: finished('2026-01-01T00:00:01Z', 30),
+        },
+        shorts: { clip: true, trailer: false, unknown: null },
+    });
+
+    const catalog = await updateGame(GAME, null, sources);
+
+    assert.deepEqual(calls.checkShort.sort(), ['clip', 'trailer', 'unknown']);
+    const { picture } = catalog.videos;
+    assert.equal(picture.clip.short, true);
+    assert.equal(picture.trailer.short, false);
+    assert.equal(picture.long.short, false);
+    assert.equal(picture.unknown.short, undefined);
+    assert.equal(catalog.pairs[0].picture.short, true);
+});
+
+test('videos already classified are not checked again', async () => {
+    const previous = {
+        channels: {
+            picture: { reference: '@en', id: 'idEN' },
+            voice: { reference: '@jp', id: 'idJP' },
+        },
+        videos: { picture: { clip: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 30, short: true } }, voice: {} },
+        unavailable: [],
+    };
+    const { calls, ...sources } = fakeSources({ uploads: {}, feeds: { idEN: ['clip'], idJP: [] }, videos: {} });
+
+    await updateGame(GAME, previous, sources);
+
+    assert.equal(calls.checkShort.length, 0);
 });

@@ -5,6 +5,8 @@ const gameUrl = slug => `data/games/${slug}.json`;
 // hqdefault exists for every video; its 4:3 letterbox is cropped away by object-fit: cover.
 const thumbnailUrl = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 
+const SHORTS_HASH = '#shorts';
+
 const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 
 export function formatDuration(totalSeconds) {
@@ -60,7 +62,7 @@ export async function openGameView(root, slug) {
     root.querySelector('#voice-channel').textContent = catalog.channels.voice.title;
     root.querySelector('#game-sources').hidden = false;
 
-    const cover = catalog.pairs[0]?.picture.id;
+    const cover = coverOf(catalog.pairs);
     if (cover) {
         root.querySelector('#game-hero').style.setProperty('--cover', `url("${thumbnailUrl(cover)}")`);
     }
@@ -70,9 +72,54 @@ export async function openGameView(root, slug) {
         return;
     }
 
+    const groups = {
+        videos: catalog.pairs.filter(pair => !pair.picture.short),
+        shorts: catalog.pairs.filter(pair => pair.picture.short),
+    };
     const list = root.querySelector('#pair-list');
-    list.replaceChildren(...catalog.pairs.map(pair => renderVideoCard(pair, slug, catalog.subtitles)));
+    const showGroup = name => {
+        list.replaceChildren(...groups[name].map(pair => renderVideoCard(pair, slug, catalog.subtitles)));
+        list.classList.toggle('video-grid--shorts', name === 'shorts');
+    };
     list.hidden = false;
+
+    if (groups.videos.length === 0 || groups.shorts.length === 0) {
+        showGroup(groups.videos.length > 0 ? 'videos' : 'shorts');
+        return;
+    }
+    setUpTabs(root.querySelector('#game-tabs'), groups, showGroup);
+}
+
+/** The selected tab lives in the hash, so going back from a Short returns to the Shorts tab. */
+function setUpTabs(tablist, groups, showGroup) {
+    const tabs = [...tablist.querySelectorAll('[role="tab"]')];
+    const select = (name, { focus = false } = {}) => {
+        for (const tab of tabs) {
+            const selected = tab.dataset.tab === name;
+            tab.setAttribute('aria-selected', String(selected));
+            tab.tabIndex = selected ? 0 : -1;
+            if (selected && focus) {
+                tab.focus();
+            }
+        }
+        showGroup(name);
+        const hash = name === 'shorts' ? SHORTS_HASH : '';
+        history.replaceState(null, '', `${location.pathname}${location.search}${hash}`);
+    };
+
+    for (const tab of tabs) {
+        tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].length;
+        tab.addEventListener('click', () => select(tab.dataset.tab));
+        tab.addEventListener('keydown', event => {
+            if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+                event.preventDefault();
+                select(tab.dataset.tab === 'videos' ? 'shorts' : 'videos', { focus: true });
+            }
+        });
+    }
+
+    tablist.hidden = false;
+    select(location.hash === SHORTS_HASH ? 'shorts' : 'videos');
 }
 
 function renderGameCard(game) {
@@ -107,6 +154,11 @@ function renderVideoCard({ picture, voice, offset }, slug, subtitles) {
         element('time', 'video-card__date', { dateTime: picture.publishedAt }, formatDate(picture.publishedAt)),
     );
     return wrapInItem(link);
+}
+
+/** Shorts have vertical thumbnails, so the latest regular video makes a better wide cover. */
+export function coverOf(pairs) {
+    return (pairs.find(pair => !pair.picture.short) ?? pairs[0])?.picture.id ?? null;
 }
 
 function describeGame({ pairCount, latest }) {
