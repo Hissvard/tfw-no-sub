@@ -21,1667 +21,2000 @@
       "6_XhFv9cFTo": {
         "title": "NTE Combat Showcase | Nitsa",
         "publishedAt": "2026-12-08T03:00:36Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "NEEC4OQ4gwo": {
         "title": "NTE | Exe Fashion (short ver.)",
         "publishedAt": "2026-12-05T02:00:13Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "x7MA-vyFR2k": {
         "title": "Hethereau Wardrobe | Exe Outfit Showcase",
         "publishedAt": "2026-12-03T04:00:30Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "du3hYjOWkCI": {
         "title": "NTE Exe EP | Blue Light",
         "publishedAt": "2026-12-02T03:00:27Z",
-        "duration": 197
+        "duration": 197,
+        "short": false
       },
       "YMDgvuaw2Lk": {
         "title": "Slices of Life | Exe",
         "publishedAt": "2026-11-30T10:00:17Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "dxa9d3P4rcs": {
         "title": "NTE | Exe Character Short (ver.3)",
         "publishedAt": "2026-11-29T08:10:07Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "axMVoFMsSx0": {
         "title": "NTE | Exe Character Short (ver.2)",
         "publishedAt": "2026-11-29T08:05:28Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "pcYrsHTVFsc": {
         "title": "NTE | Exe Character Short (ver.1)",
         "publishedAt": "2026-11-29T08:00:26Z",
-        "duration": 42
+        "duration": 42,
+        "short": true
       },
       "sw01QwHMsaw": {
         "title": "NTE Exe Character PV | Hunt Counter",
         "publishedAt": "2026-11-29T03:00:14Z",
-        "duration": 198
+        "duration": 198,
+        "short": false
       },
       "OeY64-Y5v2s": {
         "title": "Containment Rehearsal | Exe",
         "publishedAt": "2026-11-27T06:00:17Z",
-        "duration": 62
+        "duration": 62,
+        "short": true
       },
       "MpL3yVu7FNk": {
         "title": "First Impressions | Exe",
         "publishedAt": "2026-11-27T04:00:33Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "Em7NjfrfaXE": {
         "title": "NTE Combat Showcase | Exe",
         "publishedAt": "2026-11-26T02:00:23Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "Xnh49KTNP3Q": {
         "title": "Nominate NTE for the \"This Is My Job Now\" Award in the 2026 Steam Awards!",
         "publishedAt": "2026-11-24T04:00:14Z",
-        "duration": 50
+        "duration": 50,
+        "short": false
       },
       "64YkemYEjqM": {
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-20T02:00:17Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "m1wrFGnIL4c": {
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-19T02:00:10Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "mU_ASU2sp3U": {
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-18T02:00:01Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "APj9_W5FZ1s": {
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-17T02:00:39Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "eEl1-gXxpw0": {
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-16T02:00:15Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "XX_0oswnMNg": {
         "title": "Hethereau Special Bulletin | Ellie",
         "publishedAt": "2026-11-15T03:00:22Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "63NWAd9_5nE": {
         "title": "Hethereau Special Bulletin | Nitsa",
         "publishedAt": "2026-11-14T03:00:14Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "puHmKCT1ZAE": {
         "title": "NTE | Elyms Fashion (short ver.)",
         "publishedAt": "2026-11-13T10:00:12Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "04EM2Y632eA": {
         "title": "Slices of Life | Elyms",
         "publishedAt": "2026-11-13T04:00:15Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "RQvCoWVF4Xs": {
         "title": "Hethereau Wardrobe | Elyms Outfit Showcase",
         "publishedAt": "2026-11-12T04:00:09Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "bx5Vrh6O_T4": {
         "title": "NTE Bonus Story Short | X+Y=10KB World",
         "publishedAt": "2026-11-12T03:00:03Z",
-        "duration": 236
+        "duration": 236,
+        "short": false
       },
       "T-IJkskNDGI": {
         "title": "NTE Elyms EP | Here we are again",
         "publishedAt": "2026-11-11T03:00:39Z",
-        "duration": 219
+        "duration": 219,
+        "short": false
       },
       "fhNbtv7PP9w": {
         "title": "Ver.1.5 \"Once Upon a Glitched Call\" is now live!",
         "publishedAt": "2026-11-11T03:00:07Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "WdYjHNs1NTc": {
         "title": "NTE | Elyms Character Short (ver.3)",
         "publishedAt": "2026-11-08T08:10:34Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "Jv2wpt9QKEk": {
         "title": "NTE | Elyms Character Short (ver.2)",
         "publishedAt": "2026-11-08T08:05:26Z",
-        "duration": 58
+        "duration": 58,
+        "short": true
       },
       "xOYFsUvyafU": {
         "title": "NTE | Elyms Character Short (ver.1)",
         "publishedAt": "2026-11-08T08:00:37Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "X37m4ViY5vQ": {
         "title": "NTE Elyms Character PV | Let's Be Friends Again",
         "publishedAt": "2026-11-08T03:00:31Z",
-        "duration": 204
+        "duration": 204,
+        "short": false
       },
       "IfJHcZsKS5U": {
         "title": "Containment Rehearsal | Elyms",
         "publishedAt": "2026-11-06T06:00:32Z",
-        "duration": 71
+        "duration": 71,
+        "short": true
       },
       "zmXOJKVqlgE": {
         "title": "First Impressions | Elyms",
         "publishedAt": "2026-11-06T04:00:09Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "8KEPILO89Vk": {
         "title": "NTE Combat Showcase | Elyms",
         "publishedAt": "2026-11-05T03:00:03Z",
-        "duration": 70
+        "duration": 70,
+        "short": false
       },
       "Pd3kPj28GCI": {
         "title": "Slices of Life | Akane Rin",
         "publishedAt": "2026-10-30T02:00:13Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "4mdb_aRMVF4": {
         "title": "NTE Version 1.5 PV | Once Upon a Glitched Call",
         "publishedAt": "2026-10-29T03:00:30Z",
-        "duration": 322
+        "duration": 322,
+        "short": false
       },
       "UxT6b7h5Mcc": {
         "title": "NTE Version 1.5 Preview Special Program",
         "publishedAt": "2026-10-28T11:19:08Z",
-        "duration": 3220
+        "duration": 3220,
+        "short": false
       },
       "5IkXdzioEDo": {
         "title": "NTE | Akane Rin Fashion (short ver.)",
         "publishedAt": "2026-10-26T06:46:49Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "oBN0qDR9Y9s": {
         "title": "Hethereau Wardrobe | Akane Rin Outfit Showcase",
         "publishedAt": "2026-10-24T02:00:02Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "5X8gKflQad8": {
         "title": "NTE Akane Rin EP | Morning Star and the Sea",
         "publishedAt": "2026-10-21T03:00:23Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "Y7-oFrU9Qys": {
         "title": "NTE丨Akane Rin Character Short (ver.3)",
         "publishedAt": "2026-10-20T08:10:17Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "7DukEb7ARy8": {
         "title": "NTE丨Akane Rin Character Short (ver.2)",
         "publishedAt": "2026-10-20T08:05:31Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "X7Nmbiv53A8": {
         "title": "NTE丨Akane Rin Character Short (ver.1)",
         "publishedAt": "2026-10-20T08:00:18Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "f0pUoOjsfSk": {
         "title": "NTE Akane Rin Character PV | Letters to Me",
         "publishedAt": "2026-10-20T03:00:26Z",
-        "duration": 339
+        "duration": 339,
+        "short": false
       },
       "y0xObK4-QnY": {
         "title": "NTE Combat Showcase | Akane Rin",
         "publishedAt": "2026-10-18T03:00:13Z",
-        "duration": 65
+        "duration": 65,
+        "short": false
       },
       "grV0XiZ_-GA": {
         "title": "Containment Rehearsal | Akane Rin",
         "publishedAt": "2026-10-17T10:00:02Z",
-        "duration": 90
+        "duration": 90,
+        "short": true
       },
       "agWzgWeJt4Y": {
         "title": "First Impressions | Akane Rin",
         "publishedAt": "2026-10-16T03:00:08Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "2UqN7dDMCok": {
         "title": "God Knows... (NTE Cover Ver.) | Special Animation",
         "publishedAt": "2026-10-15T03:00:11Z",
-        "duration": 379
+        "duration": 379,
+        "short": false
       },
       "6EIqEXm3Rf4": {
         "title": "Slices of Life | Divination of the Day",
         "publishedAt": "2026-10-15T02:11:49Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "ceV5u7f2swI": {
         "title": "Voice of Hethereau | Pukaland Pals",
         "publishedAt": "2026-10-14T02:00:25Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "neFCt6NNdzo": {
         "title": "NTE丨Blackbird Fashion (short ver.)",
         "publishedAt": "2026-10-13T09:00:23Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "-76HaJURdH8": {
         "title": "Slices of Life丨Blackbird",
         "publishedAt": "2026-10-12T02:00:34Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "UrisF5A5lfc": {
         "title": "Hethereau Special Bulletin | Exe",
         "publishedAt": "2026-10-05T03:00:00Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "oztg4pS7ueA": {
         "title": "Hethereau Special Bulletin | Elyms",
         "publishedAt": "2026-10-04T03:00:32Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "YtXcvAkUGVA": {
         "title": "Hethereau Sketches | Sell to Buy",
         "publishedAt": "2026-10-03T02:00:30Z",
-        "duration": 60
+        "duration": 60,
+        "short": false
       },
       "CFd6f3bk6KI": {
         "title": "Slices of Life | Blackbird",
         "publishedAt": "2026-10-02T10:00:04Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "pQStZMw6600": {
         "title": "Hethereau Wardrobe | Blackbird Outfit Showcase",
         "publishedAt": "2026-10-02T06:00:27Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "gSfgicBbf9Y": {
         "title": "NTE Hethereau Records | Blackbird Outfit Showcase",
         "publishedAt": "2026-10-02T03:00:35Z",
-        "duration": 110
+        "duration": 110,
+        "short": false
       },
       "h9hqPkeMhwU": {
         "title": "Ver.1.4 \"For Whom the Verses Mourn\" is now live!",
         "publishedAt": "2026-09-30T03:00:36Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "gZg_Xsrid20": {
         "title": "NTE Blackbird EP | Timetrial",
         "publishedAt": "2026-09-30T03:00:17Z",
-        "duration": 211
+        "duration": 211,
+        "short": false
       },
       "aJLUHC5V4f0": {
         "title": "NTE丨Blackbird Animated Short (ver.3)",
         "publishedAt": "2026-09-29T03:10:26Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "E9vuXL_UFRY": {
         "title": "NTE丨Blackbird Animated Short (ver.2)",
         "publishedAt": "2026-09-29T03:05:11Z",
-        "duration": 37
+        "duration": 37,
+        "short": true
       },
       "kmCcgeCLvfU": {
         "title": "NTE Blackbird Animated Short | The Pyre of Deliverance",
         "publishedAt": "2026-09-29T03:00:23Z",
-        "duration": 190
+        "duration": 190,
+        "short": false
       },
       "6Am2vNIUZ0o": {
         "title": "NTE丨Blackbird Animated Short (ver.1)",
         "publishedAt": "2026-09-29T03:00:07Z",
-        "duration": 38
+        "duration": 38,
+        "short": true
       },
       "LMvnJSOs4Ds": {
         "title": "Containment Rehearsal | Blackbird",
         "publishedAt": "2026-09-26T07:00:35Z",
-        "duration": 102
+        "duration": 102,
+        "short": true
       },
       "JZfhV_NTOP0": {
         "title": "First Impressions | Blackbird",
         "publishedAt": "2026-09-26T05:00:30Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "NJFB8J3kAPM": {
         "title": "NTE丨Blackbird Character Short (ver.3)",
         "publishedAt": "2026-09-25T08:10:15Z",
-        "duration": 60
+        "duration": 60,
+        "short": true
       },
       "Toc8eBujMY0": {
         "title": "NTE丨Blackbird Character Short (ver.2)",
         "publishedAt": "2026-09-25T08:05:35Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "JuNLBS5motU": {
         "title": "NTE丨Blackbird Character Short (ver.1)",
         "publishedAt": "2026-09-25T08:00:29Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "JSBcYS8c_yA": {
         "title": "NTE Blackbird Character PV | The Witch's Work",
         "publishedAt": "2026-09-25T03:00:25Z",
-        "duration": 186
+        "duration": 186,
+        "short": false
       },
       "3OKqIAxlFYk": {
         "title": "NTE Combat Showcase | Blackbird",
         "publishedAt": "2026-09-23T03:00:15Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "R1vq337Qmaw": {
         "title": "Voice of Hethereau | To the Highest Point!",
         "publishedAt": "2026-09-20T10:00:16Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "17vIldd8pdI": {
         "title": "NTE Version 1.4 PV | For Whom the Verses Mourn",
         "publishedAt": "2026-09-17T10:00:03Z",
-        "duration": 425
+        "duration": 425,
+        "short": false
       },
       "zrDTlGF6Pg8": {
         "title": "NTE Version 1.4 Preview Special Program",
         "publishedAt": "2026-09-16T11:19:06Z",
-        "duration": 3827
+        "duration": 3827,
+        "short": false
       },
       "t4a5j0uajf0": {
         "title": "NTE丨Linko Fashion (short ver.)",
         "publishedAt": "2026-09-13T02:00:27Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "UO35EnTz0RU": {
         "title": "NTE Hethereau Records | Linko Outfit Showcase",
         "publishedAt": "2026-09-12T03:00:20Z",
-        "duration": 97
+        "duration": 97,
+        "short": false
       },
       "D2J_zrqHLBI": {
         "title": "Hethereau Wardrobe丨Linko Outfit Showcase",
         "publishedAt": "2026-09-10T02:00:10Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "V2wWySR5jPk": {
         "title": "NTE Yesteryear Bike Showcase丨Hethereau, Life in the Slow Lane",
         "publishedAt": "2026-09-09T03:00:21Z",
-        "duration": 85
+        "duration": 85,
+        "short": true
       },
       "ySbEeNXQYC8": {
         "title": "NTE Linko EP | Frequency☆Finder",
         "publishedAt": "2026-09-09T03:00:09Z",
-        "duration": 198
+        "duration": 198,
+        "short": false
       },
       "K2eJVSYfLtw": {
         "title": "NTE丨Linko Character Short (ver.3)",
         "publishedAt": "2026-09-08T08:10:13Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "OMq6YnwV6OM": {
         "title": "NTE丨Linko Character Short (ver.2)",
         "publishedAt": "2026-09-08T08:05:08Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "QccYYgH8cMA": {
         "title": "NTE丨Linko Character Short (ver.1)",
         "publishedAt": "2026-09-08T08:00:18Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "DrLalNRXZaM": {
         "title": "NTE Linko Character PV | Universal Frequencies",
         "publishedAt": "2026-09-08T03:00:05Z",
-        "duration": 197
+        "duration": 197,
+        "short": false
       },
       "VE89Zvr2q-0": {
         "title": "Containment Rehearsal丨Linko",
         "publishedAt": "2026-09-05T06:00:38Z",
-        "duration": 67
+        "duration": 67,
+        "short": true
       },
       "y0smAcWB8xg": {
         "title": "First Impressions丨Linko",
         "publishedAt": "2026-09-05T04:00:15Z",
-        "duration": 23
+        "duration": 23,
+        "short": true
       },
       "P1uz4ozEPXw": {
         "title": "NTE Combat Showcase | Linko",
         "publishedAt": "2026-09-04T03:00:15Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "hvHoPoBu_J0": {
         "title": "Slices of Life丨Zankou",
         "publishedAt": "2026-08-31T02:00:04Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "pQZc5BUetdo": {
         "title": "Voice of Hethereau丨Summer Outfits",
         "publishedAt": "2026-08-28T02:00:38Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "v1ZQXtqqEdE": {
         "title": "NTE Hethereau Records丨Searing Lavender Outfit Showcase",
         "publishedAt": "2026-08-26T10:00:39Z",
-        "duration": 65
+        "duration": 65,
+        "short": true
       },
       "Kek7X5SvfZk": {
         "title": "NTE Story Cutscene | Fogden Game",
         "publishedAt": "2026-08-26T03:00:36Z",
-        "duration": 386
+        "duration": 386,
+        "short": false
       },
       "kVKMwZ9XVNQ": {
         "title": "NTE丨Zankou Fashion (short ver.)",
         "publishedAt": "2026-08-25T02:00:37Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "0lD1AD1hx4I": {
         "title": "Slices of Life丨Zankou",
         "publishedAt": "2026-08-24T10:00:08Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "DsI1pPtcbMU": {
         "title": "Hethereau Special Bulletin丨Akane Rin",
         "publishedAt": "2026-08-24T03:00:24Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "VrJWr1jpnMo": {
         "title": "Hethereau Special Bulletin丨Blackbird",
         "publishedAt": "2026-08-23T03:00:15Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "Df6Ct1TXByk": {
         "title": "Hethereau Wardrobe丨Summer Swimwear Showcase",
         "publishedAt": "2026-08-22T03:00:12Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "SUDmKZ-CadI": {
         "title": "Voice of Hethereau丨Volley Star",
         "publishedAt": "2026-08-22T02:00:23Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "fah2aAicl5Q": {
         "title": "Hethereau Wardrobe丨Zankou Outfit Showcase",
         "publishedAt": "2026-08-21T10:00:27Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "664wkHjAijs": {
         "title": "NTE Hethereau Records | Zankou Outfit Showcase",
         "publishedAt": "2026-08-21T03:00:38Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "QX83DNFs1wo": {
         "title": "Ver.1.3 \"Rising from the Moonlit Fog\" is now live!",
         "publishedAt": "2026-08-19T03:30:16Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "CLCefj2AnX8": {
         "title": "NTE Zankou Character EP | Seven Shades of Red",
         "publishedAt": "2026-08-19T03:30:05Z",
-        "duration": 221
+        "duration": 221,
+        "short": false
       },
       "riJ5B8odWRM": {
         "title": "NTE丨Zankou Character Short (ver.3)",
         "publishedAt": "2026-08-18T08:10:29Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "1lG3u-RAC-M": {
         "title": "NTE丨Zankou Character Short (ver.2)",
         "publishedAt": "2026-08-18T08:05:22Z",
-        "duration": 58
+        "duration": 58,
+        "short": true
       },
       "kZbm3iniSPE": {
         "title": "NTE丨Zankou Character Short (ver.1)",
         "publishedAt": "2026-08-18T08:00:39Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "YrnBbpyQikM": {
         "title": "NTE Zankou Character PV | Alluring Shadows",
         "publishedAt": "2026-08-18T03:00:01Z",
-        "duration": 255
+        "duration": 255,
+        "short": false
       },
       "3d52klYRKfI": {
         "title": "Containment Rehearsal丨Zankou",
         "publishedAt": "2026-08-14T08:00:32Z",
-        "duration": 75
+        "duration": 75,
+        "short": true
       },
       "b3vC_h-ZhuQ": {
         "title": "First Impressions丨Zankou",
         "publishedAt": "2026-08-14T06:00:34Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "HMMs8yOOiB0": {
         "title": "NTE Combat Showcase | Zankou",
         "publishedAt": "2026-08-14T03:00:37Z",
-        "duration": 83
+        "duration": 83,
+        "short": false
       },
       "cnHcsKsYwf0": {
         "title": "NTE V1.3 Preview Recap丨New Vehicle - Sirocco",
         "publishedAt": "2026-08-12T07:00:28Z",
-        "duration": 57
+        "duration": 57,
+        "short": true
       },
       "0PyjBc9wIT0": {
         "title": "NTE V1.3 Preview Recap丨New Water Vehicle - Tide",
         "publishedAt": "2026-08-12T06:00:13Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "nVxynoNtpTE": {
         "title": "NTE V1.3 Preview Recap丨Fogden Game",
         "publishedAt": "2026-08-12T05:00:01Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "Dtu44ssou3A": {
         "title": "NTE V1.3 Preview Recap丨Duskmoor District",
         "publishedAt": "2026-08-12T04:00:33Z",
-        "duration": 179
+        "duration": 179,
+        "short": true
       },
       "69pdbdScgGE": {
         "title": "NTE丨Zankou Animated Short (ver.3)",
         "publishedAt": "2026-08-11T08:10:23Z",
-        "duration": 33
+        "duration": 33,
+        "short": true
       },
       "jGzuQCDD6JY": {
         "title": "NTE丨Zankou Animated Short (ver.2)",
         "publishedAt": "2026-08-11T08:05:12Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "RVsjMoPjKwA": {
         "title": "NTE丨Zankou Animated Short (ver.1)",
         "publishedAt": "2026-08-11T08:00:28Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "ujNMazNWZ7Y": {
         "title": "NTE | Version 1.3 PV - Rising from the Moonlit Fog",
         "publishedAt": "2026-08-09T03:00:03Z",
-        "duration": 374
+        "duration": 374,
+        "short": false
       },
       "tNQEZDMF4lw": {
         "title": "NTE Summer Trailer | Summer Time",
         "publishedAt": "2026-08-08T12:30:33Z",
-        "duration": 67
+        "duration": 67,
+        "short": false
       },
       "I3cVphZxnhk": {
         "title": "NTE Version 1.3 Preview Special Program",
         "publishedAt": "2026-08-08T11:19:06Z",
-        "duration": 4767
+        "duration": 4767,
+        "short": false
       },
       "lbbwlsuGgSQ": {
         "title": "NTE Zankou Animated Short | Color of the Soul",
         "publishedAt": "2026-08-08T03:00:38Z",
-        "duration": 257
+        "duration": 257,
+        "short": false
       },
       "fubb4T95Sag": {
         "title": "NTE丨Warren Continent Tour",
         "publishedAt": "2026-08-07T10:00:26Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "iJ67jj-oABA": {
         "title": "Voice of Hethereau丨A Long Rest",
         "publishedAt": "2026-08-06T02:00:28Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "i2Btk03RI3c": {
         "title": "Voice of Hethereau丨Iroi's Toy Room",
         "publishedAt": "2026-08-05T02:00:02Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "RS8Tuk78Stk": {
         "title": "999 Nights丨The Fuzzy Life",
         "publishedAt": "2026-08-03T02:00:35Z",
-        "duration": 19
+        "duration": 19,
+        "short": true
       },
       "JD6zVEwhcCc": {
         "title": "NTE丨Iroi Fashion (short ver.)",
         "publishedAt": "2026-08-02T02:00:11Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "ZMykLc3Ef3M": {
         "title": "Slices of Life丨Iroi",
         "publishedAt": "2026-07-31T10:00:31Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "AljzOVMkxPI": {
         "title": "NTE Hethereau Records | Iroi Outfit Showcase",
         "publishedAt": "2026-07-31T03:00:30Z",
-        "duration": 87
+        "duration": 87,
+        "short": false
       },
       "xpfudrOQQZo": {
         "title": "Hethereau Wardrobe丨Iroi Outfits",
         "publishedAt": "2026-07-30T04:00:35Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "tC23rqFA5GE": {
         "title": "NTE Iroi Character EP丨Lullaby",
         "publishedAt": "2026-07-29T03:00:31Z",
-        "duration": 202
+        "duration": 202,
+        "short": false
       },
       "4AS5G4FjX2Q": {
         "title": "NTE丨Iroi Character Short (ver.3)",
         "publishedAt": "2026-07-28T09:10:39Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "ExTljzMKEaQ": {
         "title": "NTE丨Iroi Character Short (ver.2)",
         "publishedAt": "2026-07-28T09:05:28Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "_UCxf81GS1w": {
         "title": "NTE丨Iroi Character Short (ver.1)",
         "publishedAt": "2026-07-28T09:00:01Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "1rrbEC1tjeY": {
         "title": "NTE Iroi Character PV丨What Do You Want to Dream?",
         "publishedAt": "2026-07-28T03:00:04Z",
-        "duration": 167
+        "duration": 167,
+        "short": false
       },
       "Zq586i83E8s": {
         "title": "Containment Rehearsal丨Iroi",
         "publishedAt": "2026-07-25T06:00:16Z",
-        "duration": 92
+        "duration": 92,
+        "short": true
       },
       "4Rebb7V7big": {
         "title": "First Impressions丨Iroi",
         "publishedAt": "2026-07-25T04:00:04Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "NtPjo0ki15Y": {
         "title": "Slice of Hethereau丨I~Can~See~You~!",
         "publishedAt": "2026-07-24T08:00:05Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "osugYx-57nM": {
         "title": "NTE Combat Showcase丨Iroi",
         "publishedAt": "2026-07-24T03:00:16Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "fHPev3V3Dmk": {
         "title": "999 Nights丨Choose Your Class",
         "publishedAt": "2026-07-23T08:00:32Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "KlJiusiVWbE": {
         "title": "Hethereau Wardrobe丨999 Nights Outfit Showcase",
         "publishedAt": "2026-07-20T10:00:29Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "VZPv-r5DcPo": {
         "title": "Hethereau Close-up丨Draco",
         "publishedAt": "2026-07-17T02:00:31Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "FCPnhwYxtHY": {
         "title": "NTE丨Shinku Fashion (short ver.)",
         "publishedAt": "2026-07-15T10:00:03Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "Gt9aDR6LmVA": {
         "title": "NTE Story Cutscene丨My Heart's Reflection/Duel in the Mirror",
         "publishedAt": "2026-07-15T03:00:10Z",
-        "duration": 565
+        "duration": 565,
+        "short": false
       },
       "BAWBePckYY0": {
         "title": "NTE Hethereau Records丨Shinku Outfit Showcase",
         "publishedAt": "2026-07-11T06:00:08Z",
-        "duration": 121
+        "duration": 121,
+        "short": false
       },
       "RkxlIkyDgg4": {
         "title": "Slice of Life丨Shinku",
         "publishedAt": "2026-07-11T04:00:31Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "4DvIEPwqMJE": {
         "title": "NTE #AnimeExpo 2026丨Highlights Recap",
         "publishedAt": "2026-07-10T12:00:21Z",
-        "duration": 102
+        "duration": 102,
+        "short": false
       },
       "uDFnVc6EDJ8": {
         "title": "Hethereau Special Bulletin丨Linko",
         "publishedAt": "2026-07-10T03:00:07Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "7Q5AaoOUxCc": {
         "title": "Hethereau Special Bulletin丨Zankou",
         "publishedAt": "2026-07-09T03:00:06Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "Grsp-p1GTd8": {
         "title": "NTE Shinku Character EP丨Whatever It Says",
         "publishedAt": "2026-07-08T03:00:22Z",
-        "duration": 221
+        "duration": 221,
+        "short": false
       },
       "973ribwZTB4": {
         "title": "Ver.1.2 \"999 Nights\" is now live!",
         "publishedAt": "2026-07-08T03:00:14Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "P69jtAE1dO8": {
         "title": "NTE丨Shinku Character Short (ver.3)",
         "publishedAt": "2026-07-06T09:10:30Z",
-        "duration": 44
+        "duration": 44,
+        "short": true
       },
       "FVRwlRWK2Cw": {
         "title": "NTE丨Shinku Character Short (ver.2)",
         "publishedAt": "2026-07-06T09:05:27Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "ge7zeuzk_Zs": {
         "title": "NTE丨Shinku Character Short (ver.1)",
         "publishedAt": "2026-07-06T09:00:25Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "ObHUWMZttH8": {
         "title": "NTE丨Shinku Animated Short (ver.3)",
         "publishedAt": "2026-07-06T08:10:20Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "CDxXMQBZEgo": {
         "title": "NTE丨Shinku Animated Short (ver.2)",
         "publishedAt": "2026-07-06T08:05:17Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "f1GxSJHHze4": {
         "title": "NTE丨Shinku Animated Short (ver.1)",
         "publishedAt": "2026-07-06T08:00:40Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "F-3Xi1WPkDI": {
         "title": "NTE Shinku Character PV丨The Edge of Dreams",
         "publishedAt": "2026-07-06T03:00:15Z",
-        "duration": 348
+        "duration": 348,
+        "short": false
       },
       "9ZASjgr_fs4": {
         "title": "NTE Shinku Animated Short丨The Red Dragon's Day Off",
         "publishedAt": "2026-07-05T03:00:15Z",
-        "duration": 157
+        "duration": 157,
+        "short": false
       },
       "77br4FZ7FF4": {
         "title": "Containment Rehearsal丨Shinku",
         "publishedAt": "2026-07-03T08:00:33Z",
-        "duration": 80
+        "duration": 80,
+        "short": true
       },
       "Nb0fyUX2X6I": {
         "title": "First Impressions丨Shinku",
         "publishedAt": "2026-07-03T06:00:13Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "xhtK9ndjYyQ": {
         "title": "NTE Combat Showcase丨Shinku",
         "publishedAt": "2026-07-03T02:00:27Z",
-        "duration": 85
+        "duration": 85,
+        "short": false
       },
       "GzLrA6D7odY": {
         "title": "NTE V1.2 Preview Recap丨Shinku's Day Off",
         "publishedAt": "2026-07-01T10:30:30Z",
-        "duration": 61
+        "duration": 61,
+        "short": true
       },
       "Jr_rE8xCUno": {
         "title": "NTE V1.2 Preview Recap丨Iroi's New Hobby",
         "publishedAt": "2026-07-01T10:30:14Z",
-        "duration": 46
+        "duration": 46,
+        "short": true
       },
       "YxQNUdM9t5s": {
         "title": "NTE V1.2 Preview Recap丨Warren Continent",
         "publishedAt": "2026-07-01T10:30:07Z",
-        "duration": 49
+        "duration": 49,
+        "short": true
       },
       "SuYT9XhxX58": {
         "title": "NTE丨Chaos Fashion (short ver.)",
         "publishedAt": "2026-06-29T10:00:31Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "sPzcTPn20nM": {
         "title": "NTE丨Version 1.2 PV - 999 Nights",
         "publishedAt": "2026-06-28T03:00:19Z",
-        "duration": 462
+        "duration": 462,
+        "short": false
       },
       "I43_jprQv_s": {
         "title": "NTE Version 1.2 Preview Special Program",
         "publishedAt": "2026-06-27T11:19:06Z",
-        "duration": 3706
+        "duration": 3706,
+        "short": false
       },
       "xRpwrEiWQ8o": {
         "title": "NTE Hethereau Records丨Chaos Outfit Showcase",
         "publishedAt": "2026-06-25T03:00:04Z",
-        "duration": 89
+        "duration": 89,
+        "short": false
       },
       "gtIoin3VCd0": {
         "title": "NTE丨Chaos Animated Short (ver. 2)",
         "publishedAt": "2026-06-24T09:05:35Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "PKYkW_2thZQ": {
         "title": "NTE丨Chaos Character Short (ver. 1)",
         "publishedAt": "2026-06-24T09:00:12Z",
-        "duration": 37
+        "duration": 37,
+        "short": true
       },
       "gi6mWXSXKJA": {
         "title": "NTE Chaos EP丨Chains of the Dark",
         "publishedAt": "2026-06-24T03:00:31Z",
-        "duration": 181
+        "duration": 181,
+        "short": false
       },
       "Kb5fBm2PQX8": {
         "title": "NTE Chaos Character PV丨The Choice Unmade",
         "publishedAt": "2026-06-23T03:00:01Z",
-        "duration": 129
+        "duration": 129,
+        "short": false
       },
       "7zomVkm5DQo": {
         "title": "Containment Rehearsal丨Chaos",
         "publishedAt": "2026-06-20T04:00:18Z",
-        "duration": 51
+        "duration": 51,
+        "short": true
       },
       "MAJqNaZ1umc": {
         "title": "First Impressions丨Chaos",
         "publishedAt": "2026-06-20T03:00:24Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "0MrHNnxtECI": {
         "title": "NTE Combat Showcase丨Chaos",
         "publishedAt": "2026-06-19T03:00:05Z",
-        "duration": 82
+        "duration": 82,
+        "short": false
       },
       "7kYLibK-PEY": {
         "title": "NTE丨Sunward Island Sightseeing",
         "publishedAt": "2026-06-17T09:00:27Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "r8TS79sEEHg": {
         "title": "NTE丨Lacrimosa Fashion (short ver.)",
         "publishedAt": "2026-06-10T02:00:27Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "-jJfF7mVW-g": {
         "title": "Hethereau Special Bulletin丨Iroi",
         "publishedAt": "2026-06-06T04:00:32Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "ch5CojtoFmA": {
         "title": "Hethereau Special Bulletin丨Shinku",
         "publishedAt": "2026-06-05T04:00:21Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "PljytNFuzS8": {
         "title": "NTE Hethereau Records丨Lacrimosa Outfit Showcase",
         "publishedAt": "2026-06-05T03:00:35Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "JztJXkfs73s": {
         "title": "NTE Lacrimosa Character EP丨100% Crimson Solver",
         "publishedAt": "2026-06-03T03:00:39Z",
-        "duration": 191
+        "duration": 191,
+        "short": false
       },
       "26C_IPC7C1A": {
         "title": "NTE Version 1.1: Dreamwalk Corridor goes live today!",
         "publishedAt": "2026-06-03T03:00:06Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "dHfJHlkwkLM": {
         "title": "NTE Lacrimosa Animated Short丨Goodnight, My Sweet Starlight",
         "publishedAt": "2026-06-02T03:00:07Z",
-        "duration": 145
+        "duration": 145,
+        "short": false
       },
       "0T_BOZztEFw": {
         "title": "NTE Worldview Trailer丨Where Strange Gets Interesting",
         "publishedAt": "2026-06-01T03:00:33Z",
-        "duration": 160
+        "duration": 160,
+        "short": false
       },
       "G-nOhVYhahA": {
         "title": "NTE Lacrimosa Character PV丨Lights, Camera, Catnap!",
         "publishedAt": "2026-05-31T03:00:13Z",
-        "duration": 259
+        "duration": 259,
+        "short": false
       },
       "HNFRViCQILQ": {
         "title": "Tomato 100! Delicious, one hundred!",
         "publishedAt": "2026-05-31T03:00:04Z",
-        "duration": 19
+        "duration": 19,
+        "short": true
       },
       "4MgSTqhJHok": {
         "title": "Containment Rehearsal丨Lacrimosa",
         "publishedAt": "2026-05-30T08:00:35Z",
-        "duration": 67
+        "duration": 67,
+        "short": true
       },
       "_Fh8weiNKqI": {
         "title": "First Impressions丨Lacrimosa",
         "publishedAt": "2026-05-30T06:00:22Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "1OVq75JfG50": {
         "title": "NTE Combat Showcase丨Lacrimosa",
         "publishedAt": "2026-05-30T03:00:06Z",
-        "duration": 82
+        "duration": 82,
+        "short": false
       },
       "4SOANTruF7I": {
         "title": "NTE Version Preview Recap丨New Interactions 2",
         "publishedAt": "2026-05-27T10:00:39Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "raQwr5jxLno": {
         "title": "NTE Version Preview Recap丨New Interactions 1",
         "publishedAt": "2026-05-27T10:00:15Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "NjjRnzsTj6E": {
         "title": "NTE Version Preview Recap丨Fight Championship",
         "publishedAt": "2026-05-27T10:00:13Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "HsxEaZNo16w": {
         "title": "NTE Version Preview Recap丨Sunward Island",
         "publishedAt": "2026-05-27T10:00:09Z",
-        "duration": 56
+        "duration": 56,
+        "short": true
       },
       "TkF5kktSZvw": {
         "title": "NTE Vehicle Livery Showcase丨Drip That Hurts",
         "publishedAt": "2026-05-25T02:00:21Z",
-        "duration": 74
+        "duration": 74,
+        "short": true
       },
       "7YFVW-3joio": {
         "title": "NTE丨Version 1.1 PV - Dreamwalk Corridor",
         "publishedAt": "2026-05-24T03:00:31Z",
-        "duration": 380
+        "duration": 380,
+        "short": false
       },
       "5gSRsa5Gcuk": {
         "title": "NTE丨Porsche Collab Coming Soon!",
         "publishedAt": "2026-05-23T12:00:23Z",
-        "duration": 55
+        "duration": 55,
+        "short": false
       },
       "uNRA_BbIr_Y": {
         "title": "NTE - Version 1.1 Preview Special Program",
         "publishedAt": "2026-05-23T11:20:06Z",
-        "duration": 2637
+        "duration": 2637,
+        "short": false
       },
       "IM6COao6FNU": {
         "title": "NTE丨Hotori Animated Short",
         "publishedAt": "2026-05-15T10:00:34Z",
-        "duration": 57
+        "duration": 57,
+        "short": true
       },
       "oEvEhQ34jzU": {
         "title": "NTE丨Hotori Character Short (ver. 1)",
         "publishedAt": "2026-05-15T10:00:26Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "Yjwq609kn2U": {
         "title": "NTE丨Hotori Character Short (ver. 2)",
         "publishedAt": "2026-05-15T10:00:11Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "5605PkSaTyo": {
         "title": "NTE丨Hotori Character Short (ver. 3)",
         "publishedAt": "2026-05-15T10:00:08Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "gzEF6SjW3CY": {
         "title": "Hethereau Report丨Hotori Outfit Showcase",
         "publishedAt": "2026-05-14T03:00:26Z",
-        "duration": 77
+        "duration": 77,
+        "short": false
       },
       "kqsZVDkQ3RI": {
         "title": "Time Flows, Snow Falls丨Hotori Gameplay Showcase",
         "publishedAt": "2026-05-14T02:00:01Z",
-        "duration": 48
+        "duration": 48,
+        "short": true
       },
       "9X9h5Kce6Ew": {
         "title": "[NTE] Let's go for a walk.",
         "publishedAt": "2026-05-13T10:30:08Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "YEuzJlYt5RY": {
         "title": "NTE Hotori EP丨Out of Sync",
         "publishedAt": "2026-05-13T03:00:32Z",
-        "duration": 212
+        "duration": 212,
+        "short": false
       },
       "F-6YjgjPGP0": {
         "title": "NTE Hotori Character PV丨Echoes in the Vessel",
         "publishedAt": "2026-05-11T03:00:22Z",
-        "duration": 180
+        "duration": 180,
+        "short": false
       },
       "6biBNf99Hf8": {
         "title": "First Impressions丨Hotori",
         "publishedAt": "2026-05-09T02:30:06Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "1B7dUb3dKgE": {
         "title": "Containment Rehearsal丨Hotori",
         "publishedAt": "2026-05-09T02:30:02Z",
-        "duration": 61
+        "duration": 61,
+        "short": true
       },
       "qlLH5OxwxsM": {
         "title": "NTE丨\"Nice car, Appraiser.\"",
         "publishedAt": "2026-05-08T10:01:27Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "5n5CIgwc0Zo": {
         "title": "NTE Combat Showcase丨Hotori",
         "publishedAt": "2026-05-08T03:00:07Z",
-        "duration": 100
+        "duration": 100,
+        "short": false
       },
       "SAVNoFhGvdo": {
         "title": "NTE Hotori Animated Short丨A Pocket Watch, and the Sweep of Time",
         "publishedAt": "2026-05-06T03:00:35Z",
-        "duration": 170
+        "duration": 170,
+        "short": false
       },
       "i2uVTBxCCbM": {
         "title": "NTE Story Cutscene丨The Debt Collector",
         "publishedAt": "2026-05-05T03:00:49Z",
-        "duration": 492
+        "duration": 492,
+        "short": false
       },
       "Y-ecWgZxgIQ": {
         "title": "NTE in NYC & London丨Illuminating the Cities",
         "publishedAt": "2026-05-04T10:00:52Z",
-        "duration": 70
+        "duration": 70,
+        "short": true
       },
       "GZQn0tDb4IA": {
         "title": "NTE in NYC & London丨Illuminating the Cities",
         "publishedAt": "2026-05-04T03:00:16Z",
-        "duration": 116
+        "duration": 116,
+        "short": false
       },
       "zOqw2NmY9_0": {
         "title": "NTE丨Nanally Fashion (short ver.)",
         "publishedAt": "2026-05-02T02:00:55Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "wH0NUcBlfiw": {
         "title": "NTE City Wanderer丨\"Hethereau Rhapsody\" Trailer",
         "publishedAt": "2026-04-29T03:01:04Z",
-        "duration": 105
+        "duration": 105,
+        "short": false
       },
       "cDGrKxNsNfA": {
         "title": "NTE officially launches on April 29!",
         "publishedAt": "2026-04-29T03:00:43Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "GQ6WmkRejZM": {
         "title": "1 day until NTE launches!",
         "publishedAt": "2026-04-28T02:00:13Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "qGc6CJATVa0": {
         "title": "NTE丨Nanally Animated Short",
         "publishedAt": "2026-04-27T10:01:21Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "JEcjgn4Lkh8": {
         "title": "NTE丨Nanally Character Short",
         "publishedAt": "2026-04-27T10:00:24Z",
-        "duration": 55
+        "duration": 55,
+        "short": true
       },
       "YbL3PxkzWC4": {
         "title": "2 days until NTE launches!",
         "publishedAt": "2026-04-27T02:30:32Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "xiSKShntebg": {
         "title": "3 days until NTE launches!",
         "publishedAt": "2026-04-26T02:00:50Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "wcUNVo2HPfk": {
         "title": "4 days until NTE launches!",
         "publishedAt": "2026-04-25T02:30:42Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "ds_6xvHG8e8": {
         "title": "NTE K01 Vehicle Showcase丨My Tail Breathes Fire",
         "publishedAt": "2026-04-25T02:00:38Z",
-        "duration": 68
+        "duration": 68,
+        "short": false
       },
       "YC7AnfXoUBE": {
         "title": "5 days until NTE launches!",
         "publishedAt": "2026-04-24T02:00:26Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "78gmY41UYGg": {
         "title": "NTE Launch Preview Recap丨Scenic Views",
         "publishedAt": "2026-04-23T11:07:38Z",
-        "duration": 60
+        "duration": 60,
+        "short": true
       },
       "bO6CXAquE-Y": {
         "title": "NTE Launch Preview Recap丨Launch Reward",
         "publishedAt": "2026-04-23T10:01:04Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "UpvFRnnN4qE": {
         "title": "NTE Launch Preview Recap丨Porsche Collab",
         "publishedAt": "2026-04-23T10:00:50Z",
-        "duration": 100
+        "duration": 100,
+        "short": true
       },
       "KA3NA1HMoGQ": {
         "title": "NTE Launch Preview Recap丨Slick Rides",
         "publishedAt": "2026-04-23T10:00:33Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "fj6vi7x8T_Y": {
         "title": "NTE Nanally EP丨Magical Lights",
         "publishedAt": "2026-04-23T03:00:45Z",
-        "duration": 193
+        "duration": 193,
+        "short": false
       },
       "nvYjzgh0rcY": {
         "title": "6 days until NTE launches!",
         "publishedAt": "2026-04-23T02:00:42Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "-GOHZo7Q2vo": {
         "title": "NTE Nanally Animated Short丨An Offer from the Boss",
         "publishedAt": "2026-04-22T03:00:01Z",
-        "duration": 244
+        "duration": 244,
+        "short": false
       },
       "Erinjc6xnds": {
         "title": "7 days until NTE launches on all platforms!",
         "publishedAt": "2026-04-22T02:00:09Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "M-ebS4zFMpU": {
         "title": "NTE Nanally Character PV丨In Me, The Tiger",
         "publishedAt": "2026-04-21T03:00:32Z",
-        "duration": 252
+        "duration": 252,
+        "short": false
       },
       "mUjOMFCnE4E": {
         "title": "First Impressions丨Aurelia",
         "publishedAt": "2026-04-20T02:30:43Z",
-        "duration": 27
+        "duration": 27,
+        "short": true
       },
       "_BwgszJuAi0": {
         "title": "Containment Rehearsal丨Aurelia",
         "publishedAt": "2026-04-20T02:30:34Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "iits_5jGzWo": {
         "title": "NTE Combat Showcase丨Nanally",
         "publishedAt": "2026-04-19T03:00:54Z",
-        "duration": 75
+        "duration": 75,
+        "short": false
       },
       "ODC95kigqcI": {
         "title": "Containment Rehearsal丨Nanally",
         "publishedAt": "2026-04-19T02:30:19Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "axk2ST6adMQ": {
         "title": "First Impressions丨Nanally",
         "publishedAt": "2026-04-19T02:30:03Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "vQM98zTrwAk": {
         "title": "NTE - Launch Preview Special Program",
         "publishedAt": "2026-04-18T19:00:20Z",
-        "duration": 4524
+        "duration": 4524,
+        "short": false
       },
       "Y08qUsCt2Pg": {
         "title": "NTE Music Collab丨Unlock a Different Side of Hethereau",
         "publishedAt": "2026-04-18T18:45:01Z",
-        "duration": 222
+        "duration": 222,
+        "short": false
       },
       "Rwb4SjpjR2A": {
         "title": "NTE丨Launch Trailer - Play On!",
         "publishedAt": "2026-04-18T18:05:00Z",
-        "duration": 166
+        "duration": 166,
+        "short": false
       },
       "tiwfitzqyzI": {
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.1)",
         "publishedAt": "2026-04-16T03:00:58Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "kiNs_zQXOyI": {
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.3)",
         "publishedAt": "2026-04-16T03:00:42Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "QP7rfVM7b3c": {
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.2)",
         "publishedAt": "2026-04-16T03:00:22Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "JbcElxa1AoQ": {
         "title": "NTE Launch Gameplay Preview丨Champion!",
         "publishedAt": "2026-04-16T03:00:17Z",
-        "duration": 141
+        "duration": 141,
+        "short": false
       },
       "x6Q1PF2fumA": {
         "title": "Containment Rehearsal丨Chiz",
         "publishedAt": "2026-04-14T02:30:50Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "psU3mL1tNCA": {
         "title": "NTE Chiz EP丨Afterglow",
         "publishedAt": "2026-04-13T01:00:56Z",
-        "duration": 226
+        "duration": 226,
+        "short": false
       },
       "z6dItfwuVXY": {
         "title": "First Impressions丨Fadia",
         "publishedAt": "2026-04-11T02:31:02Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "SYXojmVs3Fs": {
         "title": "Containment Rehearsal丨Fadia",
         "publishedAt": "2026-04-11T02:30:32Z",
-        "duration": 52
+        "duration": 52,
+        "short": true
       },
       "IUiKU_T5kOg": {
         "title": "NTE丨Fadia Character Short (ver. 1)",
         "publishedAt": "2026-04-10T01:00:19Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "AH4JI1VWbWM": {
         "title": "NTE丨Fadia Character Short (ver. 2)",
         "publishedAt": "2026-04-10T01:00:08Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "4-eUmvobCvg": {
         "title": "NTE Fadia Character PV丨Purveyor of Desire",
         "publishedAt": "2026-04-10T01:00:06Z",
-        "duration": 307
+        "duration": 307,
+        "short": false
       },
       "yzgUXSJS9Qg": {
         "title": "First Impressions丨Daffodill",
         "publishedAt": "2026-04-09T02:30:50Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "u8VjKO2KpdM": {
         "title": "Containment Rehearsal丨Daffodill",
         "publishedAt": "2026-04-09T02:30:47Z",
-        "duration": 48
+        "duration": 48,
+        "short": true
       },
       "mvo74nEOlv4": {
         "title": "First Impressions丨Baicang",
         "publishedAt": "2026-04-08T02:30:42Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "Q8x_9ocg7nk": {
         "title": "Containment Rehearsal丨Baicang",
         "publishedAt": "2026-04-08T02:30:32Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "joB3x7bFboM": {
         "title": "First Impressions丨Skia",
         "publishedAt": "2026-04-06T02:30:00Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "vk37yUQA1p8": {
         "title": "Containment Rehearsal丨Skia",
         "publishedAt": "2026-04-06T02:30:00Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "53_DJS_IZCM": {
         "title": "Containment Rehearsal丨Sakiri",
         "publishedAt": "2026-04-05T02:30:00Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "HcY8hq0W4ZQ": {
         "title": "First Impressions丨Sakiri",
         "publishedAt": "2026-04-05T02:30:00Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "rZ5J4w5r7wQ": {
         "title": "NTE丨Sakiri Character Short (ver. 1)",
         "publishedAt": "2026-04-03T01:00:57Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "DSVlHeCKJZg": {
         "title": "NTE丨Sakiri Character Short (ver. 2)",
         "publishedAt": "2026-04-03T01:00:16Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "5hkCbKGH4s4": {
         "title": "NTE Sakiri Character PV丨Tiny Menace, Big Appetite",
         "publishedAt": "2026-04-03T01:00:04Z",
-        "duration": 273
+        "duration": 273,
+        "short": false
       },
       "fUQ_6o7sI8k": {
         "title": "Containment Rehearsal丨Haniel",
         "publishedAt": "2026-04-02T02:30:00Z",
-        "duration": 70
+        "duration": 70,
+        "short": true
       },
       "x50vQCuCuPI": {
         "title": "First Impressions丨Haniel",
         "publishedAt": "2026-04-02T02:30:00Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "bmHQHRA9Jh8": {
         "title": "Containment Rehearsal丨Mint",
         "publishedAt": "2026-04-01T02:30:00Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "ylgXI6KCJYY": {
         "title": "First Impressions丨Mint",
         "publishedAt": "2026-04-01T02:30:00Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "IagDtZ-aAYk": {
         "title": "First Impressions丨Edgar",
         "publishedAt": "2026-03-31T02:30:00Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "NAKXxCmWCFw": {
         "title": "Containment Rehearsal丨Edgar",
         "publishedAt": "2026-03-31T02:30:00Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "0z5EOid0Omc": {
         "title": "First Impressions丨Adler",
         "publishedAt": "2026-03-30T02:30:00Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "MAjegtJ0OQY": {
         "title": "Containment Rehearsal丨Adler",
         "publishedAt": "2026-03-30T02:30:00Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "VC7eTHVbXK4": {
         "title": "First Impressions丨Hathor",
         "publishedAt": "2026-03-28T02:30:00Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "jG8JqoMnpmE": {
         "title": "Containment Rehearsal丨Hathor",
         "publishedAt": "2026-03-28T02:30:00Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "eewFh5jtvjo": {
         "title": "First Impressions丨Jiuyuan",
         "publishedAt": "2026-03-27T02:30:00Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "q6P-OS2_e6M": {
         "title": "Containment Rehearsal丨Jiuyuan",
         "publishedAt": "2026-03-27T02:30:00Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "w5XddrcEdCE": {
         "title": "NTE | Official Launch on April 29!",
         "publishedAt": "2026-03-26T02:00:00Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "AIaOjVKXx-U": {
         "title": "NTE | Jiuyuan Character Short (ver. 2)",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "NCAWa0fXdHY": {
         "title": "NTE | Jiuyuan Character Short (ver. 1)",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "wbTC_bdQ9vk": {
         "title": "NTE Jiuyuan Character PV | Mission Accomplished",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 165
+        "duration": 165,
+        "short": false
       },
       "oY-nzgM-NQs": {
         "title": "NTE Fashion Showcase | Define Your Look",
         "publishedAt": "2026-02-07T02:01:01Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "GNDe0nyIuAM": {
         "title": "NTE: Mint's Character Short | The Best Days Start with (Not) Waking Up",
         "publishedAt": "2026-02-06T01:00:19Z",
-        "duration": 146
+        "duration": 146,
+        "short": false
       },
       "CZxbyv_b8cQ": {
         "title": "Hethereau Highlights | Co-Ex Test Gameplay Demo",
         "publishedAt": "2026-02-04T02:00:11Z",
-        "duration": 56
+        "duration": 56,
+        "short": true
       },
       "k5NPK8u6qBM": {
         "title": "NTE Prologue Gameplay Trailer",
         "publishedAt": "2026-02-03T02:00:52Z",
-        "duration": 764
+        "duration": 764,
+        "short": false
       },
       "gi5qfzCpYXE": {
         "title": "Character Image: Mint",
         "publishedAt": "2026-02-02T02:05:03Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "pHCglSFnymo": {
         "title": "Character Image: Adler",
         "publishedAt": "2026-01-31T02:05:04Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "-h3wmD1OncA": {
         "title": "Character Image: Skia",
         "publishedAt": "2026-01-30T09:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "peGwN0dFj0I": {
         "title": "Character Image: Haniel",
         "publishedAt": "2026-01-30T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "7h3rg5F3rD0": {
         "title": "Character Image: Edgar",
         "publishedAt": "2026-01-26T04:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "XrcY8SE6gJs": {
         "title": "Character Image: Chiz",
         "publishedAt": "2026-01-23T02:05:01Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "8lvSuT6wU4g": {
         "title": "Character Image: Hathor",
         "publishedAt": "2026-01-20T02:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "tGiJiqHjpIg": {
         "title": "NTE Co-Ex Test | Bird's Eye View of Hethereau",
         "publishedAt": "2026-01-16T02:00:55Z",
-        "duration": 143
+        "duration": 143,
+        "short": false
       },
       "s0TD9Eyd87k": {
         "title": "Character Image: Jiuyuan",
         "publishedAt": "2026-01-14T02:05:04Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "sYwWfG-d7Do": {
         "title": "Character Image: Fadia",
         "publishedAt": "2026-01-12T02:05:02Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "wsjv8ABkh-s": {
         "title": "Character Image: Sakiri",
         "publishedAt": "2026-01-08T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "rZVz7IoMkgY": {
         "title": "NTE Special Shorts | What's the Deal with ETD?",
         "publishedAt": "2026-01-07T04:01:02Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "fyVbzPUjMIU": {
         "title": "NTE Special Shorts | Other Colleagues in the Bureau...?",
         "publishedAt": "2026-01-07T04:00:45Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "Ua35AEDCJB8": {
         "title": "NTE Special Shorts | Why Join the Bureau?",
         "publishedAt": "2026-01-07T04:00:35Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "n1IuYOd9wfw": {
         "title": "Character Image: Baicang",
         "publishedAt": "2026-01-06T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "nHVYiQdl4v0": {
         "title": "Character Image: Daffodill",
         "publishedAt": "2026-01-04T02:05:02Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "Q4OETGInhXQ": {
         "title": "Appraiser Image: Esper Zero",
         "publishedAt": "2025-12-30T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "Dtnfgwnd-VA": {
         "title": "Appraiser Image: Esper Zero",
         "publishedAt": "2025-12-30T02:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "WkeB96tPEds": {
         "title": "NTE Special Shorts丨Hethereau Roaming",
         "publishedAt": "2025-12-26T11:21:15Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "nNrywRDi65g": {
         "title": "NTE Special Shorts丨Shinku",
         "publishedAt": "2025-12-25T17:04:17Z",
-        "duration": 46
+        "duration": 46,
+        "short": true
       },
       "l7112ayEM0E": {
         "title": "NTE Co-Ex Test Trailer | Hello, Newcomer",
         "publishedAt": "2025-12-23T01:01:07Z",
-        "duration": 404
+        "duration": 404,
+        "short": false
       },
       "Hf7vJUdj1bM": {
         "title": "Hethereau Chronicles | Here's today's weather report!",
         "publishedAt": "2025-09-22T10:00:35Z",
-        "duration": 196
+        "duration": 196,
+        "short": false
       },
       "NZ-3TdaxZdc": {
         "title": "NTE gamescom2025 | Highlights Recap",
         "publishedAt": "2025-08-30T10:00:40Z",
-        "duration": 66
+        "duration": 66,
+        "short": false
       },
       "Qd7oui9YCUM": {
         "title": "NTE gamescom2025 Special Video | Hethereau Exclusive Feature",
         "publishedAt": "2025-08-19T20:00:13Z",
-        "duration": 61
+        "duration": 61,
+        "short": false
       },
       "tVOjvngUElM": {
         "title": "「Mayoiuta」covered by NTE｜Special movie",
         "publishedAt": "2025-07-05T03:30:47Z",
-        "duration": 168
+        "duration": 168,
+        "short": false
       },
       "4nAaD9MKNkM": {
         "title": "Preview Special Recap | The Moto Courier – Hathor 🏍️",
         "publishedAt": "2025-07-02T12:00:14Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "zWPE6g1ZNYk": {
         "title": "Preview Special Recap | That Captain – Baicang 🪽",
         "publishedAt": "2025-07-02T10:01:45Z",
-        "duration": 86
+        "duration": 86,
+        "short": true
       },
       "MglRKpPevBg": {
         "title": "Preview Special Recap | The Witch of Time – Hotori 🪄",
         "publishedAt": "2025-07-02T08:00:26Z",
-        "duration": 88
+        "duration": 88,
+        "short": true
       },
       "fsqgLw98dTE": {
         "title": "NTE | 4K NVIDIA DLSS 4 Comparison",
         "publishedAt": "2025-07-02T04:00:49Z",
-        "duration": 55
+        "duration": 55,
+        "short": false
       },
       "6ykRPdPvgLE": {
         "title": "Preview Special Recap | New Look, New Lead ✨",
         "publishedAt": "2025-07-01T02:00:06Z",
-        "duration": 71
+        "duration": 71,
+        "short": true
       },
       "nvLaMdvxbCk": {
         "title": "Preview Special Recap | BAC! We need your vehicle! 🚗",
         "publishedAt": "2025-06-30T11:30:56Z",
-        "duration": 157
+        "duration": 157,
+        "short": true
       },
       "KlSXjR7qXEw": {
         "title": "Preview Special Recap | New Horizons in Hethereau 🗺️",
         "publishedAt": "2025-06-29T02:00:32Z",
-        "duration": 100
+        "duration": 100,
+        "short": true
       },
       "5QG6wjiAlVE": {
         "title": "Preview Special Recap | Snowfall Approaches Tomorrow ❄️",
         "publishedAt": "2025-06-28T10:00:16Z",
-        "duration": 100
+        "duration": 100,
+        "short": true
       },
       "6M7b_00KDgk": {
         "title": "NTE Opening Animation | Hypervortex Before the Storm",
         "publishedAt": "2025-06-25T02:00:13Z",
-        "duration": 193
+        "duration": 193,
+        "short": false
       },
       "rP3Qp7DbHMc": {
         "title": "NTE Containment Test Preview Special Live Stream 📺",
         "publishedAt": "2025-06-22T01:59:06Z",
-        "duration": 2781
+        "duration": 2781,
+        "short": false
       },
       "za6PN-J3Smw": {
         "title": "Hethereau Chronicles | Character Optimization Progress Revealed",
         "publishedAt": "2025-06-03T08:01:07Z",
-        "duration": 76
+        "duration": 76,
+        "short": false
       },
       "13oiQSAJd_M": {
         "title": "Hethereau Chronicles | Scene Optimization Progress Revealed",
         "publishedAt": "2025-05-28T02:00:02Z",
-        "duration": 62
+        "duration": 62,
+        "short": false
       },
       "zIHH5oVg5TM": {
         "title": "NTE Closed Beta Trailer | Containment Begins Now!",
         "publishedAt": "2025-05-15T02:00:53Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "rV51b2qcCxY": {
         "title": "Hethereau Daily Life - Eat up, little ones!",
         "publishedAt": "2025-01-28T16:01:01Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "a3Jqis7jRmk": {
         "title": "Hethereau Daily Life - Sakiri",
         "publishedAt": "2025-01-08T02:00:01Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "_X5sFpKWYvo": {
         "title": "Hethereau Daily Life - Lacrimosa",
         "publishedAt": "2025-01-06T11:00:46Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "duVclZ1hBpk": {
         "title": "Hethereau Daily Life - Nanally",
         "publishedAt": "2024-12-21T02:00:20Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "vNzbGspAq6A": {
         "title": "NTE Short Film | Stories from Eibon",
         "publishedAt": "2024-11-27T02:00:34Z",
-        "duration": 107
+        "duration": 107,
+        "short": false
       },
       "DyIxr-T64CU": {
         "title": "\"Neverness to Everness\" TGS 2024 Live Recap",
         "publishedAt": "2024-10-09T02:00:07Z",
-        "duration": 77
+        "duration": 77,
+        "short": false
       },
       "16QbXRBQwQk": {
         "title": "NTE New Gameplay Trailer | Daily Life in Hethereau",
         "publishedAt": "2024-09-26T01:00:01Z",
-        "duration": 130
+        "duration": 130,
+        "short": false
       },
       "5kLNedHEzsA": {
         "title": "NTE Gameplay Highlights - Luxury Apartment Tour! #nte #shorts",
         "publishedAt": "2024-08-07T06:00:04Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "lcHcLcVW1EE": {
         "title": "NTE Gameplay Highlights - Fight for Hethereau! #nte #shorts",
         "publishedAt": "2024-08-06T06:00:31Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "tLQYoMWtQN0": {
         "title": "NTE - An Ambitious Project | Developer Interview | Neverness To Everness",
         "publishedAt": "2024-07-25T02:00:31Z",
-        "duration": 342
+        "duration": 342,
+        "short": false
       },
       "ldAyZMsWinU": {
         "title": "NTE Gameplay Highlights - When Anomaly Strikes #nte #anomaly #shorts",
         "publishedAt": "2024-07-24T09:31:47Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "GqW3HaFz868": {
         "title": "NTE Gameplay Highlights - Seamlessly Travel Across Hethereau #NTE #shorts",
         "publishedAt": "2024-07-23T06:00:06Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "MO0FxkVO6xc": {
         "title": "NTE Highlights - Epic Vehicle Experience! #shorts #NTE #openworld",
         "publishedAt": "2024-07-20T06:14:52Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "eguKZyaDyQM": {
         "title": "NTE Gameplay Trailer | Neverness to Everness | Announcement Trailer",
         "publishedAt": "2024-07-16T04:30:11Z",
-        "duration": 789
+        "duration": 789,
+        "short": false
       },
       "tdZN6H1N3PU": {
         "title": "Neverness To Everness Trailer | Wonders Await, In Urban Cityscape!",
         "publishedAt": "2024-07-16T02:38:46Z",
-        "duration": 234
+        "duration": 234,
+        "short": false
       }
     },
     "voice": {
@@ -3514,7 +3847,8 @@
         "id": "6_XhFv9cFTo",
         "title": "NTE Combat Showcase | Nitsa",
         "publishedAt": "2026-12-08T03:00:36Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "voice": {
         "id": "6kkjpQyLVhI",
@@ -3529,7 +3863,8 @@
         "id": "NEEC4OQ4gwo",
         "title": "NTE | Exe Fashion (short ver.)",
         "publishedAt": "2026-12-05T02:00:13Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "kStSKBTxBzQ",
@@ -3544,7 +3879,8 @@
         "id": "x7MA-vyFR2k",
         "title": "Hethereau Wardrobe | Exe Outfit Showcase",
         "publishedAt": "2026-12-03T04:00:30Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "6o4RUAjfCbs",
@@ -3559,7 +3895,8 @@
         "id": "du3hYjOWkCI",
         "title": "NTE Exe EP | Blue Light",
         "publishedAt": "2026-12-02T03:00:27Z",
-        "duration": 197
+        "duration": 197,
+        "short": false
       },
       "voice": {
         "id": "My4DCi-aXo4",
@@ -3574,7 +3911,8 @@
         "id": "YMDgvuaw2Lk",
         "title": "Slices of Life | Exe",
         "publishedAt": "2026-11-30T10:00:17Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "5tOX2EgY3FU",
@@ -3589,7 +3927,8 @@
         "id": "dxa9d3P4rcs",
         "title": "NTE | Exe Character Short (ver.3)",
         "publishedAt": "2026-11-29T08:10:07Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "YS_qsBg5I4c",
@@ -3604,7 +3943,8 @@
         "id": "axMVoFMsSx0",
         "title": "NTE | Exe Character Short (ver.2)",
         "publishedAt": "2026-11-29T08:05:28Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "voice": {
         "id": "tXHTVya60Yo",
@@ -3619,7 +3959,8 @@
         "id": "pcYrsHTVFsc",
         "title": "NTE | Exe Character Short (ver.1)",
         "publishedAt": "2026-11-29T08:00:26Z",
-        "duration": 42
+        "duration": 42,
+        "short": true
       },
       "voice": {
         "id": "CTUNJXkeMys",
@@ -3634,7 +3975,8 @@
         "id": "sw01QwHMsaw",
         "title": "NTE Exe Character PV | Hunt Counter",
         "publishedAt": "2026-11-29T03:00:14Z",
-        "duration": 198
+        "duration": 198,
+        "short": false
       },
       "voice": {
         "id": "A3Kfn4KTfJ0",
@@ -3649,7 +3991,8 @@
         "id": "OeY64-Y5v2s",
         "title": "Containment Rehearsal | Exe",
         "publishedAt": "2026-11-27T06:00:17Z",
-        "duration": 62
+        "duration": 62,
+        "short": true
       },
       "voice": {
         "id": "0jHoag2U_qM",
@@ -3664,7 +4007,8 @@
         "id": "MpL3yVu7FNk",
         "title": "First Impressions | Exe",
         "publishedAt": "2026-11-27T04:00:33Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "voice": {
         "id": "G3p13z4XJV8",
@@ -3679,7 +4023,8 @@
         "id": "Em7NjfrfaXE",
         "title": "NTE Combat Showcase | Exe",
         "publishedAt": "2026-11-26T02:00:23Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "voice": {
         "id": "D2J-y5bbITA",
@@ -3694,7 +4039,8 @@
         "id": "Xnh49KTNP3Q",
         "title": "Nominate NTE for the \"This Is My Job Now\" Award in the 2026 Steam Awards!",
         "publishedAt": "2026-11-24T04:00:14Z",
-        "duration": 50
+        "duration": 50,
+        "short": false
       },
       "voice": {
         "id": "jDXWwGZgrdo",
@@ -3709,7 +4055,8 @@
         "id": "64YkemYEjqM",
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-20T02:00:17Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "HDTJyL6js-8",
@@ -3724,7 +4071,8 @@
         "id": "m1wrFGnIL4c",
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-19T02:00:10Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "8l13hut_VEs",
@@ -3739,7 +4087,8 @@
         "id": "mU_ASU2sp3U",
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-18T02:00:01Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "peowLJc3OtE",
@@ -3754,7 +4103,8 @@
         "id": "APj9_W5FZ1s",
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-17T02:00:39Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "Yw2juC2KYVk",
@@ -3769,7 +4119,8 @@
         "id": "eEl1-gXxpw0",
         "title": "Voice of Hethereau | Workday",
         "publishedAt": "2026-11-16T02:00:15Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "Z8ugZ72mQug",
@@ -3784,7 +4135,8 @@
         "id": "XX_0oswnMNg",
         "title": "Hethereau Special Bulletin | Ellie",
         "publishedAt": "2026-11-15T03:00:22Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "9OsRHgpi6F8",
@@ -3799,7 +4151,8 @@
         "id": "63NWAd9_5nE",
         "title": "Hethereau Special Bulletin | Nitsa",
         "publishedAt": "2026-11-14T03:00:14Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "9rmTNUJ_hFw",
@@ -3814,7 +4167,8 @@
         "id": "puHmKCT1ZAE",
         "title": "NTE | Elyms Fashion (short ver.)",
         "publishedAt": "2026-11-13T10:00:12Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "voice": {
         "id": "MA04kHqRLvY",
@@ -3829,7 +4183,8 @@
         "id": "04EM2Y632eA",
         "title": "Slices of Life | Elyms",
         "publishedAt": "2026-11-13T04:00:15Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "tBR9hRuoN4U",
@@ -3844,7 +4199,8 @@
         "id": "RQvCoWVF4Xs",
         "title": "Hethereau Wardrobe | Elyms Outfit Showcase",
         "publishedAt": "2026-11-12T04:00:09Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "L-JRWNeeBgw",
@@ -3859,7 +4215,8 @@
         "id": "bx5Vrh6O_T4",
         "title": "NTE Bonus Story Short | X+Y=10KB World",
         "publishedAt": "2026-11-12T03:00:03Z",
-        "duration": 236
+        "duration": 236,
+        "short": false
       },
       "voice": {
         "id": "QnW98u6N6uo",
@@ -3874,7 +4231,8 @@
         "id": "T-IJkskNDGI",
         "title": "NTE Elyms EP | Here we are again",
         "publishedAt": "2026-11-11T03:00:39Z",
-        "duration": 219
+        "duration": 219,
+        "short": false
       },
       "voice": {
         "id": "UBCnNaJ_fQ0",
@@ -3889,7 +4247,8 @@
         "id": "fhNbtv7PP9w",
         "title": "Ver.1.5 \"Once Upon a Glitched Call\" is now live!",
         "publishedAt": "2026-11-11T03:00:07Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "MB_yK1rm1v4",
@@ -3904,7 +4263,8 @@
         "id": "WdYjHNs1NTc",
         "title": "NTE | Elyms Character Short (ver.3)",
         "publishedAt": "2026-11-08T08:10:34Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "BbZHRlVAVkk",
@@ -3919,7 +4279,8 @@
         "id": "Jv2wpt9QKEk",
         "title": "NTE | Elyms Character Short (ver.2)",
         "publishedAt": "2026-11-08T08:05:26Z",
-        "duration": 58
+        "duration": 58,
+        "short": true
       },
       "voice": {
         "id": "ysIQpPYpn78",
@@ -3934,7 +4295,8 @@
         "id": "xOYFsUvyafU",
         "title": "NTE | Elyms Character Short (ver.1)",
         "publishedAt": "2026-11-08T08:00:37Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "voice": {
         "id": "I8PHg2GMMzk",
@@ -3949,7 +4311,8 @@
         "id": "X37m4ViY5vQ",
         "title": "NTE Elyms Character PV | Let's Be Friends Again",
         "publishedAt": "2026-11-08T03:00:31Z",
-        "duration": 204
+        "duration": 204,
+        "short": false
       },
       "voice": {
         "id": "-VO0YfRV-ig",
@@ -3964,7 +4327,8 @@
         "id": "IfJHcZsKS5U",
         "title": "Containment Rehearsal | Elyms",
         "publishedAt": "2026-11-06T06:00:32Z",
-        "duration": 71
+        "duration": 71,
+        "short": true
       },
       "voice": {
         "id": "paWq_A-LpDA",
@@ -3979,7 +4343,8 @@
         "id": "zmXOJKVqlgE",
         "title": "First Impressions | Elyms",
         "publishedAt": "2026-11-06T04:00:09Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "voice": {
         "id": "IpNCWdbnDZc",
@@ -3994,7 +4359,8 @@
         "id": "8KEPILO89Vk",
         "title": "NTE Combat Showcase | Elyms",
         "publishedAt": "2026-11-05T03:00:03Z",
-        "duration": 70
+        "duration": 70,
+        "short": false
       },
       "voice": {
         "id": "_R-sVAqxaus",
@@ -4009,7 +4375,8 @@
         "id": "Pd3kPj28GCI",
         "title": "Slices of Life | Akane Rin",
         "publishedAt": "2026-10-30T02:00:13Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "KeKTNfUuvIU",
@@ -4024,7 +4391,8 @@
         "id": "4mdb_aRMVF4",
         "title": "NTE Version 1.5 PV | Once Upon a Glitched Call",
         "publishedAt": "2026-10-29T03:00:30Z",
-        "duration": 322
+        "duration": 322,
+        "short": false
       },
       "voice": {
         "id": "0J2jgdHiojI",
@@ -4039,7 +4407,8 @@
         "id": "5IkXdzioEDo",
         "title": "NTE | Akane Rin Fashion (short ver.)",
         "publishedAt": "2026-10-26T06:46:49Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "voice": {
         "id": "ESYHlpvRPFc",
@@ -4054,7 +4423,8 @@
         "id": "oBN0qDR9Y9s",
         "title": "Hethereau Wardrobe | Akane Rin Outfit Showcase",
         "publishedAt": "2026-10-24T02:00:02Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "Jj6U3eH3_V4",
@@ -4069,7 +4439,8 @@
         "id": "5X8gKflQad8",
         "title": "NTE Akane Rin EP | Morning Star and the Sea",
         "publishedAt": "2026-10-21T03:00:23Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "voice": {
         "id": "pX0qJP5bkDA",
@@ -4084,7 +4455,8 @@
         "id": "Y7-oFrU9Qys",
         "title": "NTE丨Akane Rin Character Short (ver.3)",
         "publishedAt": "2026-10-20T08:10:17Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "voice": {
         "id": "0rObRu6M174",
@@ -4099,7 +4471,8 @@
         "id": "7DukEb7ARy8",
         "title": "NTE丨Akane Rin Character Short (ver.2)",
         "publishedAt": "2026-10-20T08:05:31Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "voice": {
         "id": "FNqv7zTdFdo",
@@ -4114,7 +4487,8 @@
         "id": "X7Nmbiv53A8",
         "title": "NTE丨Akane Rin Character Short (ver.1)",
         "publishedAt": "2026-10-20T08:00:18Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "voice": {
         "id": "9xi_fLzniEY",
@@ -4129,7 +4503,8 @@
         "id": "f0pUoOjsfSk",
         "title": "NTE Akane Rin Character PV | Letters to Me",
         "publishedAt": "2026-10-20T03:00:26Z",
-        "duration": 339
+        "duration": 339,
+        "short": false
       },
       "voice": {
         "id": "14e_eTnT47M",
@@ -4144,7 +4519,8 @@
         "id": "y0xObK4-QnY",
         "title": "NTE Combat Showcase | Akane Rin",
         "publishedAt": "2026-10-18T03:00:13Z",
-        "duration": 65
+        "duration": 65,
+        "short": false
       },
       "voice": {
         "id": "HEWrpkbonU4",
@@ -4159,7 +4535,8 @@
         "id": "grV0XiZ_-GA",
         "title": "Containment Rehearsal | Akane Rin",
         "publishedAt": "2026-10-17T10:00:02Z",
-        "duration": 90
+        "duration": 90,
+        "short": true
       },
       "voice": {
         "id": "6XDKLwt4Sr8",
@@ -4174,7 +4551,8 @@
         "id": "agWzgWeJt4Y",
         "title": "First Impressions | Akane Rin",
         "publishedAt": "2026-10-16T03:00:08Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "AN4FUMxSjWQ",
@@ -4189,7 +4567,8 @@
         "id": "2UqN7dDMCok",
         "title": "God Knows... (NTE Cover Ver.) | Special Animation",
         "publishedAt": "2026-10-15T03:00:11Z",
-        "duration": 379
+        "duration": 379,
+        "short": false
       },
       "voice": {
         "id": "2OoXgDwbmYk",
@@ -4204,7 +4583,8 @@
         "id": "6EIqEXm3Rf4",
         "title": "Slices of Life | Divination of the Day",
         "publishedAt": "2026-10-15T02:11:49Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "F8GJQWbV2zc",
@@ -4219,7 +4599,8 @@
         "id": "ceV5u7f2swI",
         "title": "Voice of Hethereau | Pukaland Pals",
         "publishedAt": "2026-10-14T02:00:25Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "WfidR0fSTsY",
@@ -4234,7 +4615,8 @@
         "id": "neFCt6NNdzo",
         "title": "NTE丨Blackbird Fashion (short ver.)",
         "publishedAt": "2026-10-13T09:00:23Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "voice": {
         "id": "qM7jD_hUk04",
@@ -4249,7 +4631,8 @@
         "id": "-76HaJURdH8",
         "title": "Slices of Life丨Blackbird",
         "publishedAt": "2026-10-12T02:00:34Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "wDJo1a57Xds",
@@ -4264,7 +4647,8 @@
         "id": "UrisF5A5lfc",
         "title": "Hethereau Special Bulletin | Exe",
         "publishedAt": "2026-10-05T03:00:00Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "UXeMj7vpzKA",
@@ -4279,7 +4663,8 @@
         "id": "oztg4pS7ueA",
         "title": "Hethereau Special Bulletin | Elyms",
         "publishedAt": "2026-10-04T03:00:32Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "f3xtcWXVm_A",
@@ -4294,7 +4679,8 @@
         "id": "YtXcvAkUGVA",
         "title": "Hethereau Sketches | Sell to Buy",
         "publishedAt": "2026-10-03T02:00:30Z",
-        "duration": 60
+        "duration": 60,
+        "short": false
       },
       "voice": {
         "id": "r9HYpm4A0mg",
@@ -4309,7 +4695,8 @@
         "id": "CFd6f3bk6KI",
         "title": "Slices of Life | Blackbird",
         "publishedAt": "2026-10-02T10:00:04Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "qP63Xh5j_64",
@@ -4324,7 +4711,8 @@
         "id": "pQStZMw6600",
         "title": "Hethereau Wardrobe | Blackbird Outfit Showcase",
         "publishedAt": "2026-10-02T06:00:27Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "ZMtiKE6bS6I",
@@ -4339,7 +4727,8 @@
         "id": "h9hqPkeMhwU",
         "title": "Ver.1.4 \"For Whom the Verses Mourn\" is now live!",
         "publishedAt": "2026-09-30T03:00:36Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "Ai6uA6ZDNcE",
@@ -4354,7 +4743,8 @@
         "id": "gZg_Xsrid20",
         "title": "NTE Blackbird EP | Timetrial",
         "publishedAt": "2026-09-30T03:00:17Z",
-        "duration": 211
+        "duration": 211,
+        "short": false
       },
       "voice": {
         "id": "FLWhrAsoxIU",
@@ -4369,7 +4759,8 @@
         "id": "aJLUHC5V4f0",
         "title": "NTE丨Blackbird Animated Short (ver.3)",
         "publishedAt": "2026-09-29T03:10:26Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "voice": {
         "id": "rt0Ja7BMe58",
@@ -4384,7 +4775,8 @@
         "id": "E9vuXL_UFRY",
         "title": "NTE丨Blackbird Animated Short (ver.2)",
         "publishedAt": "2026-09-29T03:05:11Z",
-        "duration": 37
+        "duration": 37,
+        "short": true
       },
       "voice": {
         "id": "r_FBfzIaZxo",
@@ -4399,7 +4791,8 @@
         "id": "kmCcgeCLvfU",
         "title": "NTE Blackbird Animated Short | The Pyre of Deliverance",
         "publishedAt": "2026-09-29T03:00:23Z",
-        "duration": 190
+        "duration": 190,
+        "short": false
       },
       "voice": {
         "id": "WNzIGZNTEzg",
@@ -4414,7 +4807,8 @@
         "id": "6Am2vNIUZ0o",
         "title": "NTE丨Blackbird Animated Short (ver.1)",
         "publishedAt": "2026-09-29T03:00:07Z",
-        "duration": 38
+        "duration": 38,
+        "short": true
       },
       "voice": {
         "id": "NLi1Z0BoVsc",
@@ -4429,7 +4823,8 @@
         "id": "LMvnJSOs4Ds",
         "title": "Containment Rehearsal | Blackbird",
         "publishedAt": "2026-09-26T07:00:35Z",
-        "duration": 102
+        "duration": 102,
+        "short": true
       },
       "voice": {
         "id": "WProoqwyGKE",
@@ -4444,7 +4839,8 @@
         "id": "JZfhV_NTOP0",
         "title": "First Impressions | Blackbird",
         "publishedAt": "2026-09-26T05:00:30Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "voice": {
         "id": "RTRuP2GuSvk",
@@ -4459,7 +4855,8 @@
         "id": "NJFB8J3kAPM",
         "title": "NTE丨Blackbird Character Short (ver.3)",
         "publishedAt": "2026-09-25T08:10:15Z",
-        "duration": 60
+        "duration": 60,
+        "short": true
       },
       "voice": {
         "id": "oqQN5_4BopE",
@@ -4474,7 +4871,8 @@
         "id": "Toc8eBujMY0",
         "title": "NTE丨Blackbird Character Short (ver.2)",
         "publishedAt": "2026-09-25T08:05:35Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "voice": {
         "id": "lTI2vCAy_4U",
@@ -4489,7 +4887,8 @@
         "id": "JuNLBS5motU",
         "title": "NTE丨Blackbird Character Short (ver.1)",
         "publishedAt": "2026-09-25T08:00:29Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "voice": {
         "id": "YonRrbzBKtc",
@@ -4504,7 +4903,8 @@
         "id": "JSBcYS8c_yA",
         "title": "NTE Blackbird Character PV | The Witch's Work",
         "publishedAt": "2026-09-25T03:00:25Z",
-        "duration": 186
+        "duration": 186,
+        "short": false
       },
       "voice": {
         "id": "0Hti2IL8i84",
@@ -4519,7 +4919,8 @@
         "id": "3OKqIAxlFYk",
         "title": "NTE Combat Showcase | Blackbird",
         "publishedAt": "2026-09-23T03:00:15Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "voice": {
         "id": "MzgFKinrCXs",
@@ -4534,7 +4935,8 @@
         "id": "R1vq337Qmaw",
         "title": "Voice of Hethereau | To the Highest Point!",
         "publishedAt": "2026-09-20T10:00:16Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "1s-gB6OMUk8",
@@ -4549,7 +4951,8 @@
         "id": "17vIldd8pdI",
         "title": "NTE Version 1.4 PV | For Whom the Verses Mourn",
         "publishedAt": "2026-09-17T10:00:03Z",
-        "duration": 425
+        "duration": 425,
+        "short": false
       },
       "voice": {
         "id": "4vSdIWRounI",
@@ -4564,7 +4967,8 @@
         "id": "t4a5j0uajf0",
         "title": "NTE丨Linko Fashion (short ver.)",
         "publishedAt": "2026-09-13T02:00:27Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "sP5gFQ-FuC0",
@@ -4579,7 +4983,8 @@
         "id": "UO35EnTz0RU",
         "title": "NTE Hethereau Records | Linko Outfit Showcase",
         "publishedAt": "2026-09-12T03:00:20Z",
-        "duration": 97
+        "duration": 97,
+        "short": false
       },
       "voice": {
         "id": "To0KLq82jyc",
@@ -4594,7 +4999,8 @@
         "id": "D2J_zrqHLBI",
         "title": "Hethereau Wardrobe丨Linko Outfit Showcase",
         "publishedAt": "2026-09-10T02:00:10Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "CBh4h0f_AL4",
@@ -4609,7 +5015,8 @@
         "id": "V2wWySR5jPk",
         "title": "NTE Yesteryear Bike Showcase丨Hethereau, Life in the Slow Lane",
         "publishedAt": "2026-09-09T03:00:21Z",
-        "duration": 85
+        "duration": 85,
+        "short": true
       },
       "voice": {
         "id": "DIDCa_CAcT8",
@@ -4624,7 +5031,8 @@
         "id": "ySbEeNXQYC8",
         "title": "NTE Linko EP | Frequency☆Finder",
         "publishedAt": "2026-09-09T03:00:09Z",
-        "duration": 198
+        "duration": 198,
+        "short": false
       },
       "voice": {
         "id": "5XafJKkVrRk",
@@ -4639,7 +5047,8 @@
         "id": "K2eJVSYfLtw",
         "title": "NTE丨Linko Character Short (ver.3)",
         "publishedAt": "2026-09-08T08:10:13Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "voice": {
         "id": "LRsGLwaQ-_I",
@@ -4654,7 +5063,8 @@
         "id": "OMq6YnwV6OM",
         "title": "NTE丨Linko Character Short (ver.2)",
         "publishedAt": "2026-09-08T08:05:08Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "cHuq3QOj2Oo",
@@ -4669,7 +5079,8 @@
         "id": "QccYYgH8cMA",
         "title": "NTE丨Linko Character Short (ver.1)",
         "publishedAt": "2026-09-08T08:00:18Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "voice": {
         "id": "El08mr9RmsA",
@@ -4684,7 +5095,8 @@
         "id": "DrLalNRXZaM",
         "title": "NTE Linko Character PV | Universal Frequencies",
         "publishedAt": "2026-09-08T03:00:05Z",
-        "duration": 197
+        "duration": 197,
+        "short": false
       },
       "voice": {
         "id": "3HiEI58Pfro",
@@ -4699,7 +5111,8 @@
         "id": "VE89Zvr2q-0",
         "title": "Containment Rehearsal丨Linko",
         "publishedAt": "2026-09-05T06:00:38Z",
-        "duration": 67
+        "duration": 67,
+        "short": true
       },
       "voice": {
         "id": "ZRF_mjjzNWg",
@@ -4714,7 +5127,8 @@
         "id": "y0smAcWB8xg",
         "title": "First Impressions丨Linko",
         "publishedAt": "2026-09-05T04:00:15Z",
-        "duration": 23
+        "duration": 23,
+        "short": true
       },
       "voice": {
         "id": "gm90ymUksQI",
@@ -4729,7 +5143,8 @@
         "id": "P1uz4ozEPXw",
         "title": "NTE Combat Showcase | Linko",
         "publishedAt": "2026-09-04T03:00:15Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "voice": {
         "id": "7vGC44C8vc4",
@@ -4744,7 +5159,8 @@
         "id": "hvHoPoBu_J0",
         "title": "Slices of Life丨Zankou",
         "publishedAt": "2026-08-31T02:00:04Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "TFsQ9QTmMTY",
@@ -4759,7 +5175,8 @@
         "id": "pQZc5BUetdo",
         "title": "Voice of Hethereau丨Summer Outfits",
         "publishedAt": "2026-08-28T02:00:38Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "voice": {
         "id": "UL8VWl4Ts28",
@@ -4774,7 +5191,8 @@
         "id": "v1ZQXtqqEdE",
         "title": "NTE Hethereau Records丨Searing Lavender Outfit Showcase",
         "publishedAt": "2026-08-26T10:00:39Z",
-        "duration": 65
+        "duration": 65,
+        "short": true
       },
       "voice": {
         "id": "kuyIaBOvhss",
@@ -4789,7 +5207,8 @@
         "id": "Kek7X5SvfZk",
         "title": "NTE Story Cutscene | Fogden Game",
         "publishedAt": "2026-08-26T03:00:36Z",
-        "duration": 386
+        "duration": 386,
+        "short": false
       },
       "voice": {
         "id": "dQ8Anza5iOE",
@@ -4804,7 +5223,8 @@
         "id": "kVKMwZ9XVNQ",
         "title": "NTE丨Zankou Fashion (short ver.)",
         "publishedAt": "2026-08-25T02:00:37Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "P8R1iJxQ5yU",
@@ -4819,7 +5239,8 @@
         "id": "0lD1AD1hx4I",
         "title": "Slices of Life丨Zankou",
         "publishedAt": "2026-08-24T10:00:08Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "zPux3Bfu8Qo",
@@ -4834,7 +5255,8 @@
         "id": "DsI1pPtcbMU",
         "title": "Hethereau Special Bulletin丨Akane Rin",
         "publishedAt": "2026-08-24T03:00:24Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "CNxhmHTs5XI",
@@ -4849,7 +5271,8 @@
         "id": "VrJWr1jpnMo",
         "title": "Hethereau Special Bulletin丨Blackbird",
         "publishedAt": "2026-08-23T03:00:15Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "YO8M0CZvVNo",
@@ -4864,7 +5287,8 @@
         "id": "Df6Ct1TXByk",
         "title": "Hethereau Wardrobe丨Summer Swimwear Showcase",
         "publishedAt": "2026-08-22T03:00:12Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "gUOu2tyCbLg",
@@ -4879,7 +5303,8 @@
         "id": "SUDmKZ-CadI",
         "title": "Voice of Hethereau丨Volley Star",
         "publishedAt": "2026-08-22T02:00:23Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "6G36smndLac",
@@ -4894,7 +5319,8 @@
         "id": "fah2aAicl5Q",
         "title": "Hethereau Wardrobe丨Zankou Outfit Showcase",
         "publishedAt": "2026-08-21T10:00:27Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "5Kxfib889jU",
@@ -4909,7 +5335,8 @@
         "id": "664wkHjAijs",
         "title": "NTE Hethereau Records | Zankou Outfit Showcase",
         "publishedAt": "2026-08-21T03:00:38Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "voice": {
         "id": "_YCh-JMpJn8",
@@ -4924,7 +5351,8 @@
         "id": "QX83DNFs1wo",
         "title": "Ver.1.3 \"Rising from the Moonlit Fog\" is now live!",
         "publishedAt": "2026-08-19T03:30:16Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "b3cJrapLP8g",
@@ -4939,7 +5367,8 @@
         "id": "CLCefj2AnX8",
         "title": "NTE Zankou Character EP | Seven Shades of Red",
         "publishedAt": "2026-08-19T03:30:05Z",
-        "duration": 221
+        "duration": 221,
+        "short": false
       },
       "voice": {
         "id": "l0OiOi6iXOw",
@@ -4954,7 +5383,8 @@
         "id": "riJ5B8odWRM",
         "title": "NTE丨Zankou Character Short (ver.3)",
         "publishedAt": "2026-08-18T08:10:29Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "voice": {
         "id": "BNz_sJ4myEc",
@@ -4969,7 +5399,8 @@
         "id": "1lG3u-RAC-M",
         "title": "NTE丨Zankou Character Short (ver.2)",
         "publishedAt": "2026-08-18T08:05:22Z",
-        "duration": 58
+        "duration": 58,
+        "short": true
       },
       "voice": {
         "id": "aDj9t_lVtfA",
@@ -4984,7 +5415,8 @@
         "id": "kZbm3iniSPE",
         "title": "NTE丨Zankou Character Short (ver.1)",
         "publishedAt": "2026-08-18T08:00:39Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "M7GKWTr6NBg",
@@ -4999,7 +5431,8 @@
         "id": "YrnBbpyQikM",
         "title": "NTE Zankou Character PV | Alluring Shadows",
         "publishedAt": "2026-08-18T03:00:01Z",
-        "duration": 255
+        "duration": 255,
+        "short": false
       },
       "voice": {
         "id": "FS__2f33HwI",
@@ -5014,7 +5447,8 @@
         "id": "3d52klYRKfI",
         "title": "Containment Rehearsal丨Zankou",
         "publishedAt": "2026-08-14T08:00:32Z",
-        "duration": 75
+        "duration": 75,
+        "short": true
       },
       "voice": {
         "id": "VL8hqn349g0",
@@ -5029,7 +5463,8 @@
         "id": "b3vC_h-ZhuQ",
         "title": "First Impressions丨Zankou",
         "publishedAt": "2026-08-14T06:00:34Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "voice": {
         "id": "uiexdMu12gc",
@@ -5044,7 +5479,8 @@
         "id": "HMMs8yOOiB0",
         "title": "NTE Combat Showcase | Zankou",
         "publishedAt": "2026-08-14T03:00:37Z",
-        "duration": 83
+        "duration": 83,
+        "short": false
       },
       "voice": {
         "id": "iJoVck3yxP4",
@@ -5059,7 +5495,8 @@
         "id": "cnHcsKsYwf0",
         "title": "NTE V1.3 Preview Recap丨New Vehicle - Sirocco",
         "publishedAt": "2026-08-12T07:00:28Z",
-        "duration": 57
+        "duration": 57,
+        "short": true
       },
       "voice": {
         "id": "r_HLV7s80mU",
@@ -5074,7 +5511,8 @@
         "id": "0PyjBc9wIT0",
         "title": "NTE V1.3 Preview Recap丨New Water Vehicle - Tide",
         "publishedAt": "2026-08-12T06:00:13Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "voice": {
         "id": "uHssl9yRixE",
@@ -5089,7 +5527,8 @@
         "id": "nVxynoNtpTE",
         "title": "NTE V1.3 Preview Recap丨Fogden Game",
         "publishedAt": "2026-08-12T05:00:01Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "FdhyaPRDZIM",
@@ -5104,7 +5543,8 @@
         "id": "Dtu44ssou3A",
         "title": "NTE V1.3 Preview Recap丨Duskmoor District",
         "publishedAt": "2026-08-12T04:00:33Z",
-        "duration": 179
+        "duration": 179,
+        "short": true
       },
       "voice": {
         "id": "4i2mihjQj7s",
@@ -5119,7 +5559,8 @@
         "id": "69pdbdScgGE",
         "title": "NTE丨Zankou Animated Short (ver.3)",
         "publishedAt": "2026-08-11T08:10:23Z",
-        "duration": 33
+        "duration": 33,
+        "short": true
       },
       "voice": {
         "id": "opv8bFi3_WY",
@@ -5134,7 +5575,8 @@
         "id": "jGzuQCDD6JY",
         "title": "NTE丨Zankou Animated Short (ver.2)",
         "publishedAt": "2026-08-11T08:05:12Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "voice": {
         "id": "exeSUIcp6vo",
@@ -5149,7 +5591,8 @@
         "id": "RVsjMoPjKwA",
         "title": "NTE丨Zankou Animated Short (ver.1)",
         "publishedAt": "2026-08-11T08:00:28Z",
-        "duration": 36
+        "duration": 36,
+        "short": true
       },
       "voice": {
         "id": "2c_gxqv36pw",
@@ -5164,7 +5607,8 @@
         "id": "ujNMazNWZ7Y",
         "title": "NTE | Version 1.3 PV - Rising from the Moonlit Fog",
         "publishedAt": "2026-08-09T03:00:03Z",
-        "duration": 374
+        "duration": 374,
+        "short": false
       },
       "voice": {
         "id": "_RXqS5toyBs",
@@ -5179,7 +5623,8 @@
         "id": "tNQEZDMF4lw",
         "title": "NTE Summer Trailer | Summer Time",
         "publishedAt": "2026-08-08T12:30:33Z",
-        "duration": 67
+        "duration": 67,
+        "short": false
       },
       "voice": {
         "id": "bg3eU6HKCUw",
@@ -5194,7 +5639,8 @@
         "id": "lbbwlsuGgSQ",
         "title": "NTE Zankou Animated Short | Color of the Soul",
         "publishedAt": "2026-08-08T03:00:38Z",
-        "duration": 257
+        "duration": 257,
+        "short": false
       },
       "voice": {
         "id": "fd-VL0_F5YA",
@@ -5209,7 +5655,8 @@
         "id": "fubb4T95Sag",
         "title": "NTE丨Warren Continent Tour",
         "publishedAt": "2026-08-07T10:00:26Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "voice": {
         "id": "daWYTOmbIow",
@@ -5224,7 +5671,8 @@
         "id": "iJ67jj-oABA",
         "title": "Voice of Hethereau丨A Long Rest",
         "publishedAt": "2026-08-06T02:00:28Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "YAzVALUQELg",
@@ -5239,7 +5687,8 @@
         "id": "i2Btk03RI3c",
         "title": "Voice of Hethereau丨Iroi's Toy Room",
         "publishedAt": "2026-08-05T02:00:02Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "vL41Oh90xvM",
@@ -5254,7 +5703,8 @@
         "id": "RS8Tuk78Stk",
         "title": "999 Nights丨The Fuzzy Life",
         "publishedAt": "2026-08-03T02:00:35Z",
-        "duration": 19
+        "duration": 19,
+        "short": true
       },
       "voice": {
         "id": "58HHuGnBwMw",
@@ -5269,7 +5719,8 @@
         "id": "JD6zVEwhcCc",
         "title": "NTE丨Iroi Fashion (short ver.)",
         "publishedAt": "2026-08-02T02:00:11Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "voice": {
         "id": "3hIeg1dGkZ0",
@@ -5284,7 +5735,8 @@
         "id": "ZMykLc3Ef3M",
         "title": "Slices of Life丨Iroi",
         "publishedAt": "2026-07-31T10:00:31Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "gD-C3ozdU_E",
@@ -5299,7 +5751,8 @@
         "id": "AljzOVMkxPI",
         "title": "NTE Hethereau Records | Iroi Outfit Showcase",
         "publishedAt": "2026-07-31T03:00:30Z",
-        "duration": 87
+        "duration": 87,
+        "short": false
       },
       "voice": {
         "id": "O0tJR6lkM6I",
@@ -5314,7 +5767,8 @@
         "id": "xpfudrOQQZo",
         "title": "Hethereau Wardrobe丨Iroi Outfits",
         "publishedAt": "2026-07-30T04:00:35Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "voice": {
         "id": "d-7GioXMviw",
@@ -5329,7 +5783,8 @@
         "id": "tC23rqFA5GE",
         "title": "NTE Iroi Character EP丨Lullaby",
         "publishedAt": "2026-07-29T03:00:31Z",
-        "duration": 202
+        "duration": 202,
+        "short": false
       },
       "voice": {
         "id": "WRXo-i-pqtU",
@@ -5344,7 +5799,8 @@
         "id": "4AS5G4FjX2Q",
         "title": "NTE丨Iroi Character Short (ver.3)",
         "publishedAt": "2026-07-28T09:10:39Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "voice": {
         "id": "pHJ5coVRvRQ",
@@ -5359,7 +5815,8 @@
         "id": "ExTljzMKEaQ",
         "title": "NTE丨Iroi Character Short (ver.2)",
         "publishedAt": "2026-07-28T09:05:28Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "voice": {
         "id": "WvLfPOYyjJc",
@@ -5374,7 +5831,8 @@
         "id": "_UCxf81GS1w",
         "title": "NTE丨Iroi Character Short (ver.1)",
         "publishedAt": "2026-07-28T09:00:01Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "voice": {
         "id": "bUjJfeskadY",
@@ -5389,7 +5847,8 @@
         "id": "1rrbEC1tjeY",
         "title": "NTE Iroi Character PV丨What Do You Want to Dream?",
         "publishedAt": "2026-07-28T03:00:04Z",
-        "duration": 167
+        "duration": 167,
+        "short": false
       },
       "voice": {
         "id": "HvRUmrFZf6A",
@@ -5404,7 +5863,8 @@
         "id": "Zq586i83E8s",
         "title": "Containment Rehearsal丨Iroi",
         "publishedAt": "2026-07-25T06:00:16Z",
-        "duration": 92
+        "duration": 92,
+        "short": true
       },
       "voice": {
         "id": "YhSlQXyQr5M",
@@ -5419,7 +5879,8 @@
         "id": "4Rebb7V7big",
         "title": "First Impressions丨Iroi",
         "publishedAt": "2026-07-25T04:00:04Z",
-        "duration": 26
+        "duration": 26,
+        "short": true
       },
       "voice": {
         "id": "egunsexwc6A",
@@ -5434,7 +5895,8 @@
         "id": "NtPjo0ki15Y",
         "title": "Slice of Hethereau丨I~Can~See~You~!",
         "publishedAt": "2026-07-24T08:00:05Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "voice": {
         "id": "slUxM0Ol7BU",
@@ -5449,7 +5911,8 @@
         "id": "osugYx-57nM",
         "title": "NTE Combat Showcase丨Iroi",
         "publishedAt": "2026-07-24T03:00:16Z",
-        "duration": 80
+        "duration": 80,
+        "short": false
       },
       "voice": {
         "id": "rsI9Did3UKU",
@@ -5464,7 +5927,8 @@
         "id": "fHPev3V3Dmk",
         "title": "999 Nights丨Choose Your Class",
         "publishedAt": "2026-07-23T08:00:32Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "voice": {
         "id": "IuhGAUDsKeI",
@@ -5479,7 +5943,8 @@
         "id": "KlJiusiVWbE",
         "title": "Hethereau Wardrobe丨999 Nights Outfit Showcase",
         "publishedAt": "2026-07-20T10:00:29Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "voice": {
         "id": "9N0uUMiMWR4",
@@ -5494,7 +5959,8 @@
         "id": "VZPv-r5DcPo",
         "title": "Hethereau Close-up丨Draco",
         "publishedAt": "2026-07-17T02:00:31Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "voice": {
         "id": "PdCVfL7xr_Y",
@@ -5509,7 +5975,8 @@
         "id": "FCPnhwYxtHY",
         "title": "NTE丨Shinku Fashion (short ver.)",
         "publishedAt": "2026-07-15T10:00:03Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "voice": {
         "id": "Yx6jVGwo8Rs",
@@ -5524,7 +5991,8 @@
         "id": "Gt9aDR6LmVA",
         "title": "NTE Story Cutscene丨My Heart's Reflection/Duel in the Mirror",
         "publishedAt": "2026-07-15T03:00:10Z",
-        "duration": 565
+        "duration": 565,
+        "short": false
       },
       "voice": {
         "id": "kMIHiUQ98no",
@@ -5539,7 +6007,8 @@
         "id": "BAWBePckYY0",
         "title": "NTE Hethereau Records丨Shinku Outfit Showcase",
         "publishedAt": "2026-07-11T06:00:08Z",
-        "duration": 121
+        "duration": 121,
+        "short": false
       },
       "voice": {
         "id": "CGkHhf9STCg",
@@ -5554,7 +6023,8 @@
         "id": "RkxlIkyDgg4",
         "title": "Slice of Life丨Shinku",
         "publishedAt": "2026-07-11T04:00:31Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "RR8hl4m2qQs",
@@ -5569,7 +6039,8 @@
         "id": "uDFnVc6EDJ8",
         "title": "Hethereau Special Bulletin丨Linko",
         "publishedAt": "2026-07-10T03:00:07Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "gQlPGFyz3Dg",
@@ -5584,7 +6055,8 @@
         "id": "7Q5AaoOUxCc",
         "title": "Hethereau Special Bulletin丨Zankou",
         "publishedAt": "2026-07-09T03:00:06Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "B2PcL5zeTLo",
@@ -5599,7 +6071,8 @@
         "id": "Grsp-p1GTd8",
         "title": "NTE Shinku Character EP丨Whatever It Says",
         "publishedAt": "2026-07-08T03:00:22Z",
-        "duration": 221
+        "duration": 221,
+        "short": false
       },
       "voice": {
         "id": "sXgSang7EHk",
@@ -5614,7 +6087,8 @@
         "id": "973ribwZTB4",
         "title": "Ver.1.2 \"999 Nights\" is now live!",
         "publishedAt": "2026-07-08T03:00:14Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "VCQv9wimulg",
@@ -5629,7 +6103,8 @@
         "id": "P69jtAE1dO8",
         "title": "NTE丨Shinku Character Short (ver.3)",
         "publishedAt": "2026-07-06T09:10:30Z",
-        "duration": 44
+        "duration": 44,
+        "short": true
       },
       "voice": {
         "id": "NC3OJmaQodM",
@@ -5644,7 +6119,8 @@
         "id": "FVRwlRWK2Cw",
         "title": "NTE丨Shinku Character Short (ver.2)",
         "publishedAt": "2026-07-06T09:05:27Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "voice": {
         "id": "exPOw4RpGwY",
@@ -5659,7 +6135,8 @@
         "id": "ge7zeuzk_Zs",
         "title": "NTE丨Shinku Character Short (ver.1)",
         "publishedAt": "2026-07-06T09:00:25Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "voice": {
         "id": "g8hMnPJqGGw",
@@ -5674,7 +6151,8 @@
         "id": "ObHUWMZttH8",
         "title": "NTE丨Shinku Animated Short (ver.3)",
         "publishedAt": "2026-07-06T08:10:20Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "voice": {
         "id": "W5x0mu44r_o",
@@ -5689,7 +6167,8 @@
         "id": "CDxXMQBZEgo",
         "title": "NTE丨Shinku Animated Short (ver.2)",
         "publishedAt": "2026-07-06T08:05:17Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "nOfKxw4-tQg",
@@ -5704,7 +6183,8 @@
         "id": "f1GxSJHHze4",
         "title": "NTE丨Shinku Animated Short (ver.1)",
         "publishedAt": "2026-07-06T08:00:40Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "voice": {
         "id": "_6dknt4OCwA",
@@ -5719,7 +6199,8 @@
         "id": "F-3Xi1WPkDI",
         "title": "NTE Shinku Character PV丨The Edge of Dreams",
         "publishedAt": "2026-07-06T03:00:15Z",
-        "duration": 348
+        "duration": 348,
+        "short": false
       },
       "voice": {
         "id": "jPMhcDv6iEk",
@@ -5734,7 +6215,8 @@
         "id": "9ZASjgr_fs4",
         "title": "NTE Shinku Animated Short丨The Red Dragon's Day Off",
         "publishedAt": "2026-07-05T03:00:15Z",
-        "duration": 157
+        "duration": 157,
+        "short": false
       },
       "voice": {
         "id": "XgGfawZiajM",
@@ -5749,7 +6231,8 @@
         "id": "77br4FZ7FF4",
         "title": "Containment Rehearsal丨Shinku",
         "publishedAt": "2026-07-03T08:00:33Z",
-        "duration": 80
+        "duration": 80,
+        "short": true
       },
       "voice": {
         "id": "wJJTRZhzvfw",
@@ -5764,7 +6247,8 @@
         "id": "Nb0fyUX2X6I",
         "title": "First Impressions丨Shinku",
         "publishedAt": "2026-07-03T06:00:13Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "voice": {
         "id": "MSxz30V5sd0",
@@ -5779,7 +6263,8 @@
         "id": "xhtK9ndjYyQ",
         "title": "NTE Combat Showcase丨Shinku",
         "publishedAt": "2026-07-03T02:00:27Z",
-        "duration": 85
+        "duration": 85,
+        "short": false
       },
       "voice": {
         "id": "OM0SC7C_HRs",
@@ -5794,7 +6279,8 @@
         "id": "GzLrA6D7odY",
         "title": "NTE V1.2 Preview Recap丨Shinku's Day Off",
         "publishedAt": "2026-07-01T10:30:30Z",
-        "duration": 61
+        "duration": 61,
+        "short": true
       },
       "voice": {
         "id": "wi6fEDVJf2s",
@@ -5809,7 +6295,8 @@
         "id": "Jr_rE8xCUno",
         "title": "NTE V1.2 Preview Recap丨Iroi's New Hobby",
         "publishedAt": "2026-07-01T10:30:14Z",
-        "duration": 46
+        "duration": 46,
+        "short": true
       },
       "voice": {
         "id": "QPa3hySqO4w",
@@ -5824,7 +6311,8 @@
         "id": "YxQNUdM9t5s",
         "title": "NTE V1.2 Preview Recap丨Warren Continent",
         "publishedAt": "2026-07-01T10:30:07Z",
-        "duration": 49
+        "duration": 49,
+        "short": true
       },
       "voice": {
         "id": "HCAkah581LE",
@@ -5839,7 +6327,8 @@
         "id": "SuYT9XhxX58",
         "title": "NTE丨Chaos Fashion (short ver.)",
         "publishedAt": "2026-06-29T10:00:31Z",
-        "duration": 35
+        "duration": 35,
+        "short": true
       },
       "voice": {
         "id": "2L6qTaNFvmI",
@@ -5854,7 +6343,8 @@
         "id": "sPzcTPn20nM",
         "title": "NTE丨Version 1.2 PV - 999 Nights",
         "publishedAt": "2026-06-28T03:00:19Z",
-        "duration": 462
+        "duration": 462,
+        "short": false
       },
       "voice": {
         "id": "1XaWp_9ke5Q",
@@ -5869,7 +6359,8 @@
         "id": "xRpwrEiWQ8o",
         "title": "NTE Hethereau Records丨Chaos Outfit Showcase",
         "publishedAt": "2026-06-25T03:00:04Z",
-        "duration": 89
+        "duration": 89,
+        "short": false
       },
       "voice": {
         "id": "JpHPBbcVBKg",
@@ -5884,7 +6375,8 @@
         "id": "gtIoin3VCd0",
         "title": "NTE丨Chaos Animated Short (ver. 2)",
         "publishedAt": "2026-06-24T09:05:35Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "voice": {
         "id": "46G9N5KnazY",
@@ -5899,7 +6391,8 @@
         "id": "PKYkW_2thZQ",
         "title": "NTE丨Chaos Character Short (ver. 1)",
         "publishedAt": "2026-06-24T09:00:12Z",
-        "duration": 37
+        "duration": 37,
+        "short": true
       },
       "voice": {
         "id": "0WYpfx5SclA",
@@ -5914,7 +6407,8 @@
         "id": "gi6mWXSXKJA",
         "title": "NTE Chaos EP丨Chains of the Dark",
         "publishedAt": "2026-06-24T03:00:31Z",
-        "duration": 181
+        "duration": 181,
+        "short": false
       },
       "voice": {
         "id": "KGoDbvpCLr8",
@@ -5929,7 +6423,8 @@
         "id": "Kb5fBm2PQX8",
         "title": "NTE Chaos Character PV丨The Choice Unmade",
         "publishedAt": "2026-06-23T03:00:01Z",
-        "duration": 129
+        "duration": 129,
+        "short": false
       },
       "voice": {
         "id": "Ud0F8heLjhE",
@@ -5944,7 +6439,8 @@
         "id": "7zomVkm5DQo",
         "title": "Containment Rehearsal丨Chaos",
         "publishedAt": "2026-06-20T04:00:18Z",
-        "duration": 51
+        "duration": 51,
+        "short": true
       },
       "voice": {
         "id": "c7kMelXp94s",
@@ -5959,7 +6455,8 @@
         "id": "MAJqNaZ1umc",
         "title": "First Impressions丨Chaos",
         "publishedAt": "2026-06-20T03:00:24Z",
-        "duration": 22
+        "duration": 22,
+        "short": true
       },
       "voice": {
         "id": "mZomGofGKmA",
@@ -5974,7 +6471,8 @@
         "id": "0MrHNnxtECI",
         "title": "NTE Combat Showcase丨Chaos",
         "publishedAt": "2026-06-19T03:00:05Z",
-        "duration": 82
+        "duration": 82,
+        "short": false
       },
       "voice": {
         "id": "RsDzBRZMngg",
@@ -5989,7 +6487,8 @@
         "id": "7kYLibK-PEY",
         "title": "NTE丨Sunward Island Sightseeing",
         "publishedAt": "2026-06-17T09:00:27Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "SjK4Xnqf9jU",
@@ -6004,7 +6503,8 @@
         "id": "r8TS79sEEHg",
         "title": "NTE丨Lacrimosa Fashion (short ver.)",
         "publishedAt": "2026-06-10T02:00:27Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "voice": {
         "id": "mP2IGTK3XNI",
@@ -6019,7 +6519,8 @@
         "id": "-jJfF7mVW-g",
         "title": "Hethereau Special Bulletin丨Iroi",
         "publishedAt": "2026-06-06T04:00:32Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "dtv7mpT4rWk",
@@ -6034,7 +6535,8 @@
         "id": "ch5CojtoFmA",
         "title": "Hethereau Special Bulletin丨Shinku",
         "publishedAt": "2026-06-05T04:00:21Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "z7owjssOpck",
@@ -6049,7 +6551,8 @@
         "id": "PljytNFuzS8",
         "title": "NTE Hethereau Records丨Lacrimosa Outfit Showcase",
         "publishedAt": "2026-06-05T03:00:35Z",
-        "duration": 90
+        "duration": 90,
+        "short": false
       },
       "voice": {
         "id": "r7xxwMHrv7s",
@@ -6064,7 +6567,8 @@
         "id": "JztJXkfs73s",
         "title": "NTE Lacrimosa Character EP丨100% Crimson Solver",
         "publishedAt": "2026-06-03T03:00:39Z",
-        "duration": 191
+        "duration": 191,
+        "short": false
       },
       "voice": {
         "id": "X0dOWndgelI",
@@ -6079,7 +6583,8 @@
         "id": "26C_IPC7C1A",
         "title": "NTE Version 1.1: Dreamwalk Corridor goes live today!",
         "publishedAt": "2026-06-03T03:00:06Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "myrcUhQ1xwk",
@@ -6094,7 +6599,8 @@
         "id": "dHfJHlkwkLM",
         "title": "NTE Lacrimosa Animated Short丨Goodnight, My Sweet Starlight",
         "publishedAt": "2026-06-02T03:00:07Z",
-        "duration": 145
+        "duration": 145,
+        "short": false
       },
       "voice": {
         "id": "e1y4oeFJNwc",
@@ -6109,7 +6615,8 @@
         "id": "0T_BOZztEFw",
         "title": "NTE Worldview Trailer丨Where Strange Gets Interesting",
         "publishedAt": "2026-06-01T03:00:33Z",
-        "duration": 160
+        "duration": 160,
+        "short": false
       },
       "voice": {
         "id": "xrXI-jqZTd0",
@@ -6124,7 +6631,8 @@
         "id": "G-nOhVYhahA",
         "title": "NTE Lacrimosa Character PV丨Lights, Camera, Catnap!",
         "publishedAt": "2026-05-31T03:00:13Z",
-        "duration": 259
+        "duration": 259,
+        "short": false
       },
       "voice": {
         "id": "20i015ogLwc",
@@ -6139,7 +6647,8 @@
         "id": "HNFRViCQILQ",
         "title": "Tomato 100! Delicious, one hundred!",
         "publishedAt": "2026-05-31T03:00:04Z",
-        "duration": 19
+        "duration": 19,
+        "short": true
       },
       "voice": {
         "id": "vJ4q57Jq7iw",
@@ -6154,7 +6663,8 @@
         "id": "4MgSTqhJHok",
         "title": "Containment Rehearsal丨Lacrimosa",
         "publishedAt": "2026-05-30T08:00:35Z",
-        "duration": 67
+        "duration": 67,
+        "short": true
       },
       "voice": {
         "id": "mAeJ0cu_PEM",
@@ -6169,7 +6679,8 @@
         "id": "_Fh8weiNKqI",
         "title": "First Impressions丨Lacrimosa",
         "publishedAt": "2026-05-30T06:00:22Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "voice": {
         "id": "7R5jB2whZr0",
@@ -6184,7 +6695,8 @@
         "id": "1OVq75JfG50",
         "title": "NTE Combat Showcase丨Lacrimosa",
         "publishedAt": "2026-05-30T03:00:06Z",
-        "duration": 82
+        "duration": 82,
+        "short": false
       },
       "voice": {
         "id": "Se5cp-wLgT4",
@@ -6199,7 +6711,8 @@
         "id": "4SOANTruF7I",
         "title": "NTE Version Preview Recap丨New Interactions 2",
         "publishedAt": "2026-05-27T10:00:39Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "dF_58WgSw4E",
@@ -6214,7 +6727,8 @@
         "id": "raQwr5jxLno",
         "title": "NTE Version Preview Recap丨New Interactions 1",
         "publishedAt": "2026-05-27T10:00:15Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "Lct3GJIpfHg",
@@ -6229,7 +6743,8 @@
         "id": "NjjRnzsTj6E",
         "title": "NTE Version Preview Recap丨Fight Championship",
         "publishedAt": "2026-05-27T10:00:13Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "voice": {
         "id": "ZRbaofimMl4",
@@ -6244,7 +6759,8 @@
         "id": "HsxEaZNo16w",
         "title": "NTE Version Preview Recap丨Sunward Island",
         "publishedAt": "2026-05-27T10:00:09Z",
-        "duration": 56
+        "duration": 56,
+        "short": true
       },
       "voice": {
         "id": "uLtfQM1Iz9g",
@@ -6259,7 +6775,8 @@
         "id": "TkF5kktSZvw",
         "title": "NTE Vehicle Livery Showcase丨Drip That Hurts",
         "publishedAt": "2026-05-25T02:00:21Z",
-        "duration": 74
+        "duration": 74,
+        "short": true
       },
       "voice": {
         "id": "QX4puiWv6lM",
@@ -6274,7 +6791,8 @@
         "id": "7YFVW-3joio",
         "title": "NTE丨Version 1.1 PV - Dreamwalk Corridor",
         "publishedAt": "2026-05-24T03:00:31Z",
-        "duration": 380
+        "duration": 380,
+        "short": false
       },
       "voice": {
         "id": "kb2EjT9E2r0",
@@ -6289,7 +6807,8 @@
         "id": "5gSRsa5Gcuk",
         "title": "NTE丨Porsche Collab Coming Soon!",
         "publishedAt": "2026-05-23T12:00:23Z",
-        "duration": 55
+        "duration": 55,
+        "short": false
       },
       "voice": {
         "id": "R435z0xeEHo",
@@ -6304,7 +6823,8 @@
         "id": "IM6COao6FNU",
         "title": "NTE丨Hotori Animated Short",
         "publishedAt": "2026-05-15T10:00:34Z",
-        "duration": 57
+        "duration": 57,
+        "short": true
       },
       "voice": {
         "id": "uSYFRyIt5sE",
@@ -6319,7 +6839,8 @@
         "id": "oEvEhQ34jzU",
         "title": "NTE丨Hotori Character Short (ver. 1)",
         "publishedAt": "2026-05-15T10:00:26Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "voice": {
         "id": "hA7spRtIXOY",
@@ -6334,7 +6855,8 @@
         "id": "Yjwq609kn2U",
         "title": "NTE丨Hotori Character Short (ver. 2)",
         "publishedAt": "2026-05-15T10:00:11Z",
-        "duration": 30
+        "duration": 30,
+        "short": true
       },
       "voice": {
         "id": "VTNzmO-bFtM",
@@ -6349,7 +6871,8 @@
         "id": "5605PkSaTyo",
         "title": "NTE丨Hotori Character Short (ver. 3)",
         "publishedAt": "2026-05-15T10:00:08Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "voice": {
         "id": "5_fK-z1HOCk",
@@ -6364,7 +6887,8 @@
         "id": "gzEF6SjW3CY",
         "title": "Hethereau Report丨Hotori Outfit Showcase",
         "publishedAt": "2026-05-14T03:00:26Z",
-        "duration": 77
+        "duration": 77,
+        "short": false
       },
       "voice": {
         "id": "GWimOF0Z9bQ",
@@ -6379,7 +6903,8 @@
         "id": "kqsZVDkQ3RI",
         "title": "Time Flows, Snow Falls丨Hotori Gameplay Showcase",
         "publishedAt": "2026-05-14T02:00:01Z",
-        "duration": 48
+        "duration": 48,
+        "short": true
       },
       "voice": {
         "id": "oADNTzlzlBo",
@@ -6394,7 +6919,8 @@
         "id": "9X9h5Kce6Ew",
         "title": "[NTE] Let's go for a walk.",
         "publishedAt": "2026-05-13T10:30:08Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "voice": {
         "id": "nZnDbn-smQo",
@@ -6409,7 +6935,8 @@
         "id": "YEuzJlYt5RY",
         "title": "NTE Hotori EP丨Out of Sync",
         "publishedAt": "2026-05-13T03:00:32Z",
-        "duration": 212
+        "duration": 212,
+        "short": false
       },
       "voice": {
         "id": "HYZSlW596jM",
@@ -6424,7 +6951,8 @@
         "id": "F-6YjgjPGP0",
         "title": "NTE Hotori Character PV丨Echoes in the Vessel",
         "publishedAt": "2026-05-11T03:00:22Z",
-        "duration": 180
+        "duration": 180,
+        "short": false
       },
       "voice": {
         "id": "0JRskq_dWdk",
@@ -6439,7 +6967,8 @@
         "id": "6biBNf99Hf8",
         "title": "First Impressions丨Hotori",
         "publishedAt": "2026-05-09T02:30:06Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "E533QnQy1pQ",
@@ -6454,7 +6983,8 @@
         "id": "1B7dUb3dKgE",
         "title": "Containment Rehearsal丨Hotori",
         "publishedAt": "2026-05-09T02:30:02Z",
-        "duration": 61
+        "duration": 61,
+        "short": true
       },
       "voice": {
         "id": "d0gAMomjBro",
@@ -6469,7 +6999,8 @@
         "id": "qlLH5OxwxsM",
         "title": "NTE丨\"Nice car, Appraiser.\"",
         "publishedAt": "2026-05-08T10:01:27Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "voice": {
         "id": "Kke5B8mnypI",
@@ -6484,7 +7015,8 @@
         "id": "5n5CIgwc0Zo",
         "title": "NTE Combat Showcase丨Hotori",
         "publishedAt": "2026-05-08T03:00:07Z",
-        "duration": 100
+        "duration": 100,
+        "short": false
       },
       "voice": {
         "id": "li8JaaKZkgM",
@@ -6499,7 +7031,8 @@
         "id": "SAVNoFhGvdo",
         "title": "NTE Hotori Animated Short丨A Pocket Watch, and the Sweep of Time",
         "publishedAt": "2026-05-06T03:00:35Z",
-        "duration": 170
+        "duration": 170,
+        "short": false
       },
       "voice": {
         "id": "si6RPAz5aVA",
@@ -6514,7 +7047,8 @@
         "id": "i2uVTBxCCbM",
         "title": "NTE Story Cutscene丨The Debt Collector",
         "publishedAt": "2026-05-05T03:00:49Z",
-        "duration": 492
+        "duration": 492,
+        "short": false
       },
       "voice": {
         "id": "96RxDWccTLY",
@@ -6529,7 +7063,8 @@
         "id": "zOqw2NmY9_0",
         "title": "NTE丨Nanally Fashion (short ver.)",
         "publishedAt": "2026-05-02T02:00:55Z",
-        "duration": 29
+        "duration": 29,
+        "short": true
       },
       "voice": {
         "id": "JM0E-zvHPOs",
@@ -6544,7 +7079,8 @@
         "id": "wH0NUcBlfiw",
         "title": "NTE City Wanderer丨\"Hethereau Rhapsody\" Trailer",
         "publishedAt": "2026-04-29T03:01:04Z",
-        "duration": 105
+        "duration": 105,
+        "short": false
       },
       "voice": {
         "id": "GlPM4ip7JZU",
@@ -6559,7 +7095,8 @@
         "id": "cDGrKxNsNfA",
         "title": "NTE officially launches on April 29!",
         "publishedAt": "2026-04-29T03:00:43Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "3hHcbvq5C5U",
@@ -6574,7 +7111,8 @@
         "id": "GQ6WmkRejZM",
         "title": "1 day until NTE launches!",
         "publishedAt": "2026-04-28T02:00:13Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "IpzUyn67uAc",
@@ -6589,7 +7127,8 @@
         "id": "qGc6CJATVa0",
         "title": "NTE丨Nanally Animated Short",
         "publishedAt": "2026-04-27T10:01:21Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "Oj-EX9q0IBU",
@@ -6604,7 +7143,8 @@
         "id": "JEcjgn4Lkh8",
         "title": "NTE丨Nanally Character Short",
         "publishedAt": "2026-04-27T10:00:24Z",
-        "duration": 55
+        "duration": 55,
+        "short": true
       },
       "voice": {
         "id": "WUzZ8j2yI4s",
@@ -6619,7 +7159,8 @@
         "id": "YbL3PxkzWC4",
         "title": "2 days until NTE launches!",
         "publishedAt": "2026-04-27T02:30:32Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "HRGiPqt1i6w",
@@ -6634,7 +7175,8 @@
         "id": "xiSKShntebg",
         "title": "3 days until NTE launches!",
         "publishedAt": "2026-04-26T02:00:50Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "k5sKhoQvxVg",
@@ -6649,7 +7191,8 @@
         "id": "wcUNVo2HPfk",
         "title": "4 days until NTE launches!",
         "publishedAt": "2026-04-25T02:30:42Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "PY8eNq4Vumo",
@@ -6664,7 +7207,8 @@
         "id": "ds_6xvHG8e8",
         "title": "NTE K01 Vehicle Showcase丨My Tail Breathes Fire",
         "publishedAt": "2026-04-25T02:00:38Z",
-        "duration": 68
+        "duration": 68,
+        "short": false
       },
       "voice": {
         "id": "2527s0Zfbmg",
@@ -6679,7 +7223,8 @@
         "id": "YC7AnfXoUBE",
         "title": "5 days until NTE launches!",
         "publishedAt": "2026-04-24T02:00:26Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "_g9K_MzA92A",
@@ -6694,7 +7239,8 @@
         "id": "78gmY41UYGg",
         "title": "NTE Launch Preview Recap丨Scenic Views",
         "publishedAt": "2026-04-23T11:07:38Z",
-        "duration": 60
+        "duration": 60,
+        "short": true
       },
       "voice": {
         "id": "fzz01Pt5HQY",
@@ -6709,7 +7255,8 @@
         "id": "bO6CXAquE-Y",
         "title": "NTE Launch Preview Recap丨Launch Reward",
         "publishedAt": "2026-04-23T10:01:04Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "AcUb2G88QnE",
@@ -6724,7 +7271,8 @@
         "id": "UpvFRnnN4qE",
         "title": "NTE Launch Preview Recap丨Porsche Collab",
         "publishedAt": "2026-04-23T10:00:50Z",
-        "duration": 100
+        "duration": 100,
+        "short": true
       },
       "voice": {
         "id": "QQODcWyREHQ",
@@ -6739,7 +7287,8 @@
         "id": "KA3NA1HMoGQ",
         "title": "NTE Launch Preview Recap丨Slick Rides",
         "publishedAt": "2026-04-23T10:00:33Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "voice": {
         "id": "CBTUJAfqWXQ",
@@ -6754,7 +7303,8 @@
         "id": "fj6vi7x8T_Y",
         "title": "NTE Nanally EP丨Magical Lights",
         "publishedAt": "2026-04-23T03:00:45Z",
-        "duration": 193
+        "duration": 193,
+        "short": false
       },
       "voice": {
         "id": "Tt7jk8NRXhc",
@@ -6769,7 +7319,8 @@
         "id": "nvYjzgh0rcY",
         "title": "6 days until NTE launches!",
         "publishedAt": "2026-04-23T02:00:42Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "RkR3V6X55_0",
@@ -6784,7 +7335,8 @@
         "id": "-GOHZo7Q2vo",
         "title": "NTE Nanally Animated Short丨An Offer from the Boss",
         "publishedAt": "2026-04-22T03:00:01Z",
-        "duration": 244
+        "duration": 244,
+        "short": false
       },
       "voice": {
         "id": "qf80znWLtyU",
@@ -6799,7 +7351,8 @@
         "id": "Erinjc6xnds",
         "title": "7 days until NTE launches on all platforms!",
         "publishedAt": "2026-04-22T02:00:09Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "zFV9EKe02CI",
@@ -6814,7 +7367,8 @@
         "id": "M-ebS4zFMpU",
         "title": "NTE Nanally Character PV丨In Me, The Tiger",
         "publishedAt": "2026-04-21T03:00:32Z",
-        "duration": 252
+        "duration": 252,
+        "short": false
       },
       "voice": {
         "id": "taypLtM4qx0",
@@ -6829,7 +7383,8 @@
         "id": "mUjOMFCnE4E",
         "title": "First Impressions丨Aurelia",
         "publishedAt": "2026-04-20T02:30:43Z",
-        "duration": 27
+        "duration": 27,
+        "short": true
       },
       "voice": {
         "id": "KLkDjLdwhsk",
@@ -6844,7 +7399,8 @@
         "id": "_BwgszJuAi0",
         "title": "Containment Rehearsal丨Aurelia",
         "publishedAt": "2026-04-20T02:30:34Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "voice": {
         "id": "i7ZJDnq3lIs",
@@ -6859,7 +7415,8 @@
         "id": "iits_5jGzWo",
         "title": "NTE Combat Showcase丨Nanally",
         "publishedAt": "2026-04-19T03:00:54Z",
-        "duration": 75
+        "duration": 75,
+        "short": false
       },
       "voice": {
         "id": "ngELTxGyBWA",
@@ -6874,7 +7431,8 @@
         "id": "ODC95kigqcI",
         "title": "Containment Rehearsal丨Nanally",
         "publishedAt": "2026-04-19T02:30:19Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "voice": {
         "id": "xGL9sTzdZWo",
@@ -6889,7 +7447,8 @@
         "id": "axk2ST6adMQ",
         "title": "First Impressions丨Nanally",
         "publishedAt": "2026-04-19T02:30:03Z",
-        "duration": 25
+        "duration": 25,
+        "short": true
       },
       "voice": {
         "id": "c5VTEhgEJa0",
@@ -6904,7 +7463,8 @@
         "id": "Y08qUsCt2Pg",
         "title": "NTE Music Collab丨Unlock a Different Side of Hethereau",
         "publishedAt": "2026-04-18T18:45:01Z",
-        "duration": 222
+        "duration": 222,
+        "short": false
       },
       "voice": {
         "id": "nJ1kBJ1nVVc",
@@ -6919,7 +7479,8 @@
         "id": "Rwb4SjpjR2A",
         "title": "NTE丨Launch Trailer - Play On!",
         "publishedAt": "2026-04-18T18:05:00Z",
-        "duration": 166
+        "duration": 166,
+        "short": false
       },
       "voice": {
         "id": "sQ4CgMTYmMU",
@@ -6934,7 +7495,8 @@
         "id": "tiwfitzqyzI",
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.1)",
         "publishedAt": "2026-04-16T03:00:58Z",
-        "duration": 31
+        "duration": 31,
+        "short": true
       },
       "voice": {
         "id": "Ub6nLDlkOBY",
@@ -6949,7 +7511,8 @@
         "id": "kiNs_zQXOyI",
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.3)",
         "publishedAt": "2026-04-16T03:00:42Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "GyqmxD-EdVc",
@@ -6964,7 +7527,8 @@
         "id": "QP7rfVM7b3c",
         "title": "NTE Launch Gameplay Preview丨Champion! (Short Ver.2)",
         "publishedAt": "2026-04-16T03:00:22Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "TuWsnXqRYLU",
@@ -6979,7 +7543,8 @@
         "id": "JbcElxa1AoQ",
         "title": "NTE Launch Gameplay Preview丨Champion!",
         "publishedAt": "2026-04-16T03:00:17Z",
-        "duration": 141
+        "duration": 141,
+        "short": false
       },
       "voice": {
         "id": "69vzfN4cqi4",
@@ -6994,7 +7559,8 @@
         "id": "x6Q1PF2fumA",
         "title": "Containment Rehearsal丨Chiz",
         "publishedAt": "2026-04-14T02:30:50Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "voice": {
         "id": "-h26aL7WQyY",
@@ -7009,7 +7575,8 @@
         "id": "psU3mL1tNCA",
         "title": "NTE Chiz EP丨Afterglow",
         "publishedAt": "2026-04-13T01:00:56Z",
-        "duration": 226
+        "duration": 226,
+        "short": false
       },
       "voice": {
         "id": "91AGTYmOknE",
@@ -7024,7 +7591,8 @@
         "id": "z6dItfwuVXY",
         "title": "First Impressions丨Fadia",
         "publishedAt": "2026-04-11T02:31:02Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "voice": {
         "id": "70ECTW738yE",
@@ -7039,7 +7607,8 @@
         "id": "SYXojmVs3Fs",
         "title": "Containment Rehearsal丨Fadia",
         "publishedAt": "2026-04-11T02:30:32Z",
-        "duration": 52
+        "duration": 52,
+        "short": true
       },
       "voice": {
         "id": "R7B0os5QCs4",
@@ -7054,7 +7623,8 @@
         "id": "IUiKU_T5kOg",
         "title": "NTE丨Fadia Character Short (ver. 1)",
         "publishedAt": "2026-04-10T01:00:19Z",
-        "duration": 39
+        "duration": 39,
+        "short": true
       },
       "voice": {
         "id": "2Fc8tvAssh4",
@@ -7069,7 +7639,8 @@
         "id": "AH4JI1VWbWM",
         "title": "NTE丨Fadia Character Short (ver. 2)",
         "publishedAt": "2026-04-10T01:00:08Z",
-        "duration": 59
+        "duration": 59,
+        "short": true
       },
       "voice": {
         "id": "W5UvCvPIofg",
@@ -7084,7 +7655,8 @@
         "id": "4-eUmvobCvg",
         "title": "NTE Fadia Character PV丨Purveyor of Desire",
         "publishedAt": "2026-04-10T01:00:06Z",
-        "duration": 307
+        "duration": 307,
+        "short": false
       },
       "voice": {
         "id": "iGsUxJRlPUg",
@@ -7099,7 +7671,8 @@
         "id": "yzgUXSJS9Qg",
         "title": "First Impressions丨Daffodill",
         "publishedAt": "2026-04-09T02:30:50Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "P-P5BdPvkq4",
@@ -7114,7 +7687,8 @@
         "id": "u8VjKO2KpdM",
         "title": "Containment Rehearsal丨Daffodill",
         "publishedAt": "2026-04-09T02:30:47Z",
-        "duration": 48
+        "duration": 48,
+        "short": true
       },
       "voice": {
         "id": "d9HSBF4LPfg",
@@ -7129,7 +7703,8 @@
         "id": "mvo74nEOlv4",
         "title": "First Impressions丨Baicang",
         "publishedAt": "2026-04-08T02:30:42Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "08Sal_oSKXM",
@@ -7144,7 +7719,8 @@
         "id": "Q8x_9ocg7nk",
         "title": "Containment Rehearsal丨Baicang",
         "publishedAt": "2026-04-08T02:30:32Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "voice": {
         "id": "u0GyW0DHhQM",
@@ -7159,7 +7735,8 @@
         "id": "vk37yUQA1p8",
         "title": "Containment Rehearsal丨Skia",
         "publishedAt": "2026-04-06T02:30:00Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "8jtOGc-rvAM",
@@ -7174,7 +7751,8 @@
         "id": "joB3x7bFboM",
         "title": "First Impressions丨Skia",
         "publishedAt": "2026-04-06T02:30:00Z",
-        "duration": 14
+        "duration": 14,
+        "short": true
       },
       "voice": {
         "id": "R1aJDgFfH84",
@@ -7189,7 +7767,8 @@
         "id": "53_DJS_IZCM",
         "title": "Containment Rehearsal丨Sakiri",
         "publishedAt": "2026-04-05T02:30:00Z",
-        "duration": 54
+        "duration": 54,
+        "short": true
       },
       "voice": {
         "id": "-cHcUXhbwi4",
@@ -7204,7 +7783,8 @@
         "id": "HcY8hq0W4ZQ",
         "title": "First Impressions丨Sakiri",
         "publishedAt": "2026-04-05T02:30:00Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "voice": {
         "id": "NxDRydqpqDs",
@@ -7219,7 +7799,8 @@
         "id": "rZ5J4w5r7wQ",
         "title": "NTE丨Sakiri Character Short (ver. 1)",
         "publishedAt": "2026-04-03T01:00:57Z",
-        "duration": 32
+        "duration": 32,
+        "short": true
       },
       "voice": {
         "id": "SWFA5i07Gm4",
@@ -7234,7 +7815,8 @@
         "id": "DSVlHeCKJZg",
         "title": "NTE丨Sakiri Character Short (ver. 2)",
         "publishedAt": "2026-04-03T01:00:16Z",
-        "duration": 28
+        "duration": 28,
+        "short": true
       },
       "voice": {
         "id": "WPb7a4IevlY",
@@ -7249,7 +7831,8 @@
         "id": "5hkCbKGH4s4",
         "title": "NTE Sakiri Character PV丨Tiny Menace, Big Appetite",
         "publishedAt": "2026-04-03T01:00:04Z",
-        "duration": 273
+        "duration": 273,
+        "short": false
       },
       "voice": {
         "id": "672MWtHZp70",
@@ -7264,7 +7847,8 @@
         "id": "fUQ_6o7sI8k",
         "title": "Containment Rehearsal丨Haniel",
         "publishedAt": "2026-04-02T02:30:00Z",
-        "duration": 70
+        "duration": 70,
+        "short": true
       },
       "voice": {
         "id": "akYIqu3Fzc4",
@@ -7279,7 +7863,8 @@
         "id": "x50vQCuCuPI",
         "title": "First Impressions丨Haniel",
         "publishedAt": "2026-04-02T02:30:00Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "KFN3r5qxev0",
@@ -7294,7 +7879,8 @@
         "id": "bmHQHRA9Jh8",
         "title": "Containment Rehearsal丨Mint",
         "publishedAt": "2026-04-01T02:30:00Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "GEsu4H75EIQ",
@@ -7309,7 +7895,8 @@
         "id": "ylgXI6KCJYY",
         "title": "First Impressions丨Mint",
         "publishedAt": "2026-04-01T02:30:00Z",
-        "duration": 18
+        "duration": 18,
+        "short": true
       },
       "voice": {
         "id": "34Y1-26avS8",
@@ -7324,7 +7911,8 @@
         "id": "IagDtZ-aAYk",
         "title": "First Impressions丨Edgar",
         "publishedAt": "2026-03-31T02:30:00Z",
-        "duration": 24
+        "duration": 24,
+        "short": true
       },
       "voice": {
         "id": "RRuyXm4XKbE",
@@ -7339,7 +7927,8 @@
         "id": "NAKXxCmWCFw",
         "title": "Containment Rehearsal丨Edgar",
         "publishedAt": "2026-03-31T02:30:00Z",
-        "duration": 53
+        "duration": 53,
+        "short": true
       },
       "voice": {
         "id": "BPf0TawkquQ",
@@ -7354,7 +7943,8 @@
         "id": "0z5EOid0Omc",
         "title": "First Impressions丨Adler",
         "publishedAt": "2026-03-30T02:30:00Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "UmlfFPg1gPY",
@@ -7369,7 +7959,8 @@
         "id": "MAjegtJ0OQY",
         "title": "Containment Rehearsal丨Adler",
         "publishedAt": "2026-03-30T02:30:00Z",
-        "duration": 40
+        "duration": 40,
+        "short": true
       },
       "voice": {
         "id": "MlGXiaCSGls",
@@ -7384,7 +7975,8 @@
         "id": "VC7eTHVbXK4",
         "title": "First Impressions丨Hathor",
         "publishedAt": "2026-03-28T02:30:00Z",
-        "duration": 17
+        "duration": 17,
+        "short": true
       },
       "voice": {
         "id": "GACU5QE2S1M",
@@ -7399,7 +7991,8 @@
         "id": "jG8JqoMnpmE",
         "title": "Containment Rehearsal丨Hathor",
         "publishedAt": "2026-03-28T02:30:00Z",
-        "duration": 43
+        "duration": 43,
+        "short": true
       },
       "voice": {
         "id": "obJ53xMxaos",
@@ -7414,7 +8007,8 @@
         "id": "eewFh5jtvjo",
         "title": "First Impressions丨Jiuyuan",
         "publishedAt": "2026-03-27T02:30:00Z",
-        "duration": 21
+        "duration": 21,
+        "short": true
       },
       "voice": {
         "id": "5mPDSINoDWg",
@@ -7429,7 +8023,8 @@
         "id": "q6P-OS2_e6M",
         "title": "Containment Rehearsal丨Jiuyuan",
         "publishedAt": "2026-03-27T02:30:00Z",
-        "duration": 45
+        "duration": 45,
+        "short": true
       },
       "voice": {
         "id": "BhXQT8mAfxA",
@@ -7444,7 +8039,8 @@
         "id": "w5XddrcEdCE",
         "title": "NTE | Official Launch on April 29!",
         "publishedAt": "2026-03-26T02:00:00Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "jNX05ajiXyg",
@@ -7459,7 +8055,8 @@
         "id": "AIaOjVKXx-U",
         "title": "NTE | Jiuyuan Character Short (ver. 2)",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "UrqHucJNBi4",
@@ -7474,7 +8071,8 @@
         "id": "NCAWa0fXdHY",
         "title": "NTE | Jiuyuan Character Short (ver. 1)",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "bziBx79pRvc",
@@ -7489,7 +8087,8 @@
         "id": "wbTC_bdQ9vk",
         "title": "NTE Jiuyuan Character PV | Mission Accomplished",
         "publishedAt": "2026-03-26T01:00:00Z",
-        "duration": 165
+        "duration": 165,
+        "short": false
       },
       "voice": {
         "id": "mGRQ9UOb_qA",
@@ -7504,7 +8103,8 @@
         "id": "oY-nzgM-NQs",
         "title": "NTE Fashion Showcase | Define Your Look",
         "publishedAt": "2026-02-07T02:01:01Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "voice": {
         "id": "tuVMXaQKdcg",
@@ -7519,7 +8119,8 @@
         "id": "GNDe0nyIuAM",
         "title": "NTE: Mint's Character Short | The Best Days Start with (Not) Waking Up",
         "publishedAt": "2026-02-06T01:00:19Z",
-        "duration": 146
+        "duration": 146,
+        "short": false
       },
       "voice": {
         "id": "8WfEDhD9aCA",
@@ -7534,7 +8135,8 @@
         "id": "CZxbyv_b8cQ",
         "title": "Hethereau Highlights | Co-Ex Test Gameplay Demo",
         "publishedAt": "2026-02-04T02:00:11Z",
-        "duration": 56
+        "duration": 56,
+        "short": true
       },
       "voice": {
         "id": "1g8hcJVpAqA",
@@ -7549,7 +8151,8 @@
         "id": "k5NPK8u6qBM",
         "title": "NTE Prologue Gameplay Trailer",
         "publishedAt": "2026-02-03T02:00:52Z",
-        "duration": 764
+        "duration": 764,
+        "short": false
       },
       "voice": {
         "id": "grrPUBV7r_E",
@@ -7564,7 +8167,8 @@
         "id": "gi5qfzCpYXE",
         "title": "Character Image: Mint",
         "publishedAt": "2026-02-02T02:05:03Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "JDMTQVu7hDE",
@@ -7579,7 +8183,8 @@
         "id": "pHCglSFnymo",
         "title": "Character Image: Adler",
         "publishedAt": "2026-01-31T02:05:04Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "HEYR8N2PQT0",
@@ -7594,7 +8199,8 @@
         "id": "-h3wmD1OncA",
         "title": "Character Image: Skia",
         "publishedAt": "2026-01-30T09:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "3zCIuV1sdGo",
@@ -7609,7 +8215,8 @@
         "id": "peGwN0dFj0I",
         "title": "Character Image: Haniel",
         "publishedAt": "2026-01-30T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "wapG6ARh0jI",
@@ -7624,7 +8231,8 @@
         "id": "7h3rg5F3rD0",
         "title": "Character Image: Edgar",
         "publishedAt": "2026-01-26T04:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "AOOG_Z16ZwE",
@@ -7639,7 +8247,8 @@
         "id": "XrcY8SE6gJs",
         "title": "Character Image: Chiz",
         "publishedAt": "2026-01-23T02:05:01Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "uzRHg6rUmLo",
@@ -7654,7 +8263,8 @@
         "id": "8lvSuT6wU4g",
         "title": "Character Image: Hathor",
         "publishedAt": "2026-01-20T02:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "zi3T1hVbJr4",
@@ -7669,7 +8279,8 @@
         "id": "tGiJiqHjpIg",
         "title": "NTE Co-Ex Test | Bird's Eye View of Hethereau",
         "publishedAt": "2026-01-16T02:00:55Z",
-        "duration": 143
+        "duration": 143,
+        "short": false
       },
       "voice": {
         "id": "CqaMyyuf-jc",
@@ -7684,7 +8295,8 @@
         "id": "s0TD9Eyd87k",
         "title": "Character Image: Jiuyuan",
         "publishedAt": "2026-01-14T02:05:04Z",
-        "duration": 12
+        "duration": 12,
+        "short": true
       },
       "voice": {
         "id": "dWGGEfSnJFw",
@@ -7699,7 +8311,8 @@
         "id": "sYwWfG-d7Do",
         "title": "Character Image: Fadia",
         "publishedAt": "2026-01-12T02:05:02Z",
-        "duration": 13
+        "duration": 13,
+        "short": true
       },
       "voice": {
         "id": "tG9vngPVUKE",
@@ -7714,7 +8327,8 @@
         "id": "wsjv8ABkh-s",
         "title": "Character Image: Sakiri",
         "publishedAt": "2026-01-08T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "6qYGxDmiHAk",
@@ -7729,7 +8343,8 @@
         "id": "fyVbzPUjMIU",
         "title": "NTE Special Shorts | Other Colleagues in the Bureau...?",
         "publishedAt": "2026-01-07T04:00:45Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "kujzcuiUzcE",
@@ -7744,7 +8359,8 @@
         "id": "Ua35AEDCJB8",
         "title": "NTE Special Shorts | Why Join the Bureau?",
         "publishedAt": "2026-01-07T04:00:35Z",
-        "duration": 50
+        "duration": 50,
+        "short": true
       },
       "voice": {
         "id": "lR83jLrlxdc",
@@ -7759,7 +8375,8 @@
         "id": "n1IuYOd9wfw",
         "title": "Character Image: Baicang",
         "publishedAt": "2026-01-06T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "0Y5e9wR-bXY",
@@ -7774,7 +8391,8 @@
         "id": "nHVYiQdl4v0",
         "title": "Character Image: Daffodill",
         "publishedAt": "2026-01-04T02:05:02Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "L9TFSDJpZBI",
@@ -7789,7 +8407,8 @@
         "id": "Q4OETGInhXQ",
         "title": "Appraiser Image: Esper Zero",
         "publishedAt": "2025-12-30T02:05:01Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "9toEF7tVMIc",
@@ -7804,7 +8423,8 @@
         "id": "Dtnfgwnd-VA",
         "title": "Appraiser Image: Esper Zero",
         "publishedAt": "2025-12-30T02:05:00Z",
-        "duration": 9
+        "duration": 9,
+        "short": true
       },
       "voice": {
         "id": "6ath0uhBkS0",
@@ -7819,7 +8439,8 @@
         "id": "l7112ayEM0E",
         "title": "NTE Co-Ex Test Trailer | Hello, Newcomer",
         "publishedAt": "2025-12-23T01:01:07Z",
-        "duration": 404
+        "duration": 404,
+        "short": false
       },
       "voice": {
         "id": "FlIteLFz04w",
@@ -7834,7 +8455,8 @@
         "id": "Hf7vJUdj1bM",
         "title": "Hethereau Chronicles | Here's today's weather report!",
         "publishedAt": "2025-09-22T10:00:35Z",
-        "duration": 196
+        "duration": 196,
+        "short": false
       },
       "voice": {
         "id": "0Gq2zGyJxMc",
@@ -7849,7 +8471,8 @@
         "id": "Qd7oui9YCUM",
         "title": "NTE gamescom2025 Special Video | Hethereau Exclusive Feature",
         "publishedAt": "2025-08-19T20:00:13Z",
-        "duration": 61
+        "duration": 61,
+        "short": false
       },
       "voice": {
         "id": "GeVOFb91tuI",
@@ -7864,7 +8487,8 @@
         "id": "tVOjvngUElM",
         "title": "「Mayoiuta」covered by NTE｜Special movie",
         "publishedAt": "2025-07-05T03:30:47Z",
-        "duration": 168
+        "duration": 168,
+        "short": false
       },
       "voice": {
         "id": "Ze9azH9rh7w",
@@ -7879,7 +8503,8 @@
         "id": "4nAaD9MKNkM",
         "title": "Preview Special Recap | The Moto Courier – Hathor 🏍️",
         "publishedAt": "2025-07-02T12:00:14Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "voice": {
         "id": "sUT-_4rWv_4",
@@ -7894,7 +8519,8 @@
         "id": "zWPE6g1ZNYk",
         "title": "Preview Special Recap | That Captain – Baicang 🪽",
         "publishedAt": "2025-07-02T10:01:45Z",
-        "duration": 86
+        "duration": 86,
+        "short": true
       },
       "voice": {
         "id": "GJwZlnp4unY",
@@ -7909,7 +8535,8 @@
         "id": "MglRKpPevBg",
         "title": "Preview Special Recap | The Witch of Time – Hotori 🪄",
         "publishedAt": "2025-07-02T08:00:26Z",
-        "duration": 88
+        "duration": 88,
+        "short": true
       },
       "voice": {
         "id": "yShg5SFoDeA",
@@ -7924,7 +8551,8 @@
         "id": "fsqgLw98dTE",
         "title": "NTE | 4K NVIDIA DLSS 4 Comparison",
         "publishedAt": "2025-07-02T04:00:49Z",
-        "duration": 55
+        "duration": 55,
+        "short": false
       },
       "voice": {
         "id": "QhB5pnqTAvU",
@@ -7939,7 +8567,8 @@
         "id": "6ykRPdPvgLE",
         "title": "Preview Special Recap | New Look, New Lead ✨",
         "publishedAt": "2025-07-01T02:00:06Z",
-        "duration": 71
+        "duration": 71,
+        "short": true
       },
       "voice": {
         "id": "wk9ZArRLFNI",
@@ -7954,7 +8583,8 @@
         "id": "nvLaMdvxbCk",
         "title": "Preview Special Recap | BAC! We need your vehicle! 🚗",
         "publishedAt": "2025-06-30T11:30:56Z",
-        "duration": 157
+        "duration": 157,
+        "short": true
       },
       "voice": {
         "id": "tBYKOMvSfDA",
@@ -7969,7 +8599,8 @@
         "id": "6M7b_00KDgk",
         "title": "NTE Opening Animation | Hypervortex Before the Storm",
         "publishedAt": "2025-06-25T02:00:13Z",
-        "duration": 193
+        "duration": 193,
+        "short": false
       },
       "voice": {
         "id": "6pBY7HSM_Oc",
@@ -7984,7 +8615,8 @@
         "id": "rP3Qp7DbHMc",
         "title": "NTE Containment Test Preview Special Live Stream 📺",
         "publishedAt": "2025-06-22T01:59:06Z",
-        "duration": 2781
+        "duration": 2781,
+        "short": false
       },
       "voice": {
         "id": "dHSCNSFN-bo",
@@ -7999,7 +8631,8 @@
         "id": "za6PN-J3Smw",
         "title": "Hethereau Chronicles | Character Optimization Progress Revealed",
         "publishedAt": "2025-06-03T08:01:07Z",
-        "duration": 76
+        "duration": 76,
+        "short": false
       },
       "voice": {
         "id": "HWl1iraP_7w",
@@ -8014,7 +8647,8 @@
         "id": "13oiQSAJd_M",
         "title": "Hethereau Chronicles | Scene Optimization Progress Revealed",
         "publishedAt": "2025-05-28T02:00:02Z",
-        "duration": 62
+        "duration": 62,
+        "short": false
       },
       "voice": {
         "id": "tJtDQ5V_Vps",
@@ -8029,7 +8663,8 @@
         "id": "zIHH5oVg5TM",
         "title": "NTE Closed Beta Trailer | Containment Begins Now!",
         "publishedAt": "2025-05-15T02:00:53Z",
-        "duration": 188
+        "duration": 188,
+        "short": false
       },
       "voice": {
         "id": "VtsZWiQx9mM",
@@ -8044,7 +8679,8 @@
         "id": "rV51b2qcCxY",
         "title": "Hethereau Daily Life - Eat up, little ones!",
         "publishedAt": "2025-01-28T16:01:01Z",
-        "duration": 11
+        "duration": 11,
+        "short": true
       },
       "voice": {
         "id": "T5tNMRLol1A",
@@ -8059,7 +8695,8 @@
         "id": "a3Jqis7jRmk",
         "title": "Hethereau Daily Life - Sakiri",
         "publishedAt": "2025-01-08T02:00:01Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "H23jb4iom4M",
@@ -8074,7 +8711,8 @@
         "id": "_X5sFpKWYvo",
         "title": "Hethereau Daily Life - Lacrimosa",
         "publishedAt": "2025-01-06T11:00:46Z",
-        "duration": 16
+        "duration": 16,
+        "short": true
       },
       "voice": {
         "id": "o86HSj6zHKM",
@@ -8089,7 +8727,8 @@
         "id": "duVclZ1hBpk",
         "title": "Hethereau Daily Life - Nanally",
         "publishedAt": "2024-12-21T02:00:20Z",
-        "duration": 15
+        "duration": 15,
+        "short": true
       },
       "voice": {
         "id": "6lcQB0QzFFo",
@@ -8104,7 +8743,8 @@
         "id": "vNzbGspAq6A",
         "title": "NTE Short Film | Stories from Eibon",
         "publishedAt": "2024-11-27T02:00:34Z",
-        "duration": 107
+        "duration": 107,
+        "short": false
       },
       "voice": {
         "id": "FBaNZaTUvQY",
@@ -8119,7 +8759,8 @@
         "id": "DyIxr-T64CU",
         "title": "\"Neverness to Everness\" TGS 2024 Live Recap",
         "publishedAt": "2024-10-09T02:00:07Z",
-        "duration": 77
+        "duration": 77,
+        "short": false
       },
       "voice": {
         "id": "eqmUiV73S14",
@@ -8134,7 +8775,8 @@
         "id": "16QbXRBQwQk",
         "title": "NTE New Gameplay Trailer | Daily Life in Hethereau",
         "publishedAt": "2024-09-26T01:00:01Z",
-        "duration": 130
+        "duration": 130,
+        "short": false
       },
       "voice": {
         "id": "_QIxvyDzs4Q",
@@ -8149,7 +8791,8 @@
         "id": "5kLNedHEzsA",
         "title": "NTE Gameplay Highlights - Luxury Apartment Tour! #nte #shorts",
         "publishedAt": "2024-08-07T06:00:04Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "voice": {
         "id": "Ua4WUG7RVnU",
@@ -8164,7 +8807,8 @@
         "id": "lcHcLcVW1EE",
         "title": "NTE Gameplay Highlights - Fight for Hethereau! #nte #shorts",
         "publishedAt": "2024-08-06T06:00:31Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "XRm_Khe2vTk",
@@ -8179,7 +8823,8 @@
         "id": "tLQYoMWtQN0",
         "title": "NTE - An Ambitious Project | Developer Interview | Neverness To Everness",
         "publishedAt": "2024-07-25T02:00:31Z",
-        "duration": 342
+        "duration": 342,
+        "short": false
       },
       "voice": {
         "id": "1pQEMjbKrTE",
@@ -8194,7 +8839,8 @@
         "id": "ldAyZMsWinU",
         "title": "NTE Gameplay Highlights - When Anomaly Strikes #nte #anomaly #shorts",
         "publishedAt": "2024-07-24T09:31:47Z",
-        "duration": 47
+        "duration": 47,
+        "short": true
       },
       "voice": {
         "id": "dsZcvFLsJRI",
@@ -8209,7 +8855,8 @@
         "id": "GqW3HaFz868",
         "title": "NTE Gameplay Highlights - Seamlessly Travel Across Hethereau #NTE #shorts",
         "publishedAt": "2024-07-23T06:00:06Z",
-        "duration": 41
+        "duration": 41,
+        "short": true
       },
       "voice": {
         "id": "quGBdEngspY",
@@ -8224,7 +8871,8 @@
         "id": "MO0FxkVO6xc",
         "title": "NTE Highlights - Epic Vehicle Experience! #shorts #NTE #openworld",
         "publishedAt": "2024-07-20T06:14:52Z",
-        "duration": 34
+        "duration": 34,
+        "short": true
       },
       "voice": {
         "id": "9dxvspg0Bok",
@@ -8239,7 +8887,8 @@
         "id": "eguKZyaDyQM",
         "title": "NTE Gameplay Trailer | Neverness to Everness | Announcement Trailer",
         "publishedAt": "2024-07-16T04:30:11Z",
-        "duration": 789
+        "duration": 789,
+        "short": false
       },
       "voice": {
         "id": "4GspfvDdYWk",
@@ -8254,7 +8903,8 @@
         "id": "tdZN6H1N3PU",
         "title": "Neverness To Everness Trailer | Wonders Await, In Urban Cityscape!",
         "publishedAt": "2024-07-16T02:38:46Z",
-        "duration": 234
+        "duration": 234,
+        "short": false
       },
       "voice": {
         "id": "TobTwddt5D0",
@@ -8265,5 +8915,5 @@
       "offset": 0
     }
   ],
-  "updatedAt": "2026-12-08T16:00:17.287Z"
+  "updatedAt": "2026-12-09T03:11:55.514Z"
 }
