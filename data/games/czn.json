@@ -1,6 +1,7 @@
 {
   "slug": "czn",
   "name": "Chaos Zero Nightmare",
+  "subtitles": false,
   "channels": {
     "picture": {
       "reference": "@ChaosZeroNightmare_EN",
@@ -3041,7 +3042,7 @@
         "publishedAt": "2026-10-15T09:00:37Z",
         "duration": 397
       },
-      "offset": 9
+      "offset": 0
     },
     {
       "picture": {
@@ -3611,7 +3612,7 @@
         "publishedAt": "2026-07-08T10:00:36Z",
         "duration": 45
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -4181,7 +4182,7 @@
         "publishedAt": "2026-04-18T03:25:56Z",
         "duration": 286
       },
-      "offset": 7
+      "offset": 0
     },
     {
       "picture": {
@@ -4406,7 +4407,7 @@
         "publishedAt": "2026-03-17T11:30:10Z",
         "duration": 146
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -4481,7 +4482,7 @@
         "publishedAt": "2026-02-24T11:30:07Z",
         "duration": 155
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -4601,7 +4602,7 @@
         "publishedAt": "2026-01-30T03:01:10Z",
         "duration": 190
       },
-      "offset": -1
+      "offset": 0
     },
     {
       "picture": {
@@ -4676,7 +4677,7 @@
         "publishedAt": "2026-01-13T11:31:02Z",
         "duration": 173
       },
-      "offset": 3
+      "offset": 0
     },
     {
       "picture": {
@@ -4736,7 +4737,7 @@
         "publishedAt": "2025-12-23T10:30:09Z",
         "duration": 142
       },
-      "offset": -2
+      "offset": 0
     },
     {
       "picture": {
@@ -4841,7 +4842,7 @@
         "publishedAt": "2025-12-02T13:01:06Z",
         "duration": 136
       },
-      "offset": 2
+      "offset": 0
     },
     {
       "picture": {
@@ -4961,7 +4962,7 @@
         "publishedAt": "2025-10-22T02:30:26Z",
         "duration": 81
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -5021,7 +5022,7 @@
         "publishedAt": "2025-10-21T13:00:19Z",
         "duration": 315
       },
-      "offset": 4
+      "offset": 0
     },
     {
       "picture": {
@@ -5546,7 +5547,7 @@
         "publishedAt": "2025-09-10T09:00:33Z",
         "duration": 524
       },
-      "offset": 5
+      "offset": 0
     },
     {
       "picture": {
@@ -5726,7 +5727,7 @@
         "publishedAt": "2025-07-09T09:30:06Z",
         "duration": 3313
       },
-      "offset": 7
+      "offset": 0
     },
     {
       "picture": {
@@ -5771,7 +5772,7 @@
         "publishedAt": "2025-06-20T03:00:48Z",
         "duration": 58
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -5936,7 +5937,7 @@
         "publishedAt": "2024-04-22T01:00:46Z",
         "duration": 156
       },
-      "offset": 1
+      "offset": 0
     },
     {
       "picture": {
@@ -5954,5 +5955,5 @@
       "offset": 0
     }
   ],
-  "updatedAt": "2026-12-08T15:30:11.122Z"
+  "updatedAt": "2026-12-08T16:00:22.217Z"
 }
