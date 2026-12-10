@@ -6170,7 +6170,8 @@
         "publishedAt": "2026-12-10T04:00:30Z",
         "duration": 12,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       }
     },
     "voices": {
@@ -11254,7 +11255,8 @@
         "mcjs2qoq6RU": {
           "title": "試作メカ、スタンバイ。コードネーム「ストライダーメカスーツ」。",
           "publishedAt": "2026-12-10T04:00:35Z",
-          "duration": 12
+          "duration": 12,
+          "captions": false
         }
       },
       "cn": {
@@ -15917,7 +15919,8 @@
         "LO7BDG5QS9g": {
           "title": "試製機甲已就緒，代號「隧鎧」。",
           "publishedAt": "2026-12-10T04:00:31Z",
-          "duration": 12
+          "duration": 12,
+          "captions": false
         }
       },
       "kr": {
@@ -20838,7 +20841,8 @@
         "AZq-KMr0Dfs": {
           "title": "프로토타입 메카슈트 준비 완료. 코드명 「스트라이더 메카슈트」.",
           "publishedAt": "2026-12-10T04:00:35Z",
-          "duration": 12
+          "duration": 12,
+          "captions": false
         }
       }
     }
@@ -20852,7 +20856,8 @@
         "publishedAt": "2026-12-10T04:00:30Z",
         "duration": 12,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -20860,6 +20865,7 @@
           "title": "試作メカ、スタンバイ。コードネーム「ストライダーメカスーツ」。",
           "publishedAt": "2026-12-10T04:00:35Z",
           "duration": 12,
+          "captions": false,
           "offset": 0
         },
         "cn": {
@@ -20867,6 +20873,7 @@
           "title": "試製機甲已就緒，代號「隧鎧」。",
           "publishedAt": "2026-12-10T04:00:31Z",
           "duration": 12,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -20874,6 +20881,7 @@
           "title": "프로토타입 메카슈트 준비 완료. 코드명 「스트라이더 메카슈트」.",
           "publishedAt": "2026-12-10T04:00:35Z",
           "duration": 12,
+          "captions": false,
           "offset": 0
         }
       }
@@ -46069,5 +46077,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T04:31:14.334Z"
+  "updatedAt": "2026-12-10T09:33:30.332Z"
 }

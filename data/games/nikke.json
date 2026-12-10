@@ -7490,7 +7490,8 @@
         "publishedAt": "2026-12-10T02:00:07Z",
         "duration": 10,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       }
     },
     "voices": {
@@ -13534,7 +13535,8 @@
         "Ox8VVCpBrVI": {
           "title": "バージョンストーリーイベント「A.C.P.U.! HO HO HOLD IT!」ストーリー2開催中！ │ 勝利の女神：NIKKE",
           "publishedAt": "2026-12-10T02:00:21Z",
-          "duration": 10
+          "duration": 10,
+          "captions": false
         }
       },
       "kr": {
@@ -20261,7 +20263,8 @@
         "Q0ozfS_fYv4": {
           "title": "신규 풀 보이스 스토리 이벤트 : A.C.P.U.! HO HO HOLD IT! 스토리 Ⅱ | 승리의 여신: 니케",
           "publishedAt": "2026-12-10T02:00:18Z",
-          "duration": 10
+          "duration": 10,
+          "captions": false
         }
       },
       "cn": {
@@ -25346,6 +25349,12 @@
           "publishedAt": "2022-09-07T00:00:13Z",
           "duration": 78,
           "captions": false
+        },
+        "OtaJjaBbLos": {
+          "title": "【全新全語音劇情活動：A.C.P.U.! HO HO HOLD IT!進行中】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-10T08:54:46Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
@@ -25359,7 +25368,8 @@
         "publishedAt": "2026-12-10T02:00:07Z",
         "duration": 10,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -25367,6 +25377,7 @@
           "title": "バージョンストーリーイベント「A.C.P.U.! HO HO HOLD IT!」ストーリー2開催中！ │ 勝利の女神：NIKKE",
           "publishedAt": "2026-12-10T02:00:21Z",
           "duration": 10,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -25374,6 +25385,15 @@
           "title": "신규 풀 보이스 스토리 이벤트 : A.C.P.U.! HO HO HOLD IT! 스토리 Ⅱ | 승리의 여신: 니케",
           "publishedAt": "2026-12-10T02:00:18Z",
           "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "OtaJjaBbLos",
+          "title": "【全新全語音劇情活動：A.C.P.U.! HO HO HOLD IT!進行中】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-10T08:54:46Z",
+          "duration": 11,
+          "captions": false,
           "offset": 0
         }
       }
@@ -55404,5 +55424,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T04:31:32.783Z"
+  "updatedAt": "2026-12-10T09:33:40.726Z"
 }

@@ -18994,35 +18994,40 @@
         "publishedAt": "2026-12-10T04:04:07Z",
         "duration": 40,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "22CZuxRNFeg": {
         "title": "Anastasya's Character Teaser (Extract 3) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
         "publishedAt": "2026-12-10T04:03:13Z",
         "duration": 56,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "6amhvWGxW74": {
         "title": "Anastasya's Character Teaser (Extract 2) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
         "publishedAt": "2026-12-10T04:02:02Z",
         "duration": 29,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "ctYADnCX6Zw": {
         "title": "Anastasya's Character Teaser (Extract 1) | Genshin Impact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
         "publishedAt": "2026-12-10T04:01:12Z",
         "duration": 18,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "fpeZjZp5KpE": {
         "title": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact #Anastasya",
         "publishedAt": "2026-12-10T04:00:33Z",
         "duration": 293,
         "short": false,
-        "maxres": true
+        "maxres": true,
+        "captions": true
       }
     },
     "voices": {
@@ -34978,27 +34983,32 @@
         "OJIAuTYOpWw": {
           "title": "【原神】エピソード アナスターシャ（ショートVer.4） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:04:27Z",
-          "duration": 40
+          "duration": 40,
+          "captions": false
         },
         "zoER4aiKU08": {
           "title": "【原神】エピソード アナスターシャ（ショートVer.3） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:03:03Z",
-          "duration": 56
+          "duration": 56,
+          "captions": false
         },
         "3M1DbBsvcZI": {
           "title": "【原神】エピソード アナスターシャ（ショートVer.2） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:02:00Z",
-          "duration": 29
+          "duration": 29,
+          "captions": false
         },
         "v9sxZjKh7Ps": {
           "title": "【原神】エピソード アナスターシャ（ショートVer.1） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:01:27Z",
-          "duration": 18
+          "duration": 18,
+          "captions": false
         },
         "_otAjZuYZ5U": {
           "title": "【原神】エピソード アナスターシャ「一夜の安眠」",
           "publishedAt": "2026-12-10T04:00:06Z",
-          "duration": 293
+          "duration": 293,
+          "captions": true
         }
       },
       "kr": {
@@ -49309,27 +49319,32 @@
         "NJYpeEG_Wfk": {
           "title": "원신 | 아나스타샤 캐릭터 PV(No.4) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:04:04Z",
-          "duration": 40
+          "duration": 40,
+          "captions": false
         },
         "TREqgbrpOPc": {
           "title": "원신 | 아나스타샤 캐릭터 PV(No.3) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:03:39Z",
-          "duration": 56
+          "duration": 56,
+          "captions": false
         },
         "Zv1C8rGNeHA": {
           "title": "원신 | 아나스타샤 캐릭터 PV(No.2) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:02:01Z",
-          "duration": 29
+          "duration": 29,
+          "captions": false
         },
         "HEnaJrZRT1Q": {
           "title": "원신 | 아나스타샤 캐릭터 PV(No.1) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:01:13Z",
-          "duration": 18
+          "duration": 18,
+          "captions": false
         },
         "el9TQKswVfA": {
           "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
           "publishedAt": "2026-12-10T04:00:21Z",
-          "duration": 293
+          "duration": 293,
+          "captions": true
         }
       },
       "cn": {
@@ -52648,7 +52663,8 @@
         "P_0VTBVD_jI": {
           "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
           "publishedAt": "2026-12-10T04:00:12Z",
-          "duration": 293
+          "duration": 293,
+          "captions": false
         }
       }
     }
@@ -52662,7 +52678,8 @@
         "publishedAt": "2026-12-10T04:04:07Z",
         "duration": 40,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -52670,6 +52687,7 @@
           "title": "【原神】エピソード アナスターシャ（ショートVer.4） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:04:27Z",
           "duration": 40,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -52677,6 +52695,7 @@
           "title": "원신 | 아나스타샤 캐릭터 PV(No.4) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:04:04Z",
           "duration": 40,
+          "captions": false,
           "offset": 0
         }
       }
@@ -52688,7 +52707,8 @@
         "publishedAt": "2026-12-10T04:03:13Z",
         "duration": 56,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -52696,6 +52716,7 @@
           "title": "【原神】エピソード アナスターシャ（ショートVer.3） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:03:03Z",
           "duration": 56,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -52703,6 +52724,7 @@
           "title": "원신 | 아나스타샤 캐릭터 PV(No.3) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:03:39Z",
           "duration": 56,
+          "captions": false,
           "offset": 0
         }
       }
@@ -52714,7 +52736,8 @@
         "publishedAt": "2026-12-10T04:02:02Z",
         "duration": 29,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -52722,6 +52745,7 @@
           "title": "【原神】エピソード アナスターシャ（ショートVer.2） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:02:00Z",
           "duration": 29,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -52729,6 +52753,7 @@
           "title": "원신 | 아나스타샤 캐릭터 PV(No.2) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:02:01Z",
           "duration": 29,
+          "captions": false,
           "offset": 0
         }
       }
@@ -52740,7 +52765,8 @@
         "publishedAt": "2026-12-10T04:01:12Z",
         "duration": 18,
         "short": true,
-        "maxres": true
+        "maxres": true,
+        "captions": false
       },
       "voices": {
         "jp": {
@@ -52748,6 +52774,7 @@
           "title": "【原神】エピソード アナスターシャ（ショートVer.1） #原神 #アナスターシャ #天理に反逆を",
           "publishedAt": "2026-12-10T04:01:27Z",
           "duration": 18,
+          "captions": false,
           "offset": 0
         },
         "kr": {
@@ -52755,6 +52782,7 @@
           "title": "원신 | 아나스타샤 캐릭터 PV(No.1) #원신 #아나스타샤 #티바트vs파네스",
           "publishedAt": "2026-12-10T04:01:13Z",
           "duration": 18,
+          "captions": false,
           "offset": 0
         }
       }
@@ -52766,7 +52794,8 @@
         "publishedAt": "2026-12-10T04:00:33Z",
         "duration": 293,
         "short": false,
-        "maxres": true
+        "maxres": true,
+        "captions": true
       },
       "voices": {
         "jp": {
@@ -52774,6 +52803,7 @@
           "title": "【原神】エピソード アナスターシャ「一夜の安眠」",
           "publishedAt": "2026-12-10T04:00:06Z",
           "duration": 293,
+          "captions": true,
           "offset": 0
         },
         "kr": {
@@ -52781,6 +52811,7 @@
           "title": "원신 | 아나스타샤 캐릭터 PV-「하룻밤의 안식」",
           "publishedAt": "2026-12-10T04:00:21Z",
           "duration": 293,
+          "captions": true,
           "offset": 0
         },
         "cn": {
@@ -52788,6 +52819,7 @@
           "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
           "publishedAt": "2026-12-10T04:00:12Z",
           "duration": 293,
+          "captions": false,
           "offset": 0
         }
       }
@@ -122229,5 +122261,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T04:31:28.218Z"
+  "updatedAt": "2026-12-10T09:33:38.826Z"
 }
