@@ -6553,6 +6553,13 @@
         "duration": 121,
         "short": false,
         "maxres": true
+      },
+      "CIjI4Bi1cD8": {
+        "title": "New Fully Voiced Story Event A.C.P.U.! HO HO HOLD IT! STORY 2 Is Ongoing | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-10T02:00:07Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11586,6 +11593,11 @@
           "title": "【勝利の女神：NIKKE】ティーザーPV",
           "publishedAt": "2022-03-07T13:39:47Z",
           "duration": 121
+        },
+        "Ox8VVCpBrVI": {
+          "title": "バージョンストーリーイベント「A.C.P.U.! HO HO HOLD IT!」ストーリー2開催中！ │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-10T02:00:21Z",
+          "duration": 10
         }
       },
       "kr": {
@@ -17188,6 +17200,11 @@
           "title": "《승리의 여신: 니케》Short Teaser 1",
           "publishedAt": "2021-11-10T00:00:07Z",
           "duration": 12
+        },
+        "Q0ozfS_fYv4": {
+          "title": "신규 풀 보이스 스토리 이벤트 : A.C.P.U.! HO HO HOLD IT! 스토리 Ⅱ | 승리의 여신: 니케",
+          "publishedAt": "2026-12-10T02:00:18Z",
+          "duration": 10
         }
       },
       "cn": {
@@ -21431,6 +21448,32 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "CIjI4Bi1cD8",
+        "title": "New Fully Voiced Story Event A.C.P.U.! HO HO HOLD IT! STORY 2 Is Ongoing | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-10T02:00:07Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Ox8VVCpBrVI",
+          "title": "バージョンストーリーイベント「A.C.P.U.! HO HO HOLD IT!」ストーリー2開催中！ │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-10T02:00:21Z",
+          "duration": 10,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Q0ozfS_fYv4",
+          "title": "신규 풀 보이스 스토리 이벤트 : A.C.P.U.! HO HO HOLD IT! 스토리 Ⅱ | 승리의 여신: 니케",
+          "publishedAt": "2026-12-10T02:00:18Z",
+          "duration": 10,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "uLktz2Mjdko",
@@ -48252,5 +48295,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T08:02:06.236Z"
+  "updatedAt": "2026-12-10T04:31:32.783Z"
 }
