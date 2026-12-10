@@ -75,6 +75,7 @@ export function readParams(search) {
         captionLang: parseCaptionLang(params.get('cc')),
         game: parseGameSlug(params.get('g')),
         subtitles: params.get('subs') === '1',
+        showVoice: params.get('show') === 'voice',
         debug: params.get('debug') === '1',
         complete: Boolean(video && audio && offset !== null),
     };
@@ -125,6 +126,7 @@ function pairParams({
     offset = DEFAULT_OFFSET,
     captionLang = DEFAULT_CAPTION_LANG,
     subtitles = false,
+    showVoice = false,
     game = null,
     debug = false,
 }) {
@@ -138,6 +140,10 @@ function pairParams({
     }
     if (subtitles) {
         params.set('subs', '1');
+    }
+    // The voice's own upload in place of the English one: a single video, nothing to sync.
+    if (showVoice) {
+        params.set('show', 'voice');
     }
     if (game) {
         params.set('g', game);

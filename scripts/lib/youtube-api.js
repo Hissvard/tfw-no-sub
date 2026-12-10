@@ -60,6 +60,8 @@ export class YouTubeApi {
                 publishedAt: item.snippet.publishedAt,
                 duration: parseIsoDuration(item.contentDetails.duration),
                 finished: item.snippet.liveBroadcastContent === 'none',
+                // Subtitles the channel uploaded, in any language; YouTube's automatic ones don't count.
+                captions: item.contentDetails.caption === 'true',
             })));
         }
         return videos;

@@ -84,6 +84,7 @@ async function updateChannel(reference, previous, unavailable, { api, fetchFeed 
     if (newIds.length > 0) {
         await addVideos(api, newIds, videos, unavailable);
     }
+    await fillMissingCaptions(api, videos);
     return { channel, videos };
 }
 
@@ -130,11 +131,26 @@ async function addVideos(api, ids, known, unavailable) {
     const details = await api.fetchVideos(ids);
     const returned = new Set(details.map(video => video.id));
 
-    for (const { id, title, publishedAt, duration, finished } of details) {
+    for (const { id, title, publishedAt, duration, finished, captions } of details) {
         // Premieres and live streams have no final duration yet: leave them out so a later run picks them up.
         if (finished) {
-            known[id] = { title, publishedAt, duration };
+            known[id] = { title, publishedAt, duration, captions: captions === true };
         }
     }
     unavailable.push(...ids.filter(id => !returned.has(id)));
+}
+
+/**
+ * Videos added before the catalog kept `captions` get it in one pass, 50 per API unit.
+ * A video YouTube no longer returns has no subtitles to show either.
+ */
+async function fillMissingCaptions(api, videos) {
+    const ids = Object.keys(videos).filter(id => videos[id].captions === undefined);
+    if (ids.length === 0) {
+        return;
+    }
+    const details = new Map((await api.fetchVideos(ids)).map(video => [video.id, video]));
+    for (const id of ids) {
+        videos[id].captions = details.get(id)?.captions === true;
+    }
 }

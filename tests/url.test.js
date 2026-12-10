@@ -130,6 +130,7 @@ test('readParams reads a complete link', () => {
         captionLang: 'it',
         game: null,
         subtitles: false,
+        showVoice: false,
         debug: true,
         complete: true,
     });
@@ -151,6 +152,7 @@ test('readParams keeps what is valid when the link is incomplete', () => {
         captionLang: 'en',
         game: null,
         subtitles: false,
+        showVoice: false,
         debug: false,
         complete: false,
     });
@@ -174,10 +176,15 @@ test('buildSearch writes non-default values', () => {
 });
 
 test('buildSearch and readParams round-trip', () => {
-    const pair = { video: ID, audio: 'abc_def-ghi', offset: 3.07, captionLang: 'es', game: 'wuthering-waves', subtitles: true, debug: false };
+    const pair = { video: ID, audio: 'abc_def-ghi', offset: 3.07, captionLang: 'es', game: 'wuthering-waves', subtitles: true, showVoice: true, debug: false };
     const { complete, ...read } = readParams(buildSearch(pair));
     assert.equal(complete, true);
     assert.deepEqual(read, pair);
+});
+
+test('showing the voice upload alone is part of the link', () => {
+    assert.equal(pairHref({ video: ID, audio: 'abcdefghijk', showVoice: true, game: 'genshin' }), `w/${ID}/?a=abcdefghijk&show=voice&g=genshin`);
+    assert.equal(readParams('?v=x').showVoice, false);
 });
 
 test('parseGameSlug accepts config slugs only', () => {

@@ -111,6 +111,21 @@ export class SyncEngine {
         }
     }
 
+    /** Swaps the picture for another upload of the same video, from the same moment; the voice then follows it. */
+    switchVideo(videoId, offset) {
+        this.#offset = offset;
+        this.#consecutiveResyncs = 0;
+        this.#lastResyncReason = 'video switched';
+        const startSeconds = this.#video.getCurrentTime();
+        this.#cooldownUntil = performance.now() + RESYNC_COOLDOWN_MS;
+
+        if (this.#masterState === PlayerState.PLAYING) {
+            this.#video.loadVideoById({ videoId, startSeconds });
+        } else {
+            this.#video.cueVideoById({ videoId, startSeconds });
+        }
+    }
+
     changeVolume(level) {
         this.#audio.setVolume(level);
         if (level === 0) {

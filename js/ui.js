@@ -184,6 +184,8 @@ export class PlayerView {
             copy: root.querySelector('#copy'),
             share: root.querySelector('#share'),
             editLinks: root.querySelectorAll('[data-edit-link]'),
+            videoChoice: root.querySelector('#video-choice'),
+            videoChoiceOptions: root.querySelector('#video-choice-options'),
         };
         const elements = this.#elements;
 
@@ -279,16 +281,30 @@ export class PlayerView {
         this.#elements.lengthWarning.hidden = true;
     }
 
-    /** Holds the group's place while the game's list is checked for other languages. */
-    showVoiceLanguagesLoading() {
-        const { voiceLanguages, voiceLanguageOptions } = this.#elements;
-        voiceLanguageOptions.replaceChildren(...[1, 2].map(() => {
-            const placeholder = document.createElement('span');
-            placeholder.className = 'segmented__option skeleton';
-            placeholder.textContent = ' ';
-            return placeholder;
-        }));
+    /** Holds the place of the choices that wait for the game's list. */
+    showChoicesLoading() {
+        const { videoChoice, videoChoiceOptions, voiceLanguages, voiceLanguageOptions } = this.#elements;
+        for (const options of [videoChoiceOptions, voiceLanguageOptions]) {
+            options.replaceChildren(segmentedPlaceholder(), segmentedPlaceholder());
+        }
+        videoChoice.hidden = false;
         voiceLanguages.hidden = false;
+    }
+
+    hideChoices() {
+        this.#elements.videoChoice.hidden = true;
+        this.#elements.voiceLanguages.hidden = true;
+    }
+
+    /** `current` is 'picture' (the English upload) or 'voice' (the voice's own upload). */
+    showVideoChoice(voiceLanguage, current, onChoose) {
+        const { videoChoice, videoChoiceOptions } = this.#elements;
+        fillSegmented(videoChoiceOptions, [
+            { value: 'picture', label: 'English' },
+            { value: 'voice', label: languageName(voiceLanguage) },
+        ], onChoose);
+        markPressed(videoChoiceOptions, current);
+        videoChoice.hidden = false;
     }
 
     hideVoiceLanguages() {
@@ -297,23 +313,13 @@ export class PlayerView {
 
     showVoiceLanguages(languages, current, onChoose) {
         const { voiceLanguages, voiceLanguageOptions } = this.#elements;
-        voiceLanguageOptions.replaceChildren(...languages.map(language => {
-            const button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'segmented__option';
-            button.dataset.language = language;
-            button.textContent = languageName(language);
-            button.addEventListener('click', () => onChoose(language));
-            return button;
-        }));
+        fillSegmented(voiceLanguageOptions, languages.map(language => ({ value: language, label: languageName(language) })), onChoose);
         voiceLanguages.hidden = false;
         this.showVoiceLanguage(current);
     }
 
     showVoiceLanguage(current) {
-        for (const button of this.#elements.voiceLanguageOptions.children) {
-            button.setAttribute('aria-pressed', String(button.dataset.language === current));
-        }
+        markPressed(this.#elements.voiceLanguageOptions, current);
     }
 
     showVolume(level) {
@@ -371,4 +377,29 @@ function showTitleOrPlaceholder(link, title, placeholderClass) {
     const placeholder = document.createElement('span');
     placeholder.className = placeholderClass;
     link.replaceChildren(placeholder);
+}
+
+function fillSegmented(container, options, onChoose) {
+    container.replaceChildren(...options.map(({ value, label }) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'segmented__option';
+        button.dataset.value = value;
+        button.textContent = label;
+        button.addEventListener('click', () => onChoose(value));
+        return button;
+    }));
+}
+
+function markPressed(container, current) {
+    for (const button of container.children) {
+        button.setAttribute('aria-pressed', String(button.dataset.value === current));
+    }
+}
+
+function segmentedPlaceholder() {
+    const placeholder = document.createElement('span');
+    placeholder.className = 'segmented__option skeleton';
+    placeholder.textContent = ' ';
+    return placeholder;
 }

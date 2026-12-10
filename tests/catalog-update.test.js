@@ -113,8 +113,8 @@ test('a catalog from before several voice languages keeps its Japanese videos', 
             voice: { reference: '@jp', id: 'idJP' },
         },
         videos: {
-            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600 } },
-            voice: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600 } },
+            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600, captions: false } },
+            voice: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 600, captions: false } },
         },
         unavailable: [],
         pairs: [],
@@ -146,8 +146,8 @@ test('later runs read the feed and only fetch details for new videos', async () 
             voices: { jp: { reference: '@jp', id: 'idJP', uploadsPlaylistId: 'uJP' } },
         },
         videos: {
-            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } },
-            voices: { jp: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } } },
+            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60, captions: false } },
+            voices: { jp: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60, captions: false } } },
         },
         unavailable: [],
     };
@@ -171,7 +171,7 @@ test('nothing new in the feed means no API call at all', async () => {
             picture: { reference: '@en', id: 'idEN' },
             voice: { reference: '@jp', id: 'idJP' },
         },
-        videos: { picture: { en1: finished('2026-01-01T00:00:00Z', 60) }, voice: {} },
+        videos: { picture: { en1: { ...finished('2026-01-01T00:00:00Z', 60), captions: false } }, voice: {} },
         unavailable: ['old'],
     };
     const { calls, ...sources } = fakeSources({
@@ -183,6 +183,38 @@ test('nothing new in the feed means no API call at all', async () => {
     await updateGame(GAME, previous, sources);
 
     assert.equal(calls.fetchVideos.length, 0);
+});
+
+test('each video keeps whether it has subtitles, and older catalogs get the flag in one pass', async () => {
+    const previous = {
+        channels: {
+            picture: { reference: '@en', id: 'idEN' },
+            voices: { jp: { reference: '@jp', id: 'idJP' } },
+        },
+        videos: {
+            picture: { en1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 } },
+            voices: { jp: { jp1: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 60 }, gone: { title: 't', publishedAt: '2026-01-01T00:00:00Z', duration: 9 } } },
+        },
+        unavailable: [],
+    };
+    const { calls, ...sources } = fakeSources({
+        uploads: {},
+        feeds: { idEN: ['en2', 'en1'], idJP: ['jp1'] },
+        videos: {
+            en1: { ...finished('2026-01-01T00:00:00Z', 60), captions: false },
+            en2: { ...finished('2026-02-01T00:00:00Z', 30), captions: true },
+            jp1: { ...finished('2026-01-01T00:00:00Z', 60), captions: true },
+        },
+    });
+
+    const catalog = await updateGame(GAME, previous, sources);
+
+    assert.deepEqual(calls.fetchVideos, [['en2'], ['en1'], ['jp1', 'gone']]);
+    assert.equal(catalog.videos.picture.en1.captions, false);
+    assert.equal(catalog.videos.picture.en2.captions, true);
+    assert.equal(catalog.videos.voices.jp.jp1.captions, true);
+    assert.equal(catalog.videos.voices.jp.gone.captions, false);
+    assert.equal(catalog.pairs[0].voices.jp.captions, true);
 });
 
 test('premieres are left for a later run', async () => {

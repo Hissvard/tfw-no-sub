@@ -65,10 +65,15 @@ function openHome(initial) {
     });
 }
 
-async function openPlayer({ video, audio, offset, captionLang, subtitles, game, debug }) {
-    const pair = { video, audio, offset, captionLang, subtitles, game };
+async function openPlayer({ video, audio, offset, captionLang, subtitles, showVoice, game, debug }) {
+    // `offset` is always between the video shown and the voice heard: 0 when both are the same upload.
+    const pair = { video, audio, offset, captionLang, subtitles, showVoice, game };
     const titles = { video: '', audio: '' };
     let lengthsChecked = false;
+    // The voice language's uploads, from the game's list once it has loaded.
+    let voices = {};
+    let voiceLanguage = null;
+    const shownVideo = () => (pair.showVoice ? pair.audio : pair.video);
     const shareUrl = () => new URL(pairHref(pair), document.baseURI).href;
 
     const view = new PlayerView(document.getElementById('player'), {
@@ -117,45 +122,79 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     }
 
     function showPair() {
-        view.showSources(pair);
+        view.showSources({ video: shownVideo(), audio: pair.audio });
         view.showOffset(pair.offset);
         view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
         history.replaceState(null, '', pairHref({ ...pair, debug }));
     }
 
-    /** Only for a video from a game's list, and only when the list has it in more than one language. */
-    async function offerVoiceLanguages() {
+    /** Only for a video from a game's list, whose languages the list knows. */
+    async function offerChoices() {
         let catalog;
         try {
             catalog = await loadCatalog(game);
         } catch {
-            view.hideVoiceLanguages();
+            view.hideChoices();
             return;
         }
-        const entry = catalog.pairs.find(candidate => candidate.picture.id === video);
-        const voices = entry?.voices ?? {};
-        const playing = Object.keys(voices).find(language => voices[language].id === pair.audio);
+        voices = catalog.pairs.find(candidate => candidate.picture.id === video)?.voices ?? {};
+        voiceLanguage = Object.keys(voices).find(language => voices[language].id === pair.audio) ?? null;
+        if (!voiceLanguage) {
+            view.hideChoices();
+            return;
+        }
+
+        showVideoChoice();
         const available = catalog.languages.filter(language => Object.hasOwn(voices, language));
-        if (playing && available.length > 1) {
-            view.showVoiceLanguages(available, playing, language => switchVoice(language, voices[language]));
+        if (available.length > 1) {
+            view.showVoiceLanguages(available, voiceLanguage, language => switchVoice(language));
         } else {
             view.hideVoiceLanguages();
         }
     }
 
-    function switchVoice(language, voice) {
+    function showVideoChoice() {
+        view.showVideoChoice(voiceLanguage, pair.showVoice ? 'voice' : 'picture', choice => switchVideo(choice === 'voice'));
+    }
+
+    /** The English upload is synced at the list's offset; the voice's own upload needs none. */
+    function switchVideo(showVoiceUpload) {
+        if (showVoiceUpload === pair.showVoice) {
+            return;
+        }
+        pair.showVoice = showVoiceUpload;
+        pair.offset = showVoiceUpload ? 0 : voices[voiceLanguage].offset;
+        titles.video = '';
+        resetLengthCheck();
+        engine.switchVideo(shownVideo(), pair.offset);
+        showVideoChoice();
+        showPair();
+    }
+
+    function switchVoice(language) {
         storePreferredLanguage(language);
         view.showVoiceLanguage(language);
+        const voice = voices[language];
         if (voice.id === pair.audio) {
             return;
         }
+        voiceLanguage = language;
         pair.audio = voice.id;
-        pair.offset = voice.offset;
+        pair.offset = pair.showVoice ? 0 : voice.offset;
         titles.audio = '';
+        resetLengthCheck();
+        if (pair.showVoice) {
+            titles.video = '';
+            engine.switchVideo(voice.id, pair.offset);
+        }
+        engine.switchAudio(voice.id, pair.offset);
+        showVideoChoice();
+        showPair();
+    }
+
+    function resetLengthCheck() {
         lengthsChecked = false;
         view.hideLengthWarning();
-        engine.switchAudio(voice.id, voice.offset);
-        showPair();
     }
 
     function fail(message) {
@@ -191,9 +230,9 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
 
     if (game) {
         view.showBackLink(listHrefFor(game), 'Back to the list');
-        view.showVoiceLanguagesLoading();
+        view.showChoicesLoading();
     }
-    view.showSources(pair);
+    view.showSources({ video: shownVideo(), audio });
     view.showOffset(offset);
     view.showEditHref(`${buildSearch(pair)}${EDIT_HASH}`);
     view.showVolume(readStoredVolume());
@@ -214,7 +253,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
 
     [players.video, players.audio] = await Promise.all([
         createPlayer(YT, 'video-player', {
-            videoId: video,
+            videoId: shownVideo(),
             playerVars: { ...commonVars, ...captionVars },
             events: {
                 onStateChange: event => {
@@ -249,7 +288,7 @@ async function openPlayer({ video, audio, offset, captionLang, subtitles, game, 
     checkLengths(players);
     view.markReady();
     if (game) {
-        offerVoiceLanguages();
+        offerChoices();
     }
 }
 
