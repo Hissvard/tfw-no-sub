@@ -4,6 +4,7 @@
     "type": "module",
     "scripts": {
         "start": "node scripts/dev-server.js",
+        "update": "node --env-file-if-exists=.env scripts/update.js",
         "test": "node --test \"tests/*.test.js\""
     }
 }

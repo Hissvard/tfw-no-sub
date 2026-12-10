@@ -92,7 +92,27 @@
       "pairCount": 712,
       "latest": "2026-12-09T09:00:19Z",
       "cover": "vD0ghiulGaY"
+    },
+    {
+      "slug": "ananta",
+      "name": "Ananta",
+      "languages": [
+        "jp"
+      ],
+      "pairCount": 9,
+      "latest": "2026-12-08T04:05:24Z",
+      "cover": "VnFwQQD3z1U"
+    },
+    {
+      "slug": "silverpalace",
+      "name": "Silver Palace",
+      "languages": [
+        "jp"
+      ],
+      "pairCount": 50,
+      "latest": "2026-12-10T10:00:16Z",
+      "cover": "-we0_Pa-39o"
     }
   ],
-  "updatedAt": "2026-12-10T14:17:25.439Z"
+  "updatedAt": "2026-12-10T14:55:13.368Z"
 }

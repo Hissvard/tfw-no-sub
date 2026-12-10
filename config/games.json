@@ -77,6 +77,22 @@
                 "jp": "@ArknightsStaff_JP",
                 "kr": "@Arknights_KR_Official"
             }
+        }, {
+            "slug": "ananta",
+            "name": "Ananta",
+            "picture": "@Ananta_Game",
+            "voice": {
+                "jp": "@Ananta_JPN"
+            },
+            "subtitles": true
+        }, {
+            "slug": "silverpalace",
+            "name": "Silver Palace",
+            "picture": "@SilverPalace-Official",
+            "voice": {
+                "jp": "@SilverPalace_JA"
+            },
+            "subtitles": true
         }
     ]
 }

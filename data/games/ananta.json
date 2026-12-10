@@ -1,0 +1,357 @@
+{
+  "slug": "ananta",
+  "name": "Ananta",
+  "subtitles": true,
+  "languages": [
+    "jp"
+  ],
+  "channels": {
+    "picture": {
+      "reference": "@Ananta_Game",
+      "id": "UCseZPfAfZtmZwQfqwcklMXA",
+      "title": "Ananta",
+      "uploadsPlaylistId": "UUseZPfAfZtmZwQfqwcklMXA"
+    },
+    "voices": {
+      "jp": {
+        "reference": "@Ananta_JPN",
+        "id": "UCKhpzSQtTl57DBAIRd-5bTQ",
+        "title": "無限大Ananta",
+        "uploadsPlaylistId": "UUKhpzSQtTl57DBAIRd-5bTQ"
+      }
+    }
+  },
+  "videos": {
+    "picture": {
+      "VnFwQQD3z1U": {
+        "title": "ANANTA Game Overview Trailer",
+        "publishedAt": "2026-12-08T04:05:24Z",
+        "duration": 493,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "MM60juTPkSM": {
+        "title": "ANANTA Launch Date Trailer | Global Release January 15th, 2027",
+        "publishedAt": "2026-08-25T18:21:28Z",
+        "duration": 180,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "XkN1jy9FGVg": {
+        "title": "Ananta | Gameplay Video",
+        "publishedAt": "2025-09-25T00:00:48Z",
+        "duration": 628,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "uYejjuRrLzw": {
+        "title": "ANANTA | Gameplay Trailer",
+        "publishedAt": "2025-09-23T02:00:57Z",
+        "duration": 441,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "mDJzNsiE-CA": {
+        "title": "#ananta Just snagged a rare shot of Cap!",
+        "publishedAt": "2024-12-06T02:00:34Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "n26InrperQE": {
+        "title": "ANANTA | Announce Trailer",
+        "publishedAt": "2024-12-05T02:00:02Z",
+        "duration": 136,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "r_Ze7iJtYb0": {
+        "title": "ANANTA | Teaser Trailer",
+        "publishedAt": "2024-11-29T02:00:25Z",
+        "duration": 49,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "z9py8e7ma7U": {
+        "title": "Project Mugen | Disclosure of Production Information",
+        "publishedAt": "2024-11-28T23:00:54Z",
+        "duration": 168,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "BrKlgI5eTYM": {
+        "title": "Project Mugen PV | Tomorrow and Surprises Come Together",
+        "publishedAt": "2024-11-28T22:00:06Z",
+        "duration": 180,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      }
+    },
+    "voices": {
+      "jp": {
+        "hfhZ5XqOK_A": {
+          "title": "『無限大ANANTA』ゲーム紹介トレーラー",
+          "publishedAt": "2026-12-08T04:45:40Z",
+          "duration": 493,
+          "captions": false
+        },
+        "QMyhhKJq_l4": {
+          "title": "『無限大ANANTA』リリース日発表PV丨27年1月15日グローバルリリース",
+          "publishedAt": "2026-08-25T18:15:39Z",
+          "duration": 180,
+          "captions": false
+        },
+        "DYyF1mx9LJo": {
+          "title": "無限大ANANTA | TGS2025振り返り動画",
+          "publishedAt": "2025-09-29T10:00:23Z",
+          "duration": 54,
+          "captions": false
+        },
+        "WIdyuR3wdWk": {
+          "title": "無限大ANANTA | 実機プレイ映像",
+          "publishedAt": "2025-09-25T00:00:39Z",
+          "duration": 628,
+          "captions": false
+        },
+        "BCLKQCylA30": {
+          "title": "無限大ANANTA | ゲームプレイトレーラー",
+          "publishedAt": "2025-09-23T02:00:16Z",
+          "duration": 441,
+          "captions": false
+        },
+        "U1GJ8UKpBIs": {
+          "title": "#ananta #無限大Ananta キャプテンのレア写真GET！",
+          "publishedAt": "2024-12-06T02:00:14Z",
+          "duration": 11,
+          "captions": false
+        },
+        "FaMiWvXntlk": {
+          "title": "無限大 | アナウンストレーラー",
+          "publishedAt": "2024-12-05T02:00:06Z",
+          "duration": 136,
+          "captions": true
+        },
+        "9XrFh2V1eLI": {
+          "title": "無限大Ananta | ティザートレーラー",
+          "publishedAt": "2024-11-29T02:00:05Z",
+          "duration": 49,
+          "captions": false
+        },
+        "6ajpeFL1A14": {
+          "title": "『Project Mugen』 | 製作情報公開",
+          "publishedAt": "2024-11-28T23:00:09Z",
+          "duration": 168,
+          "captions": false
+        },
+        "22PAwIepV_U": {
+          "title": "『PROJECT MUGEN』PV初公開 | 「明日は常に予想外のこととともに!」",
+          "publishedAt": "2024-11-28T22:00:00Z",
+          "duration": 180,
+          "captions": false
+        }
+      }
+    }
+  },
+  "unavailable": [],
+  "pairs": [
+    {
+      "picture": {
+        "id": "VnFwQQD3z1U",
+        "title": "ANANTA Game Overview Trailer",
+        "publishedAt": "2026-12-08T04:05:24Z",
+        "duration": 493,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "hfhZ5XqOK_A",
+          "title": "『無限大ANANTA』ゲーム紹介トレーラー",
+          "publishedAt": "2026-12-08T04:45:40Z",
+          "duration": 493,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "MM60juTPkSM",
+        "title": "ANANTA Launch Date Trailer | Global Release January 15th, 2027",
+        "publishedAt": "2026-08-25T18:21:28Z",
+        "duration": 180,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QMyhhKJq_l4",
+          "title": "『無限大ANANTA』リリース日発表PV丨27年1月15日グローバルリリース",
+          "publishedAt": "2026-08-25T18:15:39Z",
+          "duration": 180,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "XkN1jy9FGVg",
+        "title": "Ananta | Gameplay Video",
+        "publishedAt": "2025-09-25T00:00:48Z",
+        "duration": 628,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "WIdyuR3wdWk",
+          "title": "無限大ANANTA | 実機プレイ映像",
+          "publishedAt": "2025-09-25T00:00:39Z",
+          "duration": 628,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "uYejjuRrLzw",
+        "title": "ANANTA | Gameplay Trailer",
+        "publishedAt": "2025-09-23T02:00:57Z",
+        "duration": 441,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "BCLKQCylA30",
+          "title": "無限大ANANTA | ゲームプレイトレーラー",
+          "publishedAt": "2025-09-23T02:00:16Z",
+          "duration": 441,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "mDJzNsiE-CA",
+        "title": "#ananta Just snagged a rare shot of Cap!",
+        "publishedAt": "2024-12-06T02:00:34Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "U1GJ8UKpBIs",
+          "title": "#ananta #無限大Ananta キャプテンのレア写真GET！",
+          "publishedAt": "2024-12-06T02:00:14Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "n26InrperQE",
+        "title": "ANANTA | Announce Trailer",
+        "publishedAt": "2024-12-05T02:00:02Z",
+        "duration": 136,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "FaMiWvXntlk",
+          "title": "無限大 | アナウンストレーラー",
+          "publishedAt": "2024-12-05T02:00:06Z",
+          "duration": 136,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "r_Ze7iJtYb0",
+        "title": "ANANTA | Teaser Trailer",
+        "publishedAt": "2024-11-29T02:00:25Z",
+        "duration": 49,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "9XrFh2V1eLI",
+          "title": "無限大Ananta | ティザートレーラー",
+          "publishedAt": "2024-11-29T02:00:05Z",
+          "duration": 49,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "z9py8e7ma7U",
+        "title": "Project Mugen | Disclosure of Production Information",
+        "publishedAt": "2024-11-28T23:00:54Z",
+        "duration": 168,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "6ajpeFL1A14",
+          "title": "『Project Mugen』 | 製作情報公開",
+          "publishedAt": "2024-11-28T23:00:09Z",
+          "duration": 168,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "BrKlgI5eTYM",
+        "title": "Project Mugen PV | Tomorrow and Surprises Come Together",
+        "publishedAt": "2024-11-28T22:00:06Z",
+        "duration": 180,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "22PAwIepV_U",
+          "title": "『PROJECT MUGEN』PV初公開 | 「明日は常に予想外のこととともに!」",
+          "publishedAt": "2024-11-28T22:00:00Z",
+          "duration": 180,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-12-10T14:55:05.234Z"
+}

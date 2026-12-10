@@ -1,0 +1,1832 @@
+{
+  "slug": "silverpalace",
+  "name": "Silver Palace",
+  "subtitles": true,
+  "languages": [
+    "jp"
+  ],
+  "channels": {
+    "picture": {
+      "reference": "@SilverPalace-Official",
+      "id": "UC53zdVfeiX0CSqm-pwol-3A",
+      "title": "Silver Palace",
+      "uploadsPlaylistId": "UU53zdVfeiX0CSqm-pwol-3A"
+    },
+    "voices": {
+      "jp": {
+        "reference": "@SilverPalace_JA",
+        "id": "UCPExL9t6aDyF7rT4NEtiPZw",
+        "title": "白銀の城-公式",
+        "uploadsPlaylistId": "UUPExL9t6aDyF7rT4NEtiPZw"
+      }
+    }
+  },
+  "videos": {
+    "picture": {
+      "-we0_Pa-39o": {
+        "title": "Silverium Pegasus: Nightstride Demo",
+        "publishedAt": "2026-12-10T10:00:16Z",
+        "duration": 38,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "oreTsIkfwq0": {
+        "title": "Silver Palace | Official Launch Special Video - Beyond the Curtain",
+        "publishedAt": "2026-12-10T03:00:20Z",
+        "duration": 103,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "8LuWP3_1xC4": {
+        "title": "Hidden Pages | The Final Journey Mystery",
+        "publishedAt": "2026-12-08T03:30:36Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "CvIycOsxBM8": {
+        "title": "Hidden Pages | The Burning Stone Mystery",
+        "publishedAt": "2026-12-06T03:30:39Z",
+        "duration": 17,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "R9ujlQyw9hg": {
+        "title": "Silver Palace | House of Greed Promotional Trailer - A Pact Signed in Greed",
+        "publishedAt": "2026-12-06T02:00:39Z",
+        "duration": 150,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "HzGn6Ywz0Sk": {
+        "title": "Silver Palace | Official Launch Special Preview",
+        "publishedAt": "2026-12-05T12:12:58Z",
+        "duration": 5431,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "Io-wGafft84": {
+        "title": "Silver Palace | Version 1.0 Trailer - Burned to Cinders",
+        "publishedAt": "2026-12-05T11:30:33Z",
+        "duration": 176,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "w66RUZvAPgM": {
+        "title": "Hidden Pages | The Bloodbath Mystery",
+        "publishedAt": "2026-12-04T03:30:06Z",
+        "duration": 17,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "LCe_aloqHbM": {
+        "title": "Hidden Pages | The Love and Death Mystery",
+        "publishedAt": "2026-12-01T03:30:16Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "r7Ek-isivuk": {
+        "title": "Hidden Pages | The Unrecognised Gear Mystery",
+        "publishedAt": "2026-11-30T03:30:22Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "m3u_pNMr9-I": {
+        "title": "Hidden Pages | The Scaled Sojourner Mystery",
+        "publishedAt": "2026-11-29T03:30:09Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "0f81JRlfDEg": {
+        "title": "Silver Palace | Lore Trailer - The Opening of a Fairy Tale",
+        "publishedAt": "2026-11-27T03:00:17Z",
+        "duration": 177,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "dq6IOKZw6nE": {
+        "title": "Hidden Pages | The Silent Rain Mystery",
+        "publishedAt": "2026-11-26T03:30:36Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "Ef-XmdduWok": {
+        "title": "Hidden Pages | The Clever Tricks Mystery",
+        "publishedAt": "2026-11-24T03:30:14Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "RkB5i6PvwJ4": {
+        "title": "Hidden Pages | The Adolescence Mystery",
+        "publishedAt": "2026-11-22T03:30:18Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "ZcDBkBs7J6g": {
+        "title": "Silver Palace | Cynthia II Character Trailer - To the Moonlit Court",
+        "publishedAt": "2026-11-12T03:00:20Z",
+        "duration": 146,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "ooik-NFEYRY": {
+        "title": "Hidden Pages | The Daydream Mystery",
+        "publishedAt": "2026-11-11T03:30:33Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "w_ozRoQ4tDQ": {
+        "title": "Hidden Pages | The Ordinance Mystery",
+        "publishedAt": "2026-11-10T03:30:05Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "d9UavBwEqYw": {
+        "title": "Hidden Pages | The Flashbulb Mystery",
+        "publishedAt": "2026-11-09T03:30:32Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "b8KzcX_peqs": {
+        "title": "Hidden Pages | The Office Mystery",
+        "publishedAt": "2026-11-08T03:30:19Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "GVcOdmRugBk": {
+        "title": "Silver Palace | gamescom asia x Thailand Game Show 2026 Highlights",
+        "publishedAt": "2026-11-07T09:00:02Z",
+        "duration": 90,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "poJFBBF8rnY": {
+        "title": "Hidden Pages | The Ivory Tower Mystery",
+        "publishedAt": "2026-11-07T03:30:08Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "aPdFyArmMUE": {
+        "title": "Hidden Pages | The Would-Be Adult Mystery",
+        "publishedAt": "2026-11-06T03:30:23Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "8jLgmoY1Z_A": {
+        "title": "Hidden Pages | The Heart Rate Mystery",
+        "publishedAt": "2026-11-05T03:30:28Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "qk5pR5im4cU": {
+        "title": "Hidden Pages | The Formalism Mystery",
+        "publishedAt": "2026-11-04T03:30:31Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "mmvOmNaBZAc": {
+        "title": "Hidden Pages | The Duplicity Mystery",
+        "publishedAt": "2026-11-03T03:30:13Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "_jgw-zHYyTw": {
+        "title": "Hidden Pages | The Curiosity Mystery",
+        "publishedAt": "2026-11-01T03:30:16Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "HdbINn5ciIs": {
+        "title": "Global Launch on December 14th丨Silver Palace Gratia Character Trailer - The Foolish and the Brave",
+        "publishedAt": "2026-10-31T04:00:11Z",
+        "duration": 183,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "aR_OE6R1_gA": {
+        "title": "Hidden Pages | The Chivalry Mystery",
+        "publishedAt": "2026-10-30T04:00:24Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "X613mQHuQaA": {
+        "title": "Hidden Pages | The Doppelganger Mystery",
+        "publishedAt": "2026-10-29T12:00:30Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "recZ0bY7Jm0": {
+        "title": "Silver Palace gamescom 2026 Highlights",
+        "publishedAt": "2026-09-01T09:00:28Z",
+        "duration": 80,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "hDHFxsh02aE": {
+        "title": "Silver Palace | gamescom 2026 Special Trailer - The Price of Truth",
+        "publishedAt": "2026-08-26T02:00:07Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "TN_yBuZT-2o": {
+        "title": "Character Title Page | Cynthia II (Luna's Scion)",
+        "publishedAt": "2026-08-09T03:00:23Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "IPdABTxYWLQ": {
+        "title": "Character Title Page | Argos (Bartender)",
+        "publishedAt": "2026-08-06T03:00:18Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "6OyB8Jcq-AY": {
+        "title": "Character Title Page | Lorin (Chief Inspector)",
+        "publishedAt": "2026-08-02T03:00:16Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "iKVbFuFFerA": {
+        "title": "Character Title Page | Firtho (Doctor)",
+        "publishedAt": "2026-07-30T03:00:35Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "04Xw-jp35FU": {
+        "title": "Character Title Page | Cinderella",
+        "publishedAt": "2026-07-25T03:00:36Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "8H3IwL4xGAQ": {
+        "title": "Character Title Page | Alf (Maid)",
+        "publishedAt": "2026-07-22T03:00:24Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "rJHb4h-mJ7k": {
+        "title": "Silver Palace x Japan Expo 2026 Highlights",
+        "publishedAt": "2026-07-17T11:00:31Z",
+        "duration": 69,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "4iPfFHUC4lY": {
+        "title": "Character Title Page | Gucia (Apprentice)",
+        "publishedAt": "2026-07-17T03:00:06Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "Q_HizzbGSnI": {
+        "title": "Character Title Page | Captain Kaboom (Technician)",
+        "publishedAt": "2026-07-16T03:00:22Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "N76htQPPlIE": {
+        "title": "Character Title Page | Grimm (Journalist)",
+        "publishedAt": "2026-07-15T03:00:11Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "3ydwE3xKsWw": {
+        "title": "Silver Palace x Anime Expo 2026 Highlights",
+        "publishedAt": "2026-07-10T03:00:05Z",
+        "duration": 66,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "4DLO3ya4lmA": {
+        "title": "Character Title Page | Bentham (Secretary)",
+        "publishedAt": "2026-07-09T03:00:11Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "wcOJawwfxpc": {
+        "title": "Character Title Page | Rex (Superintendent)",
+        "publishedAt": "2026-07-08T03:00:38Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "LYQqNjZA41E": {
+        "title": "Character Title Page | Red Rose (Dancer)",
+        "publishedAt": "2026-07-06T03:00:19Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "MuxaQSCldAI": {
+        "title": "Character Title Page | Gratia (Knight)",
+        "publishedAt": "2026-07-05T03:00:02Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "R_uMlxlMQTc": {
+        "title": "Character Title Page | Detective",
+        "publishedAt": "2026-07-04T03:00:03Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "V4IdfukESCk": {
+        "title": "Character Title Page | Detective",
+        "publishedAt": "2026-07-04T03:00:01Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "ofTnT5Bk1_Y": {
+        "title": "Silver Palace丨Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
+        "publishedAt": "2026-07-02T11:45:14Z",
+        "duration": 170,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "5kn2PqGuhY4": {
+        "title": "Silver Palace丨Dichotomy Beta Test Trailer - Black Knights' Tango",
+        "publishedAt": "2026-06-26T02:00:06Z",
+        "duration": 170,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "ySF0oEP_aA4": {
+        "title": "Silver Palace丨Monotype Beta Test Gameplay Showcase",
+        "publishedAt": "2026-01-08T06:00:53Z",
+        "duration": 345,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "H_mgS0oQQM0": {
+        "title": "Silver Palace丨Monotype Beta Test Trailer",
+        "publishedAt": "2025-12-19T02:00:30Z",
+        "duration": 121,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "EIUa74hDJiQ": {
+        "title": "Silver Palace Gameplay Showcase",
+        "publishedAt": "2025-05-13T02:05:00Z",
+        "duration": 656,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "ELC4r7fbKEQ": {
+        "title": "Silver Palace Trailer | The Golden Age of Detectives",
+        "publishedAt": "2025-05-13T02:00:23Z",
+        "duration": 179,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      }
+    },
+    "voices": {
+      "jp": {
+        "brxMgBVxwVk": {
+          "title": "シルバー馬・ノクス　プレイ映像",
+          "publishedAt": "2026-12-10T10:00:18Z",
+          "duration": 38,
+          "captions": false
+        },
+        "Hx3nK3cFAYc": {
+          "title": "『白銀の城』リリース記念特別映像 | 幕の向こう",
+          "publishedAt": "2026-12-10T03:00:06Z",
+          "duration": 103,
+          "captions": false
+        },
+        "vZT5ZUyChts": {
+          "title": "隠されたページ｜「生きて還らぬ者の謎」",
+          "publishedAt": "2026-12-08T03:30:07Z",
+          "duration": 16,
+          "captions": false
+        },
+        "sK0i064NIGU": {
+          "title": "隠されたページ｜「石中を流れる炎の謎」",
+          "publishedAt": "2026-12-06T03:30:02Z",
+          "duration": 17,
+          "captions": false
+        },
+        "XxqA3S4DNNM": {
+          "title": "『白銀の城』「貪欲の館」PV｜貪欲の契り",
+          "publishedAt": "2026-12-06T02:00:28Z",
+          "duration": 151,
+          "captions": true
+        },
+        "n80tj_rEExg": {
+          "title": "『白銀の城』| リリース直前特別番組",
+          "publishedAt": "2026-12-05T12:12:09Z",
+          "duration": 5561,
+          "captions": false
+        },
+        "n7gpK0DIXD4": {
+          "title": "『白銀の城』Ver.1.0 PV | 灰へと還るシンデレラ",
+          "publishedAt": "2026-12-05T11:30:32Z",
+          "duration": 176,
+          "captions": true
+        },
+        "evjqpdB9sZA": {
+          "title": "隠されたページ｜「血の洗礼の謎」",
+          "publishedAt": "2026-12-04T03:30:22Z",
+          "duration": 17,
+          "captions": false
+        },
+        "wtZv6OCgi-k": {
+          "title": "隠されたページ｜「愛と死の謎」",
+          "publishedAt": "2026-12-01T03:30:29Z",
+          "duration": 10,
+          "captions": false
+        },
+        "ghMLGxAbCIc": {
+          "title": "隠されたページ｜「隠された歯車の謎」",
+          "publishedAt": "2026-11-30T03:30:03Z",
+          "duration": 10,
+          "captions": false
+        },
+        "JXlzF7iyn0s": {
+          "title": "隠されたページ｜「さすらう異形の謎」",
+          "publishedAt": "2026-11-29T03:30:13Z",
+          "duration": 10,
+          "captions": false
+        },
+        "ybCTLs5LOdk": {
+          "title": "『白銀の城』世界観PV | 童話の始まり",
+          "publishedAt": "2026-11-27T03:00:08Z",
+          "duration": 177,
+          "captions": true
+        },
+        "QHrM5rHo5lU": {
+          "title": "隠されたページ｜「音なき雨の謎」",
+          "publishedAt": "2026-11-26T03:30:17Z",
+          "duration": 10,
+          "captions": false
+        },
+        "2ML4zqDUpa0": {
+          "title": "隠されたページ｜「ちゃっかりの謎」",
+          "publishedAt": "2026-11-24T03:30:36Z",
+          "duration": 10,
+          "captions": false
+        },
+        "KrwKjbKCbnA": {
+          "title": "隠されたページ｜「思春期の謎」",
+          "publishedAt": "2026-11-22T03:30:17Z",
+          "duration": 10,
+          "captions": false
+        },
+        "BDYVgdHKeRE": {
+          "title": "『白銀の城』キャラクターPV |「シンシア2世」：月下の都へ",
+          "publishedAt": "2026-11-12T03:00:34Z",
+          "duration": 146,
+          "captions": true
+        },
+        "Kdoe3aCVPVg": {
+          "title": "隠されたページ｜「白昼夢の謎」",
+          "publishedAt": "2026-11-11T03:30:07Z",
+          "duration": 10,
+          "captions": false
+        },
+        "4P69TBGfZms": {
+          "title": "隠されたページ｜「秩序と罰の謎」",
+          "publishedAt": "2026-11-10T03:30:35Z",
+          "duration": 10,
+          "captions": false
+        },
+        "Z6iJHcAAZj4": {
+          "title": "隠されたページ｜「フラッシュの謎」",
+          "publishedAt": "2026-11-09T03:30:08Z",
+          "duration": 10,
+          "captions": false
+        },
+        "awroEgNV6Ng": {
+          "title": "隠されたページ｜「オフィスの謎」",
+          "publishedAt": "2026-11-08T03:30:18Z",
+          "duration": 10,
+          "captions": false
+        },
+        "5g0SKILLAkU": {
+          "title": "隠されたページ｜「象牙の塔の謎」",
+          "publishedAt": "2026-11-07T03:30:02Z",
+          "duration": 10,
+          "captions": false
+        },
+        "OENNcACw7TA": {
+          "title": "隠されたページ｜「早熟な子どもの謎」",
+          "publishedAt": "2026-11-06T03:30:18Z",
+          "duration": 10,
+          "captions": false
+        },
+        "qc2hljOrj90": {
+          "title": "隠されたページ｜「心拍数の謎」",
+          "publishedAt": "2026-11-05T03:30:09Z",
+          "duration": 10,
+          "captions": false
+        },
+        "PaWWSJ2kptM": {
+          "title": "隠されたページ｜「形式主義の謎」",
+          "publishedAt": "2026-11-04T03:30:24Z",
+          "duration": 10,
+          "captions": false
+        },
+        "o8Y-Oo30j7c": {
+          "title": "隠されたページ｜「偽心の謎」",
+          "publishedAt": "2026-11-03T03:30:20Z",
+          "duration": 10,
+          "captions": false
+        },
+        "18OofVM96wo": {
+          "title": "隠されたページ｜「探求者の謎」",
+          "publishedAt": "2026-11-01T03:30:35Z",
+          "duration": 10,
+          "captions": false
+        },
+        "qt1L3hLmi0k": {
+          "title": "12月14日リリース|『白銀の城』キャラクターPV |「クラティ」：愚者と勇者",
+          "publishedAt": "2026-10-31T04:00:24Z",
+          "duration": 183,
+          "captions": true
+        },
+        "AwDsTqBoYaM": {
+          "title": "隠されたページ｜「騎士道精神の謎」",
+          "publishedAt": "2026-10-30T04:00:32Z",
+          "duration": 10,
+          "captions": false
+        },
+        "F8awefbmaoU": {
+          "title": "隠されたページ｜「鏡に映る二人の謎」",
+          "publishedAt": "2026-10-29T12:00:11Z",
+          "duration": 10,
+          "captions": false
+        },
+        "x6-6LwUzEn0": {
+          "title": "『白銀の城』| gamescom 2026 スペシャルトレーラー：真実の代償",
+          "publishedAt": "2026-08-26T02:00:27Z",
+          "duration": 90,
+          "captions": true
+        },
+        "6y5QvUVGLEg": {
+          "title": "キャラクター |「シンシア2世・令嬢」",
+          "publishedAt": "2026-08-09T03:00:31Z",
+          "duration": 18,
+          "captions": false
+        },
+        "FrwNwrfwmM4": {
+          "title": "キャラクター |「アーガス・バーテンダー」",
+          "publishedAt": "2026-08-06T03:00:33Z",
+          "duration": 16,
+          "captions": false
+        },
+        "MrK-d50vUgs": {
+          "title": "キャラクター |「ローレン・警視長」",
+          "publishedAt": "2026-08-02T03:00:05Z",
+          "duration": 17,
+          "captions": false
+        },
+        "DFqMJqaaWFg": {
+          "title": "キャラクター |「ファソ・医者」",
+          "publishedAt": "2026-07-30T03:00:16Z",
+          "duration": 18,
+          "captions": false
+        },
+        "cY0fJ2cP-PE": {
+          "title": "キャラクター |「シンデレラ」",
+          "publishedAt": "2026-07-25T03:00:14Z",
+          "duration": 17,
+          "captions": false
+        },
+        "Yci0ckMtYgU": {
+          "title": "キャラクター |「フウ・メイド」",
+          "publishedAt": "2026-07-22T03:00:36Z",
+          "duration": 19,
+          "captions": false
+        },
+        "IT-mnik3Jo0": {
+          "title": "キャラクター |「グシア・見習い」",
+          "publishedAt": "2026-07-17T03:00:33Z",
+          "duration": 20,
+          "captions": false
+        },
+        "8ziJi4sh--4": {
+          "title": "キャラクター |「クランク隊長・修理工」",
+          "publishedAt": "2026-07-16T03:00:05Z",
+          "duration": 13,
+          "captions": false
+        },
+        "QSZ_fHYB5bI": {
+          "title": "キャラクター |「グリム・記者」",
+          "publishedAt": "2026-07-15T03:00:32Z",
+          "duration": 17,
+          "captions": false
+        },
+        "ac3KJabD1Lc": {
+          "title": "キャラクター |「ベリンダ・秘書」",
+          "publishedAt": "2026-07-09T03:00:27Z",
+          "duration": 19,
+          "captions": false
+        },
+        "73D67-1mkcI": {
+          "title": "キャラクター |「レックス・監察官」",
+          "publishedAt": "2026-07-08T03:00:11Z",
+          "duration": 13,
+          "captions": false
+        },
+        "8qvt4Wd4fgs": {
+          "title": "キャラクター |「レッドローズ・ダンサー」",
+          "publishedAt": "2026-07-06T03:00:27Z",
+          "duration": 16,
+          "captions": false
+        },
+        "E1zHRe5opt8": {
+          "title": "キャラクター |「クラティ・騎士」",
+          "publishedAt": "2026-07-05T03:00:39Z",
+          "duration": 16,
+          "captions": false
+        },
+        "IsUGmQ5ukw8": {
+          "title": "キャラクター |「探偵」",
+          "publishedAt": "2026-07-04T03:00:36Z",
+          "duration": 20,
+          "captions": false
+        },
+        "rTs21IZPl4Y": {
+          "title": "キャラクター |「探偵」",
+          "publishedAt": "2026-07-04T03:00:23Z",
+          "duration": 17,
+          "captions": false
+        },
+        "DWBjNn4_aEg": {
+          "title": "『白銀の城』|「二分法テスト」ゲームプレイPV：『鴉と薔薇』",
+          "publishedAt": "2026-07-02T11:45:20Z",
+          "duration": 170,
+          "captions": true
+        },
+        "BDpFj7nAtzU": {
+          "title": "『白銀の城』|「二分法テスト」PV：ブラックナイツ・タンゴ",
+          "publishedAt": "2026-06-26T02:00:21Z",
+          "duration": 170,
+          "captions": true
+        },
+        "7K-YtjMoxoQ": {
+          "title": "『白銀の城』|「同一律テスト」ゲームプレイ紹介",
+          "publishedAt": "2026-01-08T06:00:07Z",
+          "duration": 345,
+          "captions": false
+        },
+        "-YFfU3lFOpk": {
+          "title": "『白銀の城』|「同一律テスト」PV",
+          "publishedAt": "2025-12-19T02:00:01Z",
+          "duration": 121,
+          "captions": true
+        },
+        "uVF1kmNPdbk": {
+          "title": "「白銀の城」ゲームプレイ",
+          "publishedAt": "2025-05-13T02:05:00Z",
+          "duration": 656,
+          "captions": true
+        },
+        "Qqa2e_05h84": {
+          "title": "「白銀の城」Trailer丨探偵の黄金時代",
+          "publishedAt": "2025-05-13T02:00:23Z",
+          "duration": 179,
+          "captions": true
+        }
+      }
+    }
+  },
+  "unavailable": [],
+  "pairs": [
+    {
+      "picture": {
+        "id": "-we0_Pa-39o",
+        "title": "Silverium Pegasus: Nightstride Demo",
+        "publishedAt": "2026-12-10T10:00:16Z",
+        "duration": 38,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "brxMgBVxwVk",
+          "title": "シルバー馬・ノクス　プレイ映像",
+          "publishedAt": "2026-12-10T10:00:18Z",
+          "duration": 38,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "oreTsIkfwq0",
+        "title": "Silver Palace | Official Launch Special Video - Beyond the Curtain",
+        "publishedAt": "2026-12-10T03:00:20Z",
+        "duration": 103,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Hx3nK3cFAYc",
+          "title": "『白銀の城』リリース記念特別映像 | 幕の向こう",
+          "publishedAt": "2026-12-10T03:00:06Z",
+          "duration": 103,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "8LuWP3_1xC4",
+        "title": "Hidden Pages | The Final Journey Mystery",
+        "publishedAt": "2026-12-08T03:30:36Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "vZT5ZUyChts",
+          "title": "隠されたページ｜「生きて還らぬ者の謎」",
+          "publishedAt": "2026-12-08T03:30:07Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "CvIycOsxBM8",
+        "title": "Hidden Pages | The Burning Stone Mystery",
+        "publishedAt": "2026-12-06T03:30:39Z",
+        "duration": 17,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "sK0i064NIGU",
+          "title": "隠されたページ｜「石中を流れる炎の謎」",
+          "publishedAt": "2026-12-06T03:30:02Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "R9ujlQyw9hg",
+        "title": "Silver Palace | House of Greed Promotional Trailer - A Pact Signed in Greed",
+        "publishedAt": "2026-12-06T02:00:39Z",
+        "duration": 150,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "XxqA3S4DNNM",
+          "title": "『白銀の城』「貪欲の館」PV｜貪欲の契り",
+          "publishedAt": "2026-12-06T02:00:28Z",
+          "duration": 151,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Io-wGafft84",
+        "title": "Silver Palace | Version 1.0 Trailer - Burned to Cinders",
+        "publishedAt": "2026-12-05T11:30:33Z",
+        "duration": 176,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "n7gpK0DIXD4",
+          "title": "『白銀の城』Ver.1.0 PV | 灰へと還るシンデレラ",
+          "publishedAt": "2026-12-05T11:30:32Z",
+          "duration": 176,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "w66RUZvAPgM",
+        "title": "Hidden Pages | The Bloodbath Mystery",
+        "publishedAt": "2026-12-04T03:30:06Z",
+        "duration": 17,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "evjqpdB9sZA",
+          "title": "隠されたページ｜「血の洗礼の謎」",
+          "publishedAt": "2026-12-04T03:30:22Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "LCe_aloqHbM",
+        "title": "Hidden Pages | The Love and Death Mystery",
+        "publishedAt": "2026-12-01T03:30:16Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "wtZv6OCgi-k",
+          "title": "隠されたページ｜「愛と死の謎」",
+          "publishedAt": "2026-12-01T03:30:29Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "r7Ek-isivuk",
+        "title": "Hidden Pages | The Unrecognised Gear Mystery",
+        "publishedAt": "2026-11-30T03:30:22Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ghMLGxAbCIc",
+          "title": "隠されたページ｜「隠された歯車の謎」",
+          "publishedAt": "2026-11-30T03:30:03Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "m3u_pNMr9-I",
+        "title": "Hidden Pages | The Scaled Sojourner Mystery",
+        "publishedAt": "2026-11-29T03:30:09Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "JXlzF7iyn0s",
+          "title": "隠されたページ｜「さすらう異形の謎」",
+          "publishedAt": "2026-11-29T03:30:13Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "0f81JRlfDEg",
+        "title": "Silver Palace | Lore Trailer - The Opening of a Fairy Tale",
+        "publishedAt": "2026-11-27T03:00:17Z",
+        "duration": 177,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ybCTLs5LOdk",
+          "title": "『白銀の城』世界観PV | 童話の始まり",
+          "publishedAt": "2026-11-27T03:00:08Z",
+          "duration": 177,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "dq6IOKZw6nE",
+        "title": "Hidden Pages | The Silent Rain Mystery",
+        "publishedAt": "2026-11-26T03:30:36Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QHrM5rHo5lU",
+          "title": "隠されたページ｜「音なき雨の謎」",
+          "publishedAt": "2026-11-26T03:30:17Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Ef-XmdduWok",
+        "title": "Hidden Pages | The Clever Tricks Mystery",
+        "publishedAt": "2026-11-24T03:30:14Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "2ML4zqDUpa0",
+          "title": "隠されたページ｜「ちゃっかりの謎」",
+          "publishedAt": "2026-11-24T03:30:36Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "RkB5i6PvwJ4",
+        "title": "Hidden Pages | The Adolescence Mystery",
+        "publishedAt": "2026-11-22T03:30:18Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "KrwKjbKCbnA",
+          "title": "隠されたページ｜「思春期の謎」",
+          "publishedAt": "2026-11-22T03:30:17Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ZcDBkBs7J6g",
+        "title": "Silver Palace | Cynthia II Character Trailer - To the Moonlit Court",
+        "publishedAt": "2026-11-12T03:00:20Z",
+        "duration": 146,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "BDYVgdHKeRE",
+          "title": "『白銀の城』キャラクターPV |「シンシア2世」：月下の都へ",
+          "publishedAt": "2026-11-12T03:00:34Z",
+          "duration": 146,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ooik-NFEYRY",
+        "title": "Hidden Pages | The Daydream Mystery",
+        "publishedAt": "2026-11-11T03:30:33Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Kdoe3aCVPVg",
+          "title": "隠されたページ｜「白昼夢の謎」",
+          "publishedAt": "2026-11-11T03:30:07Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "w_ozRoQ4tDQ",
+        "title": "Hidden Pages | The Ordinance Mystery",
+        "publishedAt": "2026-11-10T03:30:05Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "4P69TBGfZms",
+          "title": "隠されたページ｜「秩序と罰の謎」",
+          "publishedAt": "2026-11-10T03:30:35Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "d9UavBwEqYw",
+        "title": "Hidden Pages | The Flashbulb Mystery",
+        "publishedAt": "2026-11-09T03:30:32Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Z6iJHcAAZj4",
+          "title": "隠されたページ｜「フラッシュの謎」",
+          "publishedAt": "2026-11-09T03:30:08Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "b8KzcX_peqs",
+        "title": "Hidden Pages | The Office Mystery",
+        "publishedAt": "2026-11-08T03:30:19Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "awroEgNV6Ng",
+          "title": "隠されたページ｜「オフィスの謎」",
+          "publishedAt": "2026-11-08T03:30:18Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "poJFBBF8rnY",
+        "title": "Hidden Pages | The Ivory Tower Mystery",
+        "publishedAt": "2026-11-07T03:30:08Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "5g0SKILLAkU",
+          "title": "隠されたページ｜「象牙の塔の謎」",
+          "publishedAt": "2026-11-07T03:30:02Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "aPdFyArmMUE",
+        "title": "Hidden Pages | The Would-Be Adult Mystery",
+        "publishedAt": "2026-11-06T03:30:23Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "OENNcACw7TA",
+          "title": "隠されたページ｜「早熟な子どもの謎」",
+          "publishedAt": "2026-11-06T03:30:18Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "8jLgmoY1Z_A",
+        "title": "Hidden Pages | The Heart Rate Mystery",
+        "publishedAt": "2026-11-05T03:30:28Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "qc2hljOrj90",
+          "title": "隠されたページ｜「心拍数の謎」",
+          "publishedAt": "2026-11-05T03:30:09Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "qk5pR5im4cU",
+        "title": "Hidden Pages | The Formalism Mystery",
+        "publishedAt": "2026-11-04T03:30:31Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "PaWWSJ2kptM",
+          "title": "隠されたページ｜「形式主義の謎」",
+          "publishedAt": "2026-11-04T03:30:24Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "mmvOmNaBZAc",
+        "title": "Hidden Pages | The Duplicity Mystery",
+        "publishedAt": "2026-11-03T03:30:13Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "o8Y-Oo30j7c",
+          "title": "隠されたページ｜「偽心の謎」",
+          "publishedAt": "2026-11-03T03:30:20Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "_jgw-zHYyTw",
+        "title": "Hidden Pages | The Curiosity Mystery",
+        "publishedAt": "2026-11-01T03:30:16Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "18OofVM96wo",
+          "title": "隠されたページ｜「探求者の謎」",
+          "publishedAt": "2026-11-01T03:30:35Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "HdbINn5ciIs",
+        "title": "Global Launch on December 14th丨Silver Palace Gratia Character Trailer - The Foolish and the Brave",
+        "publishedAt": "2026-10-31T04:00:11Z",
+        "duration": 183,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "qt1L3hLmi0k",
+          "title": "12月14日リリース|『白銀の城』キャラクターPV |「クラティ」：愚者と勇者",
+          "publishedAt": "2026-10-31T04:00:24Z",
+          "duration": 183,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "aR_OE6R1_gA",
+        "title": "Hidden Pages | The Chivalry Mystery",
+        "publishedAt": "2026-10-30T04:00:24Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "AwDsTqBoYaM",
+          "title": "隠されたページ｜「騎士道精神の謎」",
+          "publishedAt": "2026-10-30T04:00:32Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "X613mQHuQaA",
+        "title": "Hidden Pages | The Doppelganger Mystery",
+        "publishedAt": "2026-10-29T12:00:30Z",
+        "duration": 10,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "F8awefbmaoU",
+          "title": "隠されたページ｜「鏡に映る二人の謎」",
+          "publishedAt": "2026-10-29T12:00:11Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "hDHFxsh02aE",
+        "title": "Silver Palace | gamescom 2026 Special Trailer - The Price of Truth",
+        "publishedAt": "2026-08-26T02:00:07Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "x6-6LwUzEn0",
+          "title": "『白銀の城』| gamescom 2026 スペシャルトレーラー：真実の代償",
+          "publishedAt": "2026-08-26T02:00:27Z",
+          "duration": 90,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "TN_yBuZT-2o",
+        "title": "Character Title Page | Cynthia II (Luna's Scion)",
+        "publishedAt": "2026-08-09T03:00:23Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "6y5QvUVGLEg",
+          "title": "キャラクター |「シンシア2世・令嬢」",
+          "publishedAt": "2026-08-09T03:00:31Z",
+          "duration": 18,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "IPdABTxYWLQ",
+        "title": "Character Title Page | Argos (Bartender)",
+        "publishedAt": "2026-08-06T03:00:18Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "FrwNwrfwmM4",
+          "title": "キャラクター |「アーガス・バーテンダー」",
+          "publishedAt": "2026-08-06T03:00:33Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "6OyB8Jcq-AY",
+        "title": "Character Title Page | Lorin (Chief Inspector)",
+        "publishedAt": "2026-08-02T03:00:16Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "MrK-d50vUgs",
+          "title": "キャラクター |「ローレン・警視長」",
+          "publishedAt": "2026-08-02T03:00:05Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "iKVbFuFFerA",
+        "title": "Character Title Page | Firtho (Doctor)",
+        "publishedAt": "2026-07-30T03:00:35Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "DFqMJqaaWFg",
+          "title": "キャラクター |「ファソ・医者」",
+          "publishedAt": "2026-07-30T03:00:16Z",
+          "duration": 18,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "04Xw-jp35FU",
+        "title": "Character Title Page | Cinderella",
+        "publishedAt": "2026-07-25T03:00:36Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "cY0fJ2cP-PE",
+          "title": "キャラクター |「シンデレラ」",
+          "publishedAt": "2026-07-25T03:00:14Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "8H3IwL4xGAQ",
+        "title": "Character Title Page | Alf (Maid)",
+        "publishedAt": "2026-07-22T03:00:24Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Yci0ckMtYgU",
+          "title": "キャラクター |「フウ・メイド」",
+          "publishedAt": "2026-07-22T03:00:36Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "4iPfFHUC4lY",
+        "title": "Character Title Page | Gucia (Apprentice)",
+        "publishedAt": "2026-07-17T03:00:06Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "IT-mnik3Jo0",
+          "title": "キャラクター |「グシア・見習い」",
+          "publishedAt": "2026-07-17T03:00:33Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Q_HizzbGSnI",
+        "title": "Character Title Page | Captain Kaboom (Technician)",
+        "publishedAt": "2026-07-16T03:00:22Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "8ziJi4sh--4",
+          "title": "キャラクター |「クランク隊長・修理工」",
+          "publishedAt": "2026-07-16T03:00:05Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "N76htQPPlIE",
+        "title": "Character Title Page | Grimm (Journalist)",
+        "publishedAt": "2026-07-15T03:00:11Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QSZ_fHYB5bI",
+          "title": "キャラクター |「グリム・記者」",
+          "publishedAt": "2026-07-15T03:00:32Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "4DLO3ya4lmA",
+        "title": "Character Title Page | Bentham (Secretary)",
+        "publishedAt": "2026-07-09T03:00:11Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ac3KJabD1Lc",
+          "title": "キャラクター |「ベリンダ・秘書」",
+          "publishedAt": "2026-07-09T03:00:27Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "wcOJawwfxpc",
+        "title": "Character Title Page | Rex (Superintendent)",
+        "publishedAt": "2026-07-08T03:00:38Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "73D67-1mkcI",
+          "title": "キャラクター |「レックス・監察官」",
+          "publishedAt": "2026-07-08T03:00:11Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "LYQqNjZA41E",
+        "title": "Character Title Page | Red Rose (Dancer)",
+        "publishedAt": "2026-07-06T03:00:19Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "8qvt4Wd4fgs",
+          "title": "キャラクター |「レッドローズ・ダンサー」",
+          "publishedAt": "2026-07-06T03:00:27Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "MuxaQSCldAI",
+        "title": "Character Title Page | Gratia (Knight)",
+        "publishedAt": "2026-07-05T03:00:02Z",
+        "duration": 16,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "E1zHRe5opt8",
+          "title": "キャラクター |「クラティ・騎士」",
+          "publishedAt": "2026-07-05T03:00:39Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "R_uMlxlMQTc",
+        "title": "Character Title Page | Detective",
+        "publishedAt": "2026-07-04T03:00:03Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "IsUGmQ5ukw8",
+          "title": "キャラクター |「探偵」",
+          "publishedAt": "2026-07-04T03:00:36Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "V4IdfukESCk",
+        "title": "Character Title Page | Detective",
+        "publishedAt": "2026-07-04T03:00:01Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "rTs21IZPl4Y",
+          "title": "キャラクター |「探偵」",
+          "publishedAt": "2026-07-04T03:00:23Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ofTnT5Bk1_Y",
+        "title": "Silver Palace丨Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
+        "publishedAt": "2026-07-02T11:45:14Z",
+        "duration": 170,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "DWBjNn4_aEg",
+          "title": "『白銀の城』|「二分法テスト」ゲームプレイPV：『鴉と薔薇』",
+          "publishedAt": "2026-07-02T11:45:20Z",
+          "duration": 170,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "5kn2PqGuhY4",
+        "title": "Silver Palace丨Dichotomy Beta Test Trailer - Black Knights' Tango",
+        "publishedAt": "2026-06-26T02:00:06Z",
+        "duration": 170,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "BDpFj7nAtzU",
+          "title": "『白銀の城』|「二分法テスト」PV：ブラックナイツ・タンゴ",
+          "publishedAt": "2026-06-26T02:00:21Z",
+          "duration": 170,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ySF0oEP_aA4",
+        "title": "Silver Palace丨Monotype Beta Test Gameplay Showcase",
+        "publishedAt": "2026-01-08T06:00:53Z",
+        "duration": 345,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "7K-YtjMoxoQ",
+          "title": "『白銀の城』|「同一律テスト」ゲームプレイ紹介",
+          "publishedAt": "2026-01-08T06:00:07Z",
+          "duration": 345,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "H_mgS0oQQM0",
+        "title": "Silver Palace丨Monotype Beta Test Trailer",
+        "publishedAt": "2025-12-19T02:00:30Z",
+        "duration": 121,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "-YFfU3lFOpk",
+          "title": "『白銀の城』|「同一律テスト」PV",
+          "publishedAt": "2025-12-19T02:00:01Z",
+          "duration": 121,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "EIUa74hDJiQ",
+        "title": "Silver Palace Gameplay Showcase",
+        "publishedAt": "2025-05-13T02:05:00Z",
+        "duration": 656,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "uVF1kmNPdbk",
+          "title": "「白銀の城」ゲームプレイ",
+          "publishedAt": "2025-05-13T02:05:00Z",
+          "duration": 656,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ELC4r7fbKEQ",
+        "title": "Silver Palace Trailer | The Golden Age of Detectives",
+        "publishedAt": "2025-05-13T02:00:23Z",
+        "duration": 179,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Qqa2e_05h84",
+          "title": "「白銀の城」Trailer丨探偵の黄金時代",
+          "publishedAt": "2025-05-13T02:00:23Z",
+          "duration": 179,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-12-10T14:55:13.365Z"
+}
