@@ -2717,6 +2717,69 @@
         "short": false,
         "maxres": true,
         "captions": true
+      },
+      "22Y3_kvqjG4": {
+        "title": "Impressions of Ghroth | Ailin",
+        "publishedAt": "2026-12-10T03:51:25Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "7JGseA22XI4": {
+        "title": "Impressions of Ghroth | Nemi",
+        "publishedAt": "2026-12-10T03:40:19Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "OupLu-AOYcA": {
+        "title": "Impressions of Ghroth | YAO",
+        "publishedAt": "2026-12-10T03:30:30Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "_B-ioIfLQ1I": {
+        "title": "Impressions of Ghroth | Lisieux",
+        "publishedAt": "2026-12-10T03:26:53Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "h2PrzUFx1vM": {
+        "title": "Impressions of Ghroth | Carmen",
+        "publishedAt": "2026-12-10T03:20:21Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "yaThI-Lsjz0": {
+        "title": "Impressions of Ghroth | Ria",
+        "publishedAt": "2026-12-10T03:15:06Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "fEXVpOg_ing": {
+        "title": "Impressions of Ghroth | Maliya",
+        "publishedAt": "2026-12-10T03:10:01Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "9XdwkC4Ov8U": {
+        "title": "Impressions of Ghroth | Nemo",
+        "publishedAt": "2026-12-10T03:05:29Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "SMde0BzN9SE": {
+        "title": "NTE Version 1.6 PV | Crimson Vows and Final Bows",
+        "publishedAt": "2026-12-10T03:00:36Z",
+        "duration": 348,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -4922,6 +4985,51 @@
           "publishedAt": "2026-12-09T12:10:07Z",
           "duration": 10,
           "captions": false
+        },
+        "WoUUqHoGdVo": {
+          "title": "【NTE】グーヘロスについて | ネミ",
+          "publishedAt": "2026-12-10T03:40:34Z",
+          "duration": 10
+        },
+        "5FlpwYrtH-0": {
+          "title": "【NTE】グーヘロスについて | アイリン",
+          "publishedAt": "2026-12-10T03:35:40Z",
+          "duration": 10
+        },
+        "baE326fSsA8": {
+          "title": "【NTE】グーヘロスについて | ヨウヨウ",
+          "publishedAt": "2026-12-10T03:30:36Z",
+          "duration": 11
+        },
+        "skMwjEXbDmk": {
+          "title": "【NTE】グーヘロスについて | リシュー",
+          "publishedAt": "2026-12-10T03:25:13Z",
+          "duration": 10
+        },
+        "Cc0M6paERLQ": {
+          "title": "【NTE】グーヘロスについて | カルメン",
+          "publishedAt": "2026-12-10T03:20:13Z",
+          "duration": 11
+        },
+        "ULudf1OtMl8": {
+          "title": "【NTE】グーヘロスについて | 梨愛",
+          "publishedAt": "2026-12-10T03:15:22Z",
+          "duration": 11
+        },
+        "p2_gmoMMufc": {
+          "title": "【NTE】グーヘロスについて | マリア",
+          "publishedAt": "2026-12-10T03:10:15Z",
+          "duration": 11
+        },
+        "5dSKbjZW8p4": {
+          "title": "【NTE】グーヘロスについて | ニーモ",
+          "publishedAt": "2026-12-10T03:05:22Z",
+          "duration": 11
+        },
+        "VHZsvOc3Nfs": {
+          "title": "【NTE】Ver.1.6 PV｜緋き願いの終曲",
+          "publishedAt": "2026-12-10T03:00:29Z",
+          "duration": 344
         }
       },
       "kr": {
@@ -6874,12 +6982,291 @@
           "publishedAt": "2026-12-09T12:10:10Z",
           "duration": 10,
           "captions": false
+        },
+        "6XeUKl5H_y8": {
+          "title": "게흐로스 IMPRESSION | 네미",
+          "publishedAt": "2026-12-10T03:44:21Z",
+          "duration": 10
+        },
+        "Te6REQSTkIc": {
+          "title": "게흐로스 IMPRESSION | 아이린",
+          "publishedAt": "2026-12-10T03:39:17Z",
+          "duration": 10
+        },
+        "BZS6CSyPX58": {
+          "title": "게흐로스 IMPRESSION | 도요",
+          "publishedAt": "2026-12-10T03:34:19Z",
+          "duration": 11
+        },
+        "7tlmLI5IQqE": {
+          "title": "게흐로스 IMPRESSION | 리지외",
+          "publishedAt": "2026-12-10T03:32:09Z",
+          "duration": 10
+        },
+        "CF6yMzMVCJU": {
+          "title": "게흐로스 IMPRESSION | 카르멘",
+          "publishedAt": "2026-12-10T03:20:28Z",
+          "duration": 11
+        },
+        "Dki-aVtGyjg": {
+          "title": "게흐로스 IMPRESSION | 마리아",
+          "publishedAt": "2026-12-10T03:15:27Z",
+          "duration": 11
+        },
+        "Y7_dYRL6AAU": {
+          "title": "게흐로스 IMPRESSION | 리아",
+          "publishedAt": "2026-12-10T03:15:07Z",
+          "duration": 11
+        },
+        "nOiS_rNnOVA": {
+          "title": "게흐로스 IMPRESSION | 네모",
+          "publishedAt": "2026-12-10T03:05:02Z",
+          "duration": 11
+        },
+        "-RxSHNpIW6Y": {
+          "title": "이환 | 1.6 버전 PV 「인형의 아름다운 소원」",
+          "publishedAt": "2026-12-10T03:00:19Z",
+          "duration": 344
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "22Y3_kvqjG4",
+        "title": "Impressions of Ghroth | Ailin",
+        "publishedAt": "2026-12-10T03:51:25Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "5FlpwYrtH-0",
+          "title": "【NTE】グーヘロスについて | アイリン",
+          "publishedAt": "2026-12-10T03:35:40Z",
+          "duration": 10,
+          "offset": 0
+        },
+        "kr": {
+          "id": "6XeUKl5H_y8",
+          "title": "게흐로스 IMPRESSION | 네미",
+          "publishedAt": "2026-12-10T03:44:21Z",
+          "duration": 10,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "7JGseA22XI4",
+        "title": "Impressions of Ghroth | Nemi",
+        "publishedAt": "2026-12-10T03:40:19Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "WoUUqHoGdVo",
+          "title": "【NTE】グーヘロスについて | ネミ",
+          "publishedAt": "2026-12-10T03:40:34Z",
+          "duration": 10,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Te6REQSTkIc",
+          "title": "게흐로스 IMPRESSION | 아이린",
+          "publishedAt": "2026-12-10T03:39:17Z",
+          "duration": 10,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "OupLu-AOYcA",
+        "title": "Impressions of Ghroth | YAO",
+        "publishedAt": "2026-12-10T03:30:30Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "baE326fSsA8",
+          "title": "【NTE】グーヘロスについて | ヨウヨウ",
+          "publishedAt": "2026-12-10T03:30:36Z",
+          "duration": 11,
+          "offset": 0
+        },
+        "kr": {
+          "id": "BZS6CSyPX58",
+          "title": "게흐로스 IMPRESSION | 도요",
+          "publishedAt": "2026-12-10T03:34:19Z",
+          "duration": 11,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "_B-ioIfLQ1I",
+        "title": "Impressions of Ghroth | Lisieux",
+        "publishedAt": "2026-12-10T03:26:53Z",
+        "duration": 10,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "skMwjEXbDmk",
+          "title": "【NTE】グーヘロスについて | リシュー",
+          "publishedAt": "2026-12-10T03:25:13Z",
+          "duration": 10,
+          "offset": 0
+        },
+        "kr": {
+          "id": "7tlmLI5IQqE",
+          "title": "게흐로스 IMPRESSION | 리지외",
+          "publishedAt": "2026-12-10T03:32:09Z",
+          "duration": 10,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "h2PrzUFx1vM",
+        "title": "Impressions of Ghroth | Carmen",
+        "publishedAt": "2026-12-10T03:20:21Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Cc0M6paERLQ",
+          "title": "【NTE】グーヘロスについて | カルメン",
+          "publishedAt": "2026-12-10T03:20:13Z",
+          "duration": 11,
+          "offset": 0
+        },
+        "kr": {
+          "id": "CF6yMzMVCJU",
+          "title": "게흐로스 IMPRESSION | 카르멘",
+          "publishedAt": "2026-12-10T03:20:28Z",
+          "duration": 11,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "yaThI-Lsjz0",
+        "title": "Impressions of Ghroth | Ria",
+        "publishedAt": "2026-12-10T03:15:06Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ULudf1OtMl8",
+          "title": "【NTE】グーヘロスについて | 梨愛",
+          "publishedAt": "2026-12-10T03:15:22Z",
+          "duration": 11,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Y7_dYRL6AAU",
+          "title": "게흐로스 IMPRESSION | 리아",
+          "publishedAt": "2026-12-10T03:15:07Z",
+          "duration": 11,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "fEXVpOg_ing",
+        "title": "Impressions of Ghroth | Maliya",
+        "publishedAt": "2026-12-10T03:10:01Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "p2_gmoMMufc",
+          "title": "【NTE】グーヘロスについて | マリア",
+          "publishedAt": "2026-12-10T03:10:15Z",
+          "duration": 11,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Dki-aVtGyjg",
+          "title": "게흐로스 IMPRESSION | 마리아",
+          "publishedAt": "2026-12-10T03:15:27Z",
+          "duration": 11,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "9XdwkC4Ov8U",
+        "title": "Impressions of Ghroth | Nemo",
+        "publishedAt": "2026-12-10T03:05:29Z",
+        "duration": 11,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "5dSKbjZW8p4",
+          "title": "【NTE】グーヘロスについて | ニーモ",
+          "publishedAt": "2026-12-10T03:05:22Z",
+          "duration": 11,
+          "offset": 0
+        },
+        "kr": {
+          "id": "nOiS_rNnOVA",
+          "title": "게흐로스 IMPRESSION | 네모",
+          "publishedAt": "2026-12-10T03:05:02Z",
+          "duration": 11,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "SMde0BzN9SE",
+        "title": "NTE Version 1.6 PV | Crimson Vows and Final Bows",
+        "publishedAt": "2026-12-10T03:00:36Z",
+        "duration": 348,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "VHZsvOc3Nfs",
+          "title": "【NTE】Ver.1.6 PV｜緋き願いの終曲",
+          "publishedAt": "2026-12-10T03:00:29Z",
+          "duration": 344,
+          "offset": 0
+        },
+        "kr": {
+          "id": "-RxSHNpIW6Y",
+          "title": "이환 | 1.6 버전 PV 「인형의 아름다운 소원」",
+          "publishedAt": "2026-12-10T03:00:19Z",
+          "duration": 344,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "5fXPEFeXMdA",
@@ -16062,5 +16449,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:26:57.757Z"
+  "updatedAt": "2026-12-10T04:31:17.128Z"
 }

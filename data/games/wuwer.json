@@ -6164,6 +6164,13 @@
         "short": true,
         "maxres": true,
         "captions": false
+      },
+      "cWBXkIKMM08": {
+        "title": "The prototype mechsuit awaits—codename: Strider Mechsuit",
+        "publishedAt": "2026-12-10T04:00:30Z",
+        "duration": 12,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11243,6 +11250,11 @@
           "publishedAt": "2026-12-09T04:00:16Z",
           "duration": 12,
           "captions": false
+        },
+        "mcjs2qoq6RU": {
+          "title": "試作メカ、スタンバイ。コードネーム「ストライダーメカスーツ」。",
+          "publishedAt": "2026-12-10T04:00:35Z",
+          "duration": 12
         }
       },
       "cn": {
@@ -15901,6 +15913,11 @@
           "publishedAt": "2023-12-07T10:00:17Z",
           "duration": 17,
           "captions": false
+        },
+        "LO7BDG5QS9g": {
+          "title": "試製機甲已就緒，代號「隧鎧」。",
+          "publishedAt": "2026-12-10T04:00:31Z",
+          "duration": 12
         }
       },
       "kr": {
@@ -20817,12 +20834,50 @@
           "publishedAt": "2023-04-25T00:40:00Z",
           "duration": 106,
           "captions": false
+        },
+        "AZq-KMr0Dfs": {
+          "title": "프로토타입 메카슈트 준비 완료. 코드명 「스트라이더 메카슈트」.",
+          "publishedAt": "2026-12-10T04:00:35Z",
+          "duration": 12
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "cWBXkIKMM08",
+        "title": "The prototype mechsuit awaits—codename: Strider Mechsuit",
+        "publishedAt": "2026-12-10T04:00:30Z",
+        "duration": 12,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "mcjs2qoq6RU",
+          "title": "試作メカ、スタンバイ。コードネーム「ストライダーメカスーツ」。",
+          "publishedAt": "2026-12-10T04:00:35Z",
+          "duration": 12,
+          "offset": 0
+        },
+        "cn": {
+          "id": "LO7BDG5QS9g",
+          "title": "試製機甲已就緒，代號「隧鎧」。",
+          "publishedAt": "2026-12-10T04:00:31Z",
+          "duration": 12,
+          "offset": 0
+        },
+        "kr": {
+          "id": "AZq-KMr0Dfs",
+          "title": "프로토타입 메카슈트 준비 완료. 코드명 「스트라이더 메카슈트」.",
+          "publishedAt": "2026-12-10T04:00:35Z",
+          "duration": 12,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "P7-jLGr_eok",
@@ -46014,5 +46069,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:26:57.185Z"
+  "updatedAt": "2026-12-10T04:31:14.334Z"
 }

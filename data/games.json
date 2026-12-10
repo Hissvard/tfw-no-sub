@@ -8,8 +8,8 @@
         "cn",
         "kr"
       ],
-      "pairCount": 702,
-      "latest": "2026-12-09T04:00:32Z",
+      "pairCount": 703,
+      "latest": "2026-12-10T04:00:30Z",
       "cover": "b3n6VvCsGxg"
     },
     {
@@ -19,9 +19,9 @@
         "jp",
         "kr"
       ],
-      "pairCount": 321,
-      "latest": "2026-12-09T12:15:15Z",
-      "cover": "5fXPEFeXMdA"
+      "pairCount": 330,
+      "latest": "2026-12-10T03:51:25Z",
+      "cover": "SMde0BzN9SE"
     },
     {
       "slug": "honker",
@@ -55,9 +55,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2268,
-      "latest": "2026-12-09T10:00:35Z",
-      "cover": "XzL_w0Phkfk"
+      "pairCount": 2273,
+      "latest": "2026-12-10T04:04:07Z",
+      "cover": "fpeZjZp5KpE"
     },
     {
       "slug": "czn",
@@ -78,8 +78,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 877,
-      "latest": "2026-12-08T09:00:16Z",
+      "pairCount": 878,
+      "latest": "2026-12-10T02:00:07Z",
       "cover": "LmZvjnMNYcg"
     },
     {
@@ -94,5 +94,5 @@
       "cover": "vD0ghiulGaY"
     }
   ],
-  "updatedAt": "2026-12-09T12:32:46.058Z"
+  "updatedAt": "2026-12-10T04:31:33.912Z"
 }
