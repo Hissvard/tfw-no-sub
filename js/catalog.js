@@ -1,6 +1,7 @@
 import { gameHref, pairHref, pathWithinSite, youtubeChannelUrl } from './url.js';
 import { chooseVoiceLanguage, languageName, readPreferredLanguage } from './voices.js';
 import { ALL_TIME, isInPeriod, listMonths, listYears, monthName, readPeriod, writePeriod } from './periods.js';
+import { createSearch } from './search.js';
 
 const GAMES_URL = 'data/games.json';
 const gameUrl = slug => `data/games/${slug}.json`;
@@ -8,6 +9,9 @@ const gameUrl = slug => `data/games/${slug}.json`;
 const thumbnailUrl = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 
 const SHORTS_HASH = '#shorts';
+const SEARCH_PARAM = 'q';
+// Redrawing a long list on every key press would lag behind the typing.
+const SEARCH_DELAY_MS = 150;
 const LIST_POSITION_KEY = 'tfwnosub.listPosition';
 
 const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -103,20 +107,39 @@ export async function openGameView(root, slug) {
         shorts: catalog.pairs.filter(pair => pair.picture.short),
     };
     const list = root.querySelector('#pair-list');
-    const periodEmpty = root.querySelector('#period-empty');
+    const filtersEmpty = root.querySelector('#filters-empty');
     const tablist = root.querySelector('#game-tabs');
+    const searchInput = root.querySelector('#game-search');
     const hasTabs = groups.videos.length > 0 && groups.shorts.length > 0;
+    const search = createSearch(catalog.pairs);
+    // Cards are kept and reused, so filtering only moves existing elements; a new voice preference redraws them.
+    const cards = new Map();
+    let cardsLanguage = null;
     let shownGroup = null;
     let period = readPeriod(location.search);
+    let query = new URLSearchParams(location.search).get(SEARCH_PARAM) ?? '';
+    let matches = search(query);
+    let searchTimer = null;
+    const passesFilters = pair => matches.has(pair) && isInPeriod(pair, period);
+    const cardFor = pair => {
+        if (!cards.has(pair)) {
+            cards.set(pair, renderVideoCard(pair, catalog, cardsLanguage));
+        }
+        return cards.get(pair);
+    };
 
     const draw = () => {
-        const shown = groups[shownGroup].filter(pair => isInPeriod(pair, period));
         const preferred = readPreferredLanguage();
-        list.replaceChildren(...shown.map(pair => renderVideoCard(pair, catalog, preferred)));
+        if (preferred !== cardsLanguage) {
+            cards.clear();
+            cardsLanguage = preferred;
+        }
+        const shown = groups[shownGroup].filter(passesFilters);
+        list.replaceChildren(...shown.map(cardFor));
         list.classList.toggle('video-grid--shorts', shownGroup === 'shorts');
-        periodEmpty.hidden = shown.length > 0;
+        filtersEmpty.hidden = shown.length > 0;
         if (hasTabs) {
-            showTabCounts(tablist, groups, period);
+            showTabCounts(tablist, groups, passesFilters);
         }
         drawPeriods(root.querySelector('#game-periods'), groups[shownGroup], period, choosePeriod);
     };
@@ -124,12 +147,22 @@ export async function openGameView(root, slug) {
         shownGroup = name;
         draw();
     };
-    // The period lives in the query string, so going back from a video returns to the same filtered list.
+    // The filters live in the query string, so going back from a video returns to the same filtered list.
     const choosePeriod = chosen => {
         period = chosen;
-        history.replaceState(null, '', `${location.pathname}${writePeriod(location.search, period)}${location.hash}`);
+        replaceSearch(writePeriod(location.search, period));
         draw();
     };
+    searchInput.value = query;
+    searchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+            query = searchInput.value;
+            matches = search(query);
+            replaceSearch(writeParam(location.search, SEARCH_PARAM, query.trim()));
+            draw();
+        }, SEARCH_DELAY_MS);
+    });
     for (const placeholder of root.querySelectorAll('[data-toolbar-skeleton]')) {
         placeholder.hidden = true;
     }
@@ -142,11 +175,12 @@ export async function openGameView(root, slug) {
     }
 
     list.addEventListener('click', event => {
-        if (event.target.closest('.video-card')) {
-            rememberListPosition(slug);
+        const card = event.target.closest('.video-card');
+        if (card) {
+            rememberListPosition(slug, card);
         }
     });
-    restoreListPosition();
+    restoreListPosition(list);
     return { catalog, redraw: draw };
 }
 
@@ -181,10 +215,26 @@ function option(label, value) {
     return element('option', '', { value }, label);
 }
 
-function showTabCounts(tablist, groups, period) {
+function showTabCounts(tablist, groups, passesFilters) {
     for (const tab of tablist.querySelectorAll('[role="tab"]')) {
-        tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].filter(pair => isInPeriod(pair, period)).length;
+        tab.querySelector('.tabs__count').textContent = groups[tab.dataset.tab].filter(passesFilters).length;
     }
+}
+
+function replaceSearch(search) {
+    history.replaceState(null, '', `${location.pathname}${search}${location.hash}`);
+}
+
+/** The query string with `name` set to `value`, or without it when `value` is empty. */
+function writeParam(search, name, value) {
+    const params = new URLSearchParams(search);
+    if (value) {
+        params.set(name, value);
+    } else {
+        params.delete(name);
+    }
+    const written = params.toString();
+    return written ? `?${written}` : '';
 }
 
 /** When there is no list to show, its placeholders go too. */
@@ -211,18 +261,24 @@ function sourcePill({ id, title }, language, role) {
 /**
  * Where the list was left when a video was opened. The list is drawn after its data arrives,
  * too late for the browser's own scroll restoration, so the position is kept here instead.
+ * It is kept as the card that was opened and where it sat on screen, not as a scroll offset:
+ * cards off screen only have an estimated height (content-visibility), so offsets don't survive a reload.
  */
-function rememberListPosition(game) {
-    writeStorage(LIST_POSITION_KEY, JSON.stringify({ game, url: currentListUrl(), scrollY }));
+function rememberListPosition(game, card) {
+    const cardTop = card.getBoundingClientRect().top;
+    writeStorage(LIST_POSITION_KEY, JSON.stringify({ game, url: currentListUrl(), card: card.getAttribute('href'), cardTop }));
 }
 
-function restoreListPosition() {
+function restoreListPosition(list) {
     const saved = readListPosition();
     if (saved?.url !== currentListUrl()) {
         return;
     }
     forgetListPosition();
-    scrollTo(0, saved.scrollY);
+    const card = [...list.querySelectorAll('.video-card')].find(link => link.getAttribute('href') === saved.card);
+    if (card) {
+        scrollBy(0, card.getBoundingClientRect().top - saved.cardTop);
+    }
 }
 
 export function forgetListPosition() {

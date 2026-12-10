@@ -369,7 +369,7 @@ img {
     isolation: isolate;
     display: flex;
     align-items: flex-end;
-    margin: 0 0 2rem;
+    margin: 0 0 0.625rem;
     padding: 1.5rem 2rem;
     overflow: hidden;
     border-radius: var(--radius);
@@ -540,6 +540,26 @@ img {
     gap: 0.4rem;
 }
 
+.periods__search {
+    width: 14rem;
+    min-width: 0;
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+}
+
+.periods__search::placeholder {
+    color: var(--muted);
+}
+
+.periods__search:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent);
+}
+
 .periods__select {
     padding: 0.55rem 0.9rem;
     border: 0;
@@ -569,6 +589,12 @@ img {
     margin: 0;
     padding: 0;
     list-style: none;
+}
+
+/* A list can hold well over a thousand cards: the browser skips laying out and painting those off screen. */
+.video-grid > li {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 18rem;
 }
 
 .video-card {
@@ -1027,7 +1053,8 @@ img {
 }
 
 .skeleton-filters {
-    width: 15rem;
+    width: 29rem;
+    max-width: 100%;
     height: 2.5rem;
     border-radius: 999px;
 }
@@ -1064,6 +1091,26 @@ img {
 
     .game-hero {
         padding: 1.25rem;
+    }
+
+    .periods {
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+    }
+
+    .periods__search {
+        flex: 1 1 100%;
+        width: auto;
+    }
+
+    .periods__select {
+        flex: 1;
+    }
+
+    .skeleton-filters {
+        flex: 1 1 100%;
+        height: 5.4rem;
+        border-radius: var(--radius);
     }
 
     .game-sources {

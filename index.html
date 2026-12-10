@@ -98,6 +98,7 @@
                 <button id="tab-shorts" class="tabs__tab" type="button" role="tab" aria-controls="pair-list" data-tab="shorts">Shorts <span class="tabs__count"></span></button>
             </div>
             <div id="game-periods" class="periods" hidden>
+                <input id="game-search" class="periods__search" type="search" placeholder="Search titles" aria-label="Search titles" autocomplete="off">
                 <select id="period-year" class="periods__select" aria-label="Year"></select>
                 <select id="period-month" class="periods__select" aria-label="Month"></select>
             </div>
@@ -134,7 +135,7 @@
                 <span class="skeleton skeleton-line skeleton-line--short"></span>
             </li>
         </ul>
-        <p id="period-empty" class="empty" hidden>Nothing from this period here.</p>
+        <p id="filters-empty" class="empty" hidden>Nothing matches these filters.</p>
     </main>
 
     <main id="player" class="view view--player" hidden>
