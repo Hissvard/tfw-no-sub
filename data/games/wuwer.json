@@ -20863,6 +20863,12 @@
           "publishedAt": "2026-12-10T04:00:35Z",
           "duration": 12,
           "captions": false
+        },
+        "uWNY7ILROUY": {
+          "title": "『명조:워더링 웨이브』 TGA 2026 홍보 영상 | 스트라이더 충전 완료",
+          "publishedAt": "2026-12-11T02:00:38Z",
+          "duration": 71,
+          "captions": false
         }
       }
     }
@@ -20892,6 +20898,14 @@
           "id": "uPglGpD4FV8",
           "title": "《鳴潮》TGA2026宣傳影片 | 隧鎧充能已完畢",
           "publishedAt": "2026-12-11T02:00:35Z",
+          "duration": 71,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "uWNY7ILROUY",
+          "title": "『명조:워더링 웨이브』 TGA 2026 홍보 영상 | 스트라이더 충전 완료",
+          "publishedAt": "2026-12-11T02:00:38Z",
           "duration": 71,
           "captions": false,
           "offset": 0
@@ -46126,5 +46140,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T02:07:20.892Z"
+  "updatedAt": "2026-12-11T10:51:05.840Z"
 }

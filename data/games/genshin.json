@@ -19028,6 +19028,22 @@
         "short": false,
         "maxres": true,
         "captions": true
+      },
+      "Zp5H-UB-_z4": {
+        "title": "The hour has crept up on us. We should retire for the night soon. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-11T10:00:29Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "lsK3jaKPiKk": {
+        "title": "Fate can be divined, and fortune draws near. #GenshinImpact",
+        "publishedAt": "2026-12-11T10:00:13Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35009,6 +35025,18 @@
           "publishedAt": "2026-12-10T04:00:06Z",
           "duration": 293,
           "captions": true
+        },
+        "TDUQNNlzH8A": {
+          "title": "【原神】天命を知り、機縁来たる。 #原神",
+          "publishedAt": "2026-12-11T10:00:35Z",
+          "duration": 12,
+          "captions": false
+        },
+        "utnYXyv3XEU": {
+          "title": "【原神】いつの間にかもうこんな時間になっていたのね。早く休んだほうがいいわ。 #アナスターシャ #天理に反逆を #原神",
+          "publishedAt": "2026-12-11T10:00:05Z",
+          "duration": 12,
+          "captions": false
         }
       },
       "kr": {
@@ -49345,6 +49373,18 @@
           "publishedAt": "2026-12-10T04:00:21Z",
           "duration": 293,
           "captions": true
+        },
+        "57XohW5OeIw": {
+          "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니 #원신",
+          "publishedAt": "2026-12-11T10:00:26Z",
+          "duration": 12,
+          "captions": false
+        },
+        "Zwn8wJom67E": {
+          "title": "어느새 시간이 이렇게 됐네, 일찍 쉬는 게 좋겠어 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-11T10:00:03Z",
+          "duration": 12,
+          "captions": false
         }
       },
       "cn": {
@@ -52671,6 +52711,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Zp5H-UB-_z4",
+        "title": "The hour has crept up on us. We should retire for the night soon. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-11T10:00:29Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "TDUQNNlzH8A",
+          "title": "【原神】天命を知り、機縁来たる。 #原神",
+          "publishedAt": "2026-12-11T10:00:35Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "57XohW5OeIw",
+          "title": "운명은 헤아릴 수 있으매, 기연은 곧 찾아오리니 #원신",
+          "publishedAt": "2026-12-11T10:00:26Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "lsK3jaKPiKk",
+        "title": "Fate can be divined, and fortune draws near. #GenshinImpact",
+        "publishedAt": "2026-12-11T10:00:13Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "utnYXyv3XEU",
+          "title": "【原神】いつの間にかもうこんな時間になっていたのね。早く休んだほうがいいわ。 #アナスターシャ #天理に反逆を #原神",
+          "publishedAt": "2026-12-11T10:00:05Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Zwn8wJom67E",
+          "title": "어느새 시간이 이렇게 됐네, 일찍 쉬는 게 좋겠어 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-11T10:00:03Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "_95R2PovEds",
@@ -122261,5 +122359,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T09:33:38.826Z"
+  "updatedAt": "2026-12-11T10:51:15.832Z"
 }

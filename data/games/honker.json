@@ -7012,6 +7012,14 @@
         "short": false,
         "maxres": true,
         "captions": true
+      },
+      "6o72hUnNNEY": {
+        "title": "The Game Awards Show Video: \"Two Starry Skies, One Encounter\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T03:37:39Z",
+        "duration": 55,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -12445,6 +12453,12 @@
           "publishedAt": "2021-10-08T02:00:06Z",
           "duration": 117,
           "captions": true
+        },
+        "KF5stgd1R5c": {
+          "title": "ティファが「星穹列車」に仲間入り！",
+          "publishedAt": "2026-12-11T03:35:06Z",
+          "duration": 55,
+          "captions": false
         }
       },
       "kr": {
@@ -17703,6 +17717,12 @@
           "publishedAt": "2021-10-08T02:01:39Z",
           "duration": 118,
           "captions": true
+        },
+        "8RKRrtig0is": {
+          "title": "〈붕괴: 스타레일〉 TGA 참가 영상: 「두 개의 별하늘, 한 번의 만남」",
+          "publishedAt": "2026-12-11T03:35:06Z",
+          "duration": 55,
+          "captions": false
         }
       },
       "cn": {
@@ -22691,12 +22711,55 @@
           "publishedAt": "2021-10-08T02:00:04Z",
           "duration": 109,
           "captions": true
+        },
+        "xzH9p9XPHm0": {
+          "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
+          "publishedAt": "2026-12-11T03:38:13Z",
+          "duration": 55,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "6o72hUnNNEY",
+        "title": "The Game Awards Show Video: \"Two Starry Skies, One Encounter\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T03:37:39Z",
+        "duration": 55,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "KF5stgd1R5c",
+          "title": "ティファが「星穹列車」に仲間入り！",
+          "publishedAt": "2026-12-11T03:35:06Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "8RKRrtig0is",
+          "title": "〈붕괴: 스타레일〉 TGA 참가 영상: 「두 개의 별하늘, 한 번의 만남」",
+          "publishedAt": "2026-12-11T03:35:06Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "xzH9p9XPHm0",
+          "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
+          "publishedAt": "2026-12-11T03:38:13Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "aO9ScbBlito",
@@ -52401,5 +52464,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:27:00.048Z"
+  "updatedAt": "2026-12-11T10:51:08.193Z"
 }

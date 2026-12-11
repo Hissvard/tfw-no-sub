@@ -2053,6 +2053,14 @@
         "short": false,
         "maxres": true,
         "captions": false
+      },
+      "VXfmMTbuHlA": {
+        "title": "[Chaos Zero Nightmare] Out Of The Dark",
+        "publishedAt": "2026-12-11T09:30:26Z",
+        "duration": 228,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -3694,6 +3702,12 @@
           "publishedAt": "2024-04-19T01:01:22Z",
           "duration": 19,
           "captions": false
+        },
+        "OSoPh6KAHfc": {
+          "title": "【カオスゼロナイトメア】Out Of The Dark",
+          "publishedAt": "2026-12-11T09:30:24Z",
+          "duration": 228,
+          "captions": false
         }
       },
       "kr": {
@@ -5292,12 +5306,47 @@
           "publishedAt": "2024-04-19T01:00:17Z",
           "duration": 19,
           "captions": false
+        },
+        "jtGn2Z2oepA": {
+          "title": "[카오스 제로 나이트메어] Out Of The Dark",
+          "publishedAt": "2026-12-11T09:30:22Z",
+          "duration": 228,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "VXfmMTbuHlA",
+        "title": "[Chaos Zero Nightmare] Out Of The Dark",
+        "publishedAt": "2026-12-11T09:30:26Z",
+        "duration": 228,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "OSoPh6KAHfc",
+          "title": "【カオスゼロナイトメア】Out Of The Dark",
+          "publishedAt": "2026-12-11T09:30:24Z",
+          "duration": 228,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "jtGn2Z2oepA",
+          "title": "[카오스 제로 나이트메어] Out Of The Dark",
+          "publishedAt": "2026-12-11T09:30:22Z",
+          "duration": 228,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "9kar078OPrs",
@@ -11985,5 +12034,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:27:09.577Z"
+  "updatedAt": "2026-12-11T10:51:16.417Z"
 }

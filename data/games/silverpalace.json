@@ -462,6 +462,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "ccTIbxJbzlE": {
+        "title": "Silver Palace | TGA 2026 Special Trailer - Through the Flames",
+        "publishedAt": "2026-12-11T03:00:18Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -771,12 +779,39 @@
           "publishedAt": "2025-05-13T02:00:23Z",
           "duration": 179,
           "captions": true
+        },
+        "XkGBDco8B70": {
+          "title": "『白銀の城』TGA 2026 スペシャルトレーラー | 炎を越えて",
+          "publishedAt": "2026-12-11T03:00:33Z",
+          "duration": 90,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ccTIbxJbzlE",
+        "title": "Silver Palace | TGA 2026 Special Trailer - Through the Flames",
+        "publishedAt": "2026-12-11T03:00:18Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "XkGBDco8B70",
+          "title": "『白銀の城』TGA 2026 スペシャルトレーラー | 炎を越えて",
+          "publishedAt": "2026-12-11T03:00:33Z",
+          "duration": 90,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-we0_Pa-39o",
@@ -1828,5 +1863,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T14:55:13.365Z"
+  "updatedAt": "2026-12-11T10:51:19.447Z"
 }
