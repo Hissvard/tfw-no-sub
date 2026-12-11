@@ -6172,6 +6172,14 @@
         "short": true,
         "maxres": true,
         "captions": false
+      },
+      "OCOe3EyU2xU": {
+        "title": "Wuthering Waves TGA 2026 Promotion Video | Strider Mechsuit Fully Charged",
+        "publishedAt": "2026-12-11T02:00:02Z",
+        "duration": 71,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11257,6 +11265,12 @@
           "publishedAt": "2026-12-10T04:00:35Z",
           "duration": 12,
           "captions": false
+        },
+        "QGHPQkkaIi4": {
+          "title": "『鳴潮』TGA2026宣伝映像 | ストライダーメカスーツ、チャージ完了",
+          "publishedAt": "2026-12-11T02:00:27Z",
+          "duration": 71,
+          "captions": false
         }
       },
       "cn": {
@@ -15920,6 +15934,12 @@
           "title": "試製機甲已就緒，代號「隧鎧」。",
           "publishedAt": "2026-12-10T04:00:31Z",
           "duration": 12,
+          "captions": false
+        },
+        "uPglGpD4FV8": {
+          "title": "《鳴潮》TGA2026宣傳影片 | 隧鎧充能已完畢",
+          "publishedAt": "2026-12-11T02:00:35Z",
+          "duration": 71,
           "captions": false
         }
       },
@@ -20849,6 +20869,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "OCOe3EyU2xU",
+        "title": "Wuthering Waves TGA 2026 Promotion Video | Strider Mechsuit Fully Charged",
+        "publishedAt": "2026-12-11T02:00:02Z",
+        "duration": 71,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QGHPQkkaIi4",
+          "title": "『鳴潮』TGA2026宣伝映像 | ストライダーメカスーツ、チャージ完了",
+          "publishedAt": "2026-12-11T02:00:27Z",
+          "duration": 71,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "uPglGpD4FV8",
+          "title": "《鳴潮》TGA2026宣傳影片 | 隧鎧充能已完畢",
+          "publishedAt": "2026-12-11T02:00:35Z",
+          "duration": 71,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "cWBXkIKMM08",
@@ -46077,5 +46126,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T09:33:30.332Z"
+  "updatedAt": "2026-12-11T02:07:20.892Z"
 }
