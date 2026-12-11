@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 704,
-      "latest": "2026-12-11T02:00:02Z",
-      "cover": "OCOe3EyU2xU"
+      "pairCount": 708,
+      "latest": "2026-12-11T12:55:08Z",
+      "cover": "N5bYI5AH5as"
     },
     {
       "slug": "nte",
@@ -31,9 +31,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 820,
-      "latest": "2026-12-11T03:37:39Z",
-      "cover": "6o72hUnNNEY"
+      "pairCount": 823,
+      "latest": "2026-12-11T13:35:15Z",
+      "cover": "OzbfCoIYG-I"
     },
     {
       "slug": "zzz",
@@ -114,5 +114,5 @@
       "cover": "ccTIbxJbzlE"
     }
   ],
-  "updatedAt": "2026-12-11T10:51:19.450Z"
+  "updatedAt": "2026-12-11T18:32:59.921Z"
 }

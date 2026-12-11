@@ -7020,6 +7020,38 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "ggYdKKfA_WY": {
+        "title": "Version 4.8 \"Traveler from the Film Reel\" Preview",
+        "publishedAt": "2026-12-11T13:35:15Z",
+        "duration": 65,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "OzbfCoIYG-I": {
+        "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T12:10:09Z",
+        "duration": 218,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "6turusoT2lU": {
+        "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
+        "publishedAt": "2026-12-11T12:07:53Z",
+        "duration": 2403,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "HyZCRRHn7YM": {
+        "title": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T12:05:21Z",
+        "duration": 142,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -12459,6 +12491,30 @@
           "publishedAt": "2026-12-11T03:35:06Z",
           "duration": 55,
           "captions": false
+        },
+        "FieOhwj15go": {
+          "title": "Ver.4.8「フィルムから来た旅人」予告番組速報",
+          "publishedAt": "2026-12-11T13:35:25Z",
+          "duration": 65,
+          "captions": false
+        },
+        "HUY13CP6sgw": {
+          "title": "『崩壊：スターレイル』Ver.4.8「フィルムから来た旅人」予告番組",
+          "publishedAt": "2026-12-11T12:10:47Z",
+          "duration": 2510,
+          "captions": true
+        },
+        "uuAhCrMIUAw": {
+          "title": "【崩壊：スターレイル】 Ver.4.8PV 「フィルムから来た旅人」",
+          "publishedAt": "2026-12-11T12:10:22Z",
+          "duration": 218,
+          "captions": true
+        },
+        "KRg4KB4DBQk": {
+          "title": "【崩壊：スターレイル】 無名のネガフィルムPV 「終着駅：第一幕」",
+          "publishedAt": "2026-12-11T12:05:19Z",
+          "duration": 142,
+          "captions": true
         }
       },
       "kr": {
@@ -17723,6 +17779,30 @@
           "publishedAt": "2026-12-11T03:35:06Z",
           "duration": 55,
           "captions": false
+        },
+        "BGPyveyyN48": {
+          "title": "4.8 버전 「필름에서 온 여행객」 버전 프리뷰 한눈에 보기",
+          "publishedAt": "2026-12-11T13:35:23Z",
+          "duration": 65,
+          "captions": false
+        },
+        "eYPJqHbbYZM": {
+          "title": "4.8 버전 PV: 「필름에서 온 여행객」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-11T12:10:14Z",
+          "duration": 218,
+          "captions": true
+        },
+        "icurj1hV2gA": {
+          "title": "〈붕괴: 스타레일〉 4.8 버전 「필름에서 온 여행객」 프리뷰 스페셜 프로그램",
+          "publishedAt": "2026-12-11T12:06:53Z",
+          "duration": 2355,
+          "captions": true
+        },
+        "1xrJcXMjxzs": {
+          "title": "무명의 필름 PV: 「종착역: S#1」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-11T12:05:14Z",
+          "duration": 142,
+          "captions": true
         }
       },
       "cn": {
@@ -22717,12 +22797,147 @@
           "publishedAt": "2026-12-11T03:38:13Z",
           "duration": 55,
           "captions": false
+        },
+        "FXADLPg1tmg": {
+          "title": "V4.8「来自胶卷的旅客」版本前瞻速览",
+          "publishedAt": "2026-12-11T13:35:46Z",
+          "duration": 65,
+          "captions": false
+        },
+        "T8rLkzxn2I4": {
+          "title": "《崩坏：星穹铁道》4.8版本PV：「来自胶卷的旅客」",
+          "publishedAt": "2026-12-11T12:10:12Z",
+          "duration": 218,
+          "captions": true
+        },
+        "_JIBEvFV3Yg": {
+          "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+          "publishedAt": "2026-12-11T12:05:00Z",
+          "duration": 142,
+          "captions": true
+        },
+        "AaW6XK_tETg": {
+          "title": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」 前瞻特别节目",
+          "publishedAt": "2026-12-11T12:03:15Z",
+          "duration": 2100,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ggYdKKfA_WY",
+        "title": "Version 4.8 \"Traveler from the Film Reel\" Preview",
+        "publishedAt": "2026-12-11T13:35:15Z",
+        "duration": 65,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "FieOhwj15go",
+          "title": "Ver.4.8「フィルムから来た旅人」予告番組速報",
+          "publishedAt": "2026-12-11T13:35:25Z",
+          "duration": 65,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "BGPyveyyN48",
+          "title": "4.8 버전 「필름에서 온 여행객」 버전 프리뷰 한눈에 보기",
+          "publishedAt": "2026-12-11T13:35:23Z",
+          "duration": 65,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "FXADLPg1tmg",
+          "title": "V4.8「来自胶卷的旅客」版本前瞻速览",
+          "publishedAt": "2026-12-11T13:35:46Z",
+          "duration": 65,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "OzbfCoIYG-I",
+        "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T12:10:09Z",
+        "duration": 218,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "uuAhCrMIUAw",
+          "title": "【崩壊：スターレイル】 Ver.4.8PV 「フィルムから来た旅人」",
+          "publishedAt": "2026-12-11T12:10:22Z",
+          "duration": 218,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "eYPJqHbbYZM",
+          "title": "4.8 버전 PV: 「필름에서 온 여행객」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-11T12:10:14Z",
+          "duration": 218,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "T8rLkzxn2I4",
+          "title": "《崩坏：星穹铁道》4.8版本PV：「来自胶卷的旅客」",
+          "publishedAt": "2026-12-11T12:10:12Z",
+          "duration": 218,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "HyZCRRHn7YM",
+        "title": "Innominate Negative Trailer — \"Final Stop: Scene 1\" | Honkai: Star Rail",
+        "publishedAt": "2026-12-11T12:05:21Z",
+        "duration": 142,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "KRg4KB4DBQk",
+          "title": "【崩壊：スターレイル】 無名のネガフィルムPV 「終着駅：第一幕」",
+          "publishedAt": "2026-12-11T12:05:19Z",
+          "duration": 142,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "1xrJcXMjxzs",
+          "title": "무명의 필름 PV: 「종착역: S#1」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-11T12:05:14Z",
+          "duration": 142,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "_JIBEvFV3Yg",
+          "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+          "publishedAt": "2026-12-11T12:05:00Z",
+          "duration": 142,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "6o72hUnNNEY",
@@ -52464,5 +52679,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T10:51:08.193Z"
+  "updatedAt": "2026-12-11T18:32:46.173Z"
 }
