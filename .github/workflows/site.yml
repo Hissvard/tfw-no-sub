@@ -3,9 +3,15 @@ name: Update catalog and deploy
 on:
   push:
     branches: [master]
+  # The on-time trigger is scheduler/, a Cloudflare cron; GitHub's own schedule often runs hours late and is only a fallback.
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
+    inputs:
+      scheduled:
+        description: Deploy only if the catalog changed
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -22,7 +28,10 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
+      # A run queued behind another, or re-run, would otherwise check out the commit it started from and fail to push.
       - uses: actions/checkout@v7
+        with:
+          ref: master
 
       - uses: actions/setup-node@v7
         with:
@@ -50,7 +59,7 @@ jobs:
   # Scheduled runs only redeploy when the catalog changed; pushes and manual runs always deploy.
   deploy:
     needs: update
-    if: github.event_name != 'schedule' || needs.update.outputs.changed == 'true'
+    if: (github.event_name != 'schedule' && !inputs.scheduled) || needs.update.outputs.changed == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

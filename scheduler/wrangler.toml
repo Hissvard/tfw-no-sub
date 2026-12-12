@@ -1,0 +1,10 @@
+name = "tfwnosub-scheduler"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[vars]
+REPO = "Hissvard/tfw-no-sub"
