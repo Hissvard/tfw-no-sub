@@ -7052,6 +7052,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "GVHpwqFiVlc": {
+        "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
+        "publishedAt": "2026-12-12T04:00:22Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12515,6 +12523,12 @@
           "publishedAt": "2026-12-11T12:05:19Z",
           "duration": 142,
           "captions": true
+        },
+        "eupJnqO-TUw": {
+          "title": "「名もなき宇宙の幻想」| ホタル・燐光（リンコウ）",
+          "publishedAt": "2026-12-12T04:00:22Z",
+          "duration": 19,
+          "captions": false
         }
       },
       "kr": {
@@ -17803,6 +17817,12 @@
           "publishedAt": "2026-12-11T12:05:14Z",
           "duration": 142,
           "captions": true
+        },
+        "JjcwdBccfpE": {
+          "title": "「무명 우주 광상」 | 반디•끝빛",
+          "publishedAt": "2026-12-12T04:00:40Z",
+          "duration": 19,
+          "captions": false
         }
       },
       "cn": {
@@ -22821,12 +22841,55 @@
           "publishedAt": "2026-12-11T12:03:15Z",
           "duration": 2100,
           "captions": true
+        },
+        "f4GGgXLeNO4": {
+          "title": "「无名太空狂想」| 流萤•末光",
+          "publishedAt": "2026-12-12T04:00:25Z",
+          "duration": 19,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "GVHpwqFiVlc",
+        "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
+        "publishedAt": "2026-12-12T04:00:22Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "eupJnqO-TUw",
+          "title": "「名もなき宇宙の幻想」| ホタル・燐光（リンコウ）",
+          "publishedAt": "2026-12-12T04:00:22Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "JjcwdBccfpE",
+          "title": "「무명 우주 광상」 | 반디•끝빛",
+          "publishedAt": "2026-12-12T04:00:40Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "f4GGgXLeNO4",
+          "title": "「无名太空狂想」| 流萤•末光",
+          "publishedAt": "2026-12-12T04:00:25Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ggYdKKfA_WY",
@@ -52679,5 +52742,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T18:32:46.173Z"
+  "updatedAt": "2026-12-12T04:13:43.600Z"
 }
