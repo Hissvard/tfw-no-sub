@@ -22,11 +22,40 @@
 
     <header class="topbar">
         <a class="brand" href="./">tfw<span class="brand__accent">no</span>sub</a>
-        <label id="voice-preference" class="voice-preference" hidden>
-            <span class="voice-preference__label">Voice</span>
-            <select id="voice-preference-select" class="voice-preference__select"></select>
-        </label>
+        <div class="topbar__actions">
+            <label id="voice-preference" class="voice-preference" hidden>
+                <span class="voice-preference__label">Voice</span>
+                <select id="voice-preference-select" class="voice-preference__select" aria-label="Voice"></select>
+            </label>
+            <button id="feedback-open" class="button button--ghost button--small" type="button">Feedback</button>
+        </div>
     </header>
+
+    <dialog id="feedback" class="feedback" aria-labelledby="feedback-title">
+        <form id="feedback-form" class="feedback__form">
+            <h2 id="feedback-title" class="feedback__title">Feedback</h2>
+            <p class="feedback__intro">If there's missing subs or a feature you'd like added just let me know.</p>
+
+            <div class="field">
+                <label class="field__label" for="feedback-message">Message</label>
+                <textarea id="feedback-message" class="input feedback__message" name="message" required maxlength="4000" rows="6"></textarea>
+            </div>
+
+            <div class="field">
+                <label class="field__label" for="feedback-email">Email <span class="field__hint">optional, only if you'd like a reply</span></label>
+                <input id="feedback-email" class="input" name="email" type="email" autocomplete="email">
+            </div>
+
+            <input class="visually-hidden" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <p id="feedback-status" class="field__feedback" role="status"></p>
+
+            <div class="feedback__actions">
+                <button class="button button--ghost" type="button" data-feedback-close>Close</button>
+                <button id="feedback-send" class="button button--accent" type="submit">Send</button>
+            </div>
+        </form>
+    </dialog>
 
     <main id="home" class="view" hidden>
         <section class="section section--first" aria-labelledby="games-heading">

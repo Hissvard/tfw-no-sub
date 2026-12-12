@@ -5,6 +5,7 @@ import { SyncEngine, SyncStatus } from './sync.js';
 import { Timeline } from './timeline.js';
 import { describeLengthGap, describePlayerError, LandingView, PlayerView, showVoicePreference } from './ui.js';
 import { collectLanguages, readPreferredLanguage, storePreferredLanguage } from './voices.js';
+import { setUpFeedback } from './feedback.js';
 
 const VOLUME_KEY = 'tfwnosub.volume';
 const DEFAULT_VOLUME = 80;
@@ -14,6 +15,7 @@ const APP_NAME = 'TfwNoSub';
 const readCurrentLocation = () => readLocation(pathWithinSite(location.pathname, document.baseURI), location.search);
 const params = readCurrentLocation();
 const currentView = chooseView(params, location.hash);
+setUpFeedback(document.getElementById('feedback'), document.getElementById('feedback-open'));
 
 // The edit link differs from the share link only by its hash, which doesn't reload the page by itself.
 addEventListener('hashchange', () => {
