@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 703,
-      "latest": "2026-12-10T04:00:30Z",
-      "cover": "b3n6VvCsGxg"
+      "pairCount": 711,
+      "latest": "2026-12-12T11:00:19Z",
+      "cover": "bfIqAVjIn0I"
     },
     {
       "slug": "nte",
@@ -31,9 +31,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 819,
-      "latest": "2026-11-15T04:00:17Z",
-      "cover": "C8DuPjxUaAk"
+      "pairCount": 826,
+      "latest": "2026-12-12T06:00:15Z",
+      "cover": "OzbfCoIYG-I"
     },
     {
       "slug": "zzz",
@@ -55,8 +55,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2273,
-      "latest": "2026-12-10T04:04:07Z",
+      "pairCount": 2276,
+      "latest": "2026-12-12T10:00:39Z",
       "cover": "fpeZjZp5KpE"
     },
     {
@@ -66,9 +66,9 @@
         "jp",
         "kr"
       ],
-      "pairCount": 238,
-      "latest": "2026-12-06T07:23:51Z",
-      "cover": "hvM62iSbvQI"
+      "pairCount": 239,
+      "latest": "2026-12-11T09:30:26Z",
+      "cover": "VXfmMTbuHlA"
     },
     {
       "slug": "nikke",
@@ -109,10 +109,10 @@
       "languages": [
         "jp"
       ],
-      "pairCount": 50,
-      "latest": "2026-12-10T10:00:16Z",
-      "cover": "-we0_Pa-39o"
+      "pairCount": 54,
+      "latest": "2026-12-12T03:30:24Z",
+      "cover": "wI83Kexa6UU"
     }
   ],
-  "updatedAt": "2026-12-10T14:55:13.368Z"
+  "updatedAt": "2026-12-12T13:07:04.943Z"
 }

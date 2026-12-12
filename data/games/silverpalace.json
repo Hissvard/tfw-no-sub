@@ -462,6 +462,38 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "ccTIbxJbzlE": {
+        "title": "Silver Palace | TGA 2026 Special Trailer - Through the Flames",
+        "publishedAt": "2026-12-11T03:00:18Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "wI83Kexa6UU": {
+        "title": "Ashley: Night of Enchantment Demo",
+        "publishedAt": "2026-12-12T03:30:24Z",
+        "duration": 41,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "Is9TcB-yKTA": {
+        "title": "Silver Palace | Cinderella Character Demo - The Vengeful Ant",
+        "publishedAt": "2026-12-12T03:00:27Z",
+        "duration": 80,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "Pc28JZs8caY": {
+        "title": "Silver Palace | Cinderella Character Trailer - A Fairy Tale Buried Beneath the Ashes",
+        "publishedAt": "2026-12-12T02:00:12Z",
+        "duration": 183,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -771,12 +803,126 @@
           "publishedAt": "2025-05-13T02:00:23Z",
           "duration": 179,
           "captions": true
+        },
+        "XkGBDco8B70": {
+          "title": "『白銀の城』TGA 2026 スペシャルトレーラー | 炎を越えて",
+          "publishedAt": "2026-12-11T03:00:33Z",
+          "duration": 90,
+          "captions": true
+        },
+        "nNeBWkmtQ4w": {
+          "title": "アシュリー・魔法の夜 プレイ映像",
+          "publishedAt": "2026-12-12T03:30:19Z",
+          "duration": 41,
+          "captions": true
+        },
+        "VwG2VZd4d1s": {
+          "title": "『白銀の城』キャラクター紹介 |「シンデレラ」 ：復讐の蟻",
+          "publishedAt": "2026-12-12T03:00:15Z",
+          "duration": 80,
+          "captions": false
+        },
+        "0Zp60xQp24g": {
+          "title": "『白銀の城』キャラクターPV |「シンデレラ」：灰かぶり",
+          "publishedAt": "2026-12-12T02:00:38Z",
+          "duration": 183,
+          "captions": true
+        },
+        "lXT3KJ6nMrs": {
+          "title": "『白銀の城』リリース直前生放送「紅と灰のソワレ」｜12月12日（土）19:00～",
+          "publishedAt": "2026-12-12T11:59:29Z",
+          "duration": 7650,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "wI83Kexa6UU",
+        "title": "Ashley: Night of Enchantment Demo",
+        "publishedAt": "2026-12-12T03:30:24Z",
+        "duration": 41,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nNeBWkmtQ4w",
+          "title": "アシュリー・魔法の夜 プレイ映像",
+          "publishedAt": "2026-12-12T03:30:19Z",
+          "duration": 41,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Is9TcB-yKTA",
+        "title": "Silver Palace | Cinderella Character Demo - The Vengeful Ant",
+        "publishedAt": "2026-12-12T03:00:27Z",
+        "duration": 80,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "VwG2VZd4d1s",
+          "title": "『白銀の城』キャラクター紹介 |「シンデレラ」 ：復讐の蟻",
+          "publishedAt": "2026-12-12T03:00:15Z",
+          "duration": 80,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Pc28JZs8caY",
+        "title": "Silver Palace | Cinderella Character Trailer - A Fairy Tale Buried Beneath the Ashes",
+        "publishedAt": "2026-12-12T02:00:12Z",
+        "duration": 183,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "0Zp60xQp24g",
+          "title": "『白銀の城』キャラクターPV |「シンデレラ」：灰かぶり",
+          "publishedAt": "2026-12-12T02:00:38Z",
+          "duration": 183,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ccTIbxJbzlE",
+        "title": "Silver Palace | TGA 2026 Special Trailer - Through the Flames",
+        "publishedAt": "2026-12-11T03:00:18Z",
+        "duration": 90,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "XkGBDco8B70",
+          "title": "『白銀の城』TGA 2026 スペシャルトレーラー | 炎を越えて",
+          "publishedAt": "2026-12-11T03:00:33Z",
+          "duration": 90,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-we0_Pa-39o",
@@ -1828,5 +1974,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T14:55:13.365Z"
+  "updatedAt": "2026-12-12T13:07:04.942Z"
 }
