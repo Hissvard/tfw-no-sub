@@ -6236,6 +6236,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "bfIqAVjIn0I": {
+        "title": "New Federation News Flash | Resonance Limiter: From Conflicts to Unity",
+        "publishedAt": "2026-12-12T11:00:19Z",
+        "duration": 124,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11381,6 +11389,12 @@
           "publishedAt": "2026-12-12T02:00:19Z",
           "duration": 83,
           "captions": false
+        },
+        "QxzpF6iiZbc": {
+          "title": "ネオユニオン速報 | 共鳴リミッター：対立から共栄へ",
+          "publishedAt": "2026-12-12T11:00:33Z",
+          "duration": 124,
+          "captions": false
         }
       },
       "cn": {
@@ -16092,6 +16106,12 @@
           "title": "新聯邦快訊 | 歡迎蒞臨舊伊甸",
           "publishedAt": "2026-12-12T02:00:03Z",
           "duration": 83,
+          "captions": false
+        },
+        "V7PjKx8InZQ": {
+          "title": "新聯邦快訊 | 共鳴限擎：從對立到共榮",
+          "publishedAt": "2026-12-12T11:00:32Z",
+          "duration": 124,
           "captions": false
         }
       },
@@ -21069,12 +21089,55 @@
           "publishedAt": "2026-12-12T02:00:23Z",
           "duration": 83,
           "captions": false
+        },
+        "NNm5Tcaeiwo": {
+          "title": "신 연방 속보 | 공명 리미터: 대립에서 공영으로",
+          "publishedAt": "2026-12-12T11:00:27Z",
+          "duration": 125,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "bfIqAVjIn0I",
+        "title": "New Federation News Flash | Resonance Limiter: From Conflicts to Unity",
+        "publishedAt": "2026-12-12T11:00:19Z",
+        "duration": 124,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QxzpF6iiZbc",
+          "title": "ネオユニオン速報 | 共鳴リミッター：対立から共栄へ",
+          "publishedAt": "2026-12-12T11:00:33Z",
+          "duration": 124,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "V7PjKx8InZQ",
+          "title": "新聯邦快訊 | 共鳴限擎：從對立到共榮",
+          "publishedAt": "2026-12-12T11:00:32Z",
+          "duration": 124,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "NNm5Tcaeiwo",
+          "title": "신 연방 속보 | 공명 리미터: 대립에서 공영으로",
+          "publishedAt": "2026-12-12T11:00:27Z",
+          "duration": 125,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "WnJGdkcs2G4",
@@ -46562,5 +46625,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T04:02:42.658Z"
+  "updatedAt": "2026-12-12T13:06:52.616Z"
 }

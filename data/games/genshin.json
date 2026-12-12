@@ -19044,6 +19044,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "XAhudXlj9kM": {
+        "title": "I shall not flee. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-12T10:00:39Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35037,6 +35045,12 @@
           "publishedAt": "2026-12-11T10:00:05Z",
           "duration": 12,
           "captions": false
+        },
+        "zWTML9Phnpo": {
+          "title": "【原神】退路はないわ。 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-12T10:00:39Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "kr": {
@@ -49385,6 +49399,12 @@
           "publishedAt": "2026-12-11T10:00:03Z",
           "duration": 12,
           "captions": false
+        },
+        "airhEQIJ6LY": {
+          "title": "물러설 곳은 없다 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-12T10:00:30Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "cn": {
@@ -52711,6 +52731,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "XAhudXlj9kM",
+        "title": "I shall not flee. #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-12T10:00:39Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "zWTML9Phnpo",
+          "title": "【原神】退路はないわ。 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-12T10:00:39Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "airhEQIJ6LY",
+          "title": "물러설 곳은 없다 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-12T10:00:30Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Zp5H-UB-_z4",
@@ -122359,5 +122408,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T10:51:15.832Z"
+  "updatedAt": "2026-12-12T13:07:02.445Z"
 }

@@ -7060,6 +7060,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "FyA2BGFkKiI": {
+        "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
+        "publishedAt": "2026-12-12T06:00:15Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "iKgwO1GHqdc": {
+        "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
+        "publishedAt": "2026-12-12T05:00:29Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12529,6 +12545,18 @@
           "publishedAt": "2026-12-12T04:00:22Z",
           "duration": 19,
           "captions": false
+        },
+        "Fo34F4UDJWE": {
+          "title": "「名もなき宇宙の幻想」| 開拓者・終焉",
+          "publishedAt": "2026-12-12T06:00:19Z",
+          "duration": 20,
+          "captions": false
+        },
+        "AicX4PhneHs": {
+          "title": "「名もなき宇宙の幻想」| ナクシビト",
+          "publishedAt": "2026-12-12T05:00:12Z",
+          "duration": 20,
+          "captions": false
         }
       },
       "kr": {
@@ -17823,6 +17851,18 @@
           "publishedAt": "2026-12-12T04:00:40Z",
           "duration": 19,
           "captions": false
+        },
+        "g8N1V1Vi8fw": {
+          "title": "「무명 우주 광상」 | 개척자•종말",
+          "publishedAt": "2026-12-12T06:00:13Z",
+          "duration": 20,
+          "captions": false
+        },
+        "9UVicQkPPTg": {
+          "title": "「무명 우주 광상」 | 실향객",
+          "publishedAt": "2026-12-12T05:00:36Z",
+          "duration": 20,
+          "captions": false
         }
       },
       "cn": {
@@ -22847,12 +22887,98 @@
           "publishedAt": "2026-12-12T04:00:25Z",
           "duration": 19,
           "captions": false
+        },
+        "RchKy97y1B4": {
+          "title": "「无名太空狂想」| 开拓者•终末",
+          "publishedAt": "2026-12-12T06:00:19Z",
+          "duration": 20,
+          "captions": false
+        },
+        "y8qIwiyq0q0": {
+          "title": "「无名太空狂想」| 失乡客",
+          "publishedAt": "2026-12-12T05:00:26Z",
+          "duration": 20,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "FyA2BGFkKiI",
+        "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
+        "publishedAt": "2026-12-12T06:00:15Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Fo34F4UDJWE",
+          "title": "「名もなき宇宙の幻想」| 開拓者・終焉",
+          "publishedAt": "2026-12-12T06:00:19Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "g8N1V1Vi8fw",
+          "title": "「무명 우주 광상」 | 개척자•종말",
+          "publishedAt": "2026-12-12T06:00:13Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "RchKy97y1B4",
+          "title": "「无名太空狂想」| 开拓者•终末",
+          "publishedAt": "2026-12-12T06:00:19Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "iKgwO1GHqdc",
+        "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
+        "publishedAt": "2026-12-12T05:00:29Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "AicX4PhneHs",
+          "title": "「名もなき宇宙の幻想」| ナクシビト",
+          "publishedAt": "2026-12-12T05:00:12Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "9UVicQkPPTg",
+          "title": "「무명 우주 광상」 | 실향객",
+          "publishedAt": "2026-12-12T05:00:36Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "y8qIwiyq0q0",
+          "title": "「无名太空狂想」| 失乡客",
+          "publishedAt": "2026-12-12T05:00:26Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "GVHpwqFiVlc",
@@ -52742,5 +52868,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T04:13:43.600Z"
+  "updatedAt": "2026-12-12T13:06:55.629Z"
 }
