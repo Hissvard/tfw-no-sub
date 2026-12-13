@@ -2061,6 +2061,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "h8MD6FSVNL0": {
+        "title": "[Chaos Zero Nightmare] AGF 2026 Event Recap",
+        "publishedAt": "2026-12-13T03:17:24Z",
+        "duration": 256,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -3714,6 +3722,12 @@
           "publishedAt": "2026-12-11T12:34:28Z",
           "duration": 9331,
           "captions": false
+        },
+        "btp_55yAAns": {
+          "title": "【カオスゼロナイトメア】AGF 2026 現地レポート映像",
+          "publishedAt": "2026-12-13T03:17:29Z",
+          "duration": 256,
+          "captions": false
         }
       },
       "kr": {
@@ -5318,12 +5332,47 @@
           "publishedAt": "2026-12-11T09:30:22Z",
           "duration": 228,
           "captions": false
+        },
+        "m4opMQFqjx8": {
+          "title": "[카오스 제로 나이트메어] AGF 2026 현장 스케치",
+          "publishedAt": "2026-12-13T03:18:00Z",
+          "duration": 256,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "h8MD6FSVNL0",
+        "title": "[Chaos Zero Nightmare] AGF 2026 Event Recap",
+        "publishedAt": "2026-12-13T03:17:24Z",
+        "duration": 256,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "btp_55yAAns",
+          "title": "【カオスゼロナイトメア】AGF 2026 現地レポート映像",
+          "publishedAt": "2026-12-13T03:17:29Z",
+          "duration": 256,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "m4opMQFqjx8",
+          "title": "[카오스 제로 나이트메어] AGF 2026 현장 스케치",
+          "publishedAt": "2026-12-13T03:18:00Z",
+          "duration": 256,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "VXfmMTbuHlA",
@@ -12040,5 +12089,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T18:32:54.802Z"
+  "updatedAt": "2026-12-13T03:30:19.170Z"
 }
