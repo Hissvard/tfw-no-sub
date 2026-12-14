@@ -19060,6 +19060,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "sjFzNk_wbEM": {
+        "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-14T04:00:35Z",
+        "duration": 249,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35065,6 +35073,12 @@
           "publishedAt": "2026-12-14T03:00:14Z",
           "duration": 21,
           "captions": false
+        },
+        "dhWMIVYRKng": {
+          "title": "【原神】キャラクタートレーラー アナスターシャ（CV：戸松遥）「黎明」",
+          "publishedAt": "2026-12-14T04:00:00Z",
+          "duration": 249,
+          "captions": true
         }
       },
       "kr": {
@@ -49425,6 +49439,12 @@
           "publishedAt": "2026-12-14T03:00:08Z",
           "duration": 21,
           "captions": false
+        },
+        "4zVP7Jt_5Tk": {
+          "title": "원신 | 캐릭터 트레일러-「아나스타샤: 여명」",
+          "publishedAt": "2026-12-14T04:00:10Z",
+          "duration": 249,
+          "captions": true
         }
       },
       "cn": {
@@ -52745,12 +52765,55 @@
           "publishedAt": "2026-12-10T04:00:12Z",
           "duration": 293,
           "captions": false
+        },
+        "Iug_Q7vMAy8": {
+          "title": "《原神》角色预告-「安娜丝塔夏：破晓」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-14T04:00:24Z",
+          "duration": 249,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "sjFzNk_wbEM",
+        "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-14T04:00:35Z",
+        "duration": 249,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "dhWMIVYRKng",
+          "title": "【原神】キャラクタートレーラー アナスターシャ（CV：戸松遥）「黎明」",
+          "publishedAt": "2026-12-14T04:00:00Z",
+          "duration": 249,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "4zVP7Jt_5Tk",
+          "title": "원신 | 캐릭터 트레일러-「아나스타샤: 여명」",
+          "publishedAt": "2026-12-14T04:00:10Z",
+          "duration": 249,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "Iug_Q7vMAy8",
+          "title": "《原神》角色预告-「安娜丝塔夏：破晓」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-14T04:00:24Z",
+          "duration": 249,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "cteVSmzB_TU",
@@ -122457,5 +122520,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T03:30:21.677Z"
+  "updatedAt": "2026-12-14T04:30:17.743Z"
 }
