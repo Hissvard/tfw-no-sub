@@ -19052,6 +19052,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "cteVSmzB_TU": {
+        "title": "Holy One of All Winters, Sovereign of Grace and Absolution. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-14T03:00:03Z",
+        "duration": 21,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35051,6 +35059,12 @@
           "publishedAt": "2026-12-12T10:00:39Z",
           "duration": 26,
           "captions": false
+        },
+        "dhTnSpnlP6c": {
+          "title": "【原神】「諸冬の聖者」、「慈悲と赦罪の君主」#アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-14T03:00:14Z",
+          "duration": 21,
+          "captions": false
         }
       },
       "kr": {
@@ -49405,6 +49419,12 @@
           "publishedAt": "2026-12-12T10:00:30Z",
           "duration": 26,
           "captions": false
+        },
+        "-typJVqaLqM": {
+          "title": "모든 겨울의 성자, 자비와 사면의 군왕 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-14T03:00:08Z",
+          "duration": 21,
+          "captions": false
         }
       },
       "cn": {
@@ -52731,6 +52751,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "cteVSmzB_TU",
+        "title": "Holy One of All Winters, Sovereign of Grace and Absolution. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-14T03:00:03Z",
+        "duration": 21,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "dhTnSpnlP6c",
+          "title": "【原神】「諸冬の聖者」、「慈悲と赦罪の君主」#アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-14T03:00:14Z",
+          "duration": 21,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "-typJVqaLqM",
+          "title": "모든 겨울의 성자, 자비와 사면의 군왕 #아나스타샤 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-14T03:00:08Z",
+          "duration": 21,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "XAhudXlj9kM",
@@ -122408,5 +122457,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:07:02.445Z"
+  "updatedAt": "2026-12-14T03:30:21.677Z"
 }
