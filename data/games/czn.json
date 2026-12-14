@@ -2069,6 +2069,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "DyGg2ZWSD5A": {
+        "title": "[Chaos Zero Nightmare] AGF 2026 DJ Performance BGM REMIX Full Version | Remix. ESAI",
+        "publishedAt": "2026-12-14T09:00:02Z",
+        "duration": 1595,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -3734,6 +3742,12 @@
           "publishedAt": "2026-12-13T10:04:05Z",
           "duration": 56,
           "captions": false
+        },
+        "7qzAECgPshE": {
+          "title": "【カオスゼロナイトメア】 AGF 2026 DJパフォーマンス BGM REMIX フルバージョン | Remix. ESAI",
+          "publishedAt": "2026-12-14T09:00:28Z",
+          "duration": 1595,
+          "captions": false
         }
       },
       "kr": {
@@ -5344,12 +5358,47 @@
           "publishedAt": "2026-12-13T03:18:00Z",
           "duration": 256,
           "captions": false
+        },
+        "bNkx40b8vBg": {
+          "title": "[카오스 제로 나이트메어] AGF 2026 DJ 공연 BGM REMIX 풀버전 | Remix. ESAI",
+          "publishedAt": "2026-12-14T09:00:15Z",
+          "duration": 1595,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "DyGg2ZWSD5A",
+        "title": "[Chaos Zero Nightmare] AGF 2026 DJ Performance BGM REMIX Full Version | Remix. ESAI",
+        "publishedAt": "2026-12-14T09:00:02Z",
+        "duration": 1595,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "7qzAECgPshE",
+          "title": "【カオスゼロナイトメア】 AGF 2026 DJパフォーマンス BGM REMIX フルバージョン | Remix. ESAI",
+          "publishedAt": "2026-12-14T09:00:28Z",
+          "duration": 1595,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "bNkx40b8vBg",
+          "title": "[카오스 제로 나이트메어] AGF 2026 DJ 공연 BGM REMIX 풀버전 | Remix. ESAI",
+          "publishedAt": "2026-12-14T09:00:15Z",
+          "duration": 1595,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "h8MD6FSVNL0",
@@ -12095,5 +12144,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T10:30:36.480Z"
+  "updatedAt": "2026-12-14T09:30:24.655Z"
 }

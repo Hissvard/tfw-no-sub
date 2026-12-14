@@ -6469,6 +6469,13 @@
         "short": false,
         "maxres": false,
         "captions": false
+      },
+      "RUCeaI4JHT0": {
+        "title": "Arknights Animation PV - Bolívar Diagnosed",
+        "publishedAt": "2026-12-14T09:00:09Z",
+        "duration": 16,
+        "captions": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -17862,12 +17869,46 @@
           "publishedAt": "2026-12-09T09:02:35Z",
           "duration": 104,
           "captions": false
+        },
+        "_eqrnIR3bEg": {
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 애니메이션 PV",
+          "publishedAt": "2026-12-14T09:04:41Z",
+          "duration": 16,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "RUCeaI4JHT0",
+        "title": "Arknights Animation PV - Bolívar Diagnosed",
+        "publishedAt": "2026-12-14T09:00:09Z",
+        "duration": 16,
+        "captions": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Kqy9C9sLZYU",
+          "title": "アークナイツ「密林の腫瘍」アニメPV",
+          "publishedAt": "2026-12-14T08:55:10Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "_eqrnIR3bEg",
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 애니메이션 PV",
+          "publishedAt": "2026-12-14T09:04:41Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "vD0ghiulGaY",
@@ -38053,5 +38094,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T08:59:08.023Z"
+  "updatedAt": "2026-12-14T09:30:28.498Z"
 }
