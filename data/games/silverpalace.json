@@ -494,6 +494,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "RQ8gPbNV74k": {
+        "title": "Silver Palace | Official Launch Trailer - The Hour of Unveiling",
+        "publishedAt": "2026-12-14T02:00:17Z",
+        "duration": 111,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -833,12 +841,39 @@
           "publishedAt": "2026-12-12T11:59:29Z",
           "duration": 7650,
           "captions": false
+        },
+        "Y8OXm63VtrA": {
+          "title": "『白銀の城』正式リリースPV | 幕を破るとき",
+          "publishedAt": "2026-12-14T02:00:20Z",
+          "duration": 111,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "RQ8gPbNV74k",
+        "title": "Silver Palace | Official Launch Trailer - The Hour of Unveiling",
+        "publishedAt": "2026-12-14T02:00:17Z",
+        "duration": 111,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Y8OXm63VtrA",
+          "title": "『白銀の城』正式リリースPV | 幕を破るとき",
+          "publishedAt": "2026-12-14T02:00:20Z",
+          "duration": 111,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "wI83Kexa6UU",
@@ -1974,5 +2009,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:07:04.942Z"
+  "updatedAt": "2026-12-14T02:30:24.535Z"
 }
