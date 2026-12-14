@@ -6475,7 +6475,8 @@
         "publishedAt": "2026-12-14T09:00:09Z",
         "duration": 16,
         "captions": false,
-        "maxres": true
+        "maxres": true,
+        "short": false
       }
     },
     "voices": {
@@ -17875,6 +17876,12 @@
           "publishedAt": "2026-12-14T09:04:41Z",
           "duration": 16,
           "captions": false
+        },
+        "sA5CDlFs7Ks": {
+          "title": "[AGF 2026] 요스타 '명일방주' 부스 현장 스케치 영상",
+          "publishedAt": "2026-12-14T10:14:37Z",
+          "duration": 100,
+          "captions": false
         }
       }
     }
@@ -17888,7 +17895,8 @@
         "publishedAt": "2026-12-14T09:00:09Z",
         "duration": 16,
         "captions": false,
-        "maxres": true
+        "maxres": true,
+        "short": false
       },
       "voices": {
         "jp": {
@@ -38094,5 +38102,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T09:30:28.498Z"
+  "updatedAt": "2026-12-14T10:30:40.537Z"
 }
