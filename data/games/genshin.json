@@ -19116,6 +19116,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "cXCQOU-3n6o": {
+        "title": "\"I Have Taken My Place on the Board. We Suffer Not in Vain.\" #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-15T03:00:26Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35163,6 +35171,12 @@
           "publishedAt": "2026-12-14T12:00:14Z",
           "duration": 14,
           "captions": false
+        },
+        "JC864y1XtaI": {
+          "title": "【原神】「対局に身を投じた以上…苦しみを無駄にはしない。」 #天理に反逆を #アナスターシャ",
+          "publishedAt": "2026-12-15T03:00:11Z",
+          "duration": 20,
+          "captions": false
         }
       },
       "kr": {
@@ -49565,6 +49579,12 @@
           "publishedAt": "2026-12-14T12:00:28Z",
           "duration": 14,
           "captions": false
+        },
+        "rD0dutgszcI": {
+          "title": "「이미 판에 몸을 던진 이상, 고난을 헛되이 하지 않으리라」 #티바트vs파네스 #아나스타샤 #원신",
+          "publishedAt": "2026-12-15T03:00:26Z",
+          "duration": 20,
+          "captions": false
         }
       },
       "cn": {
@@ -52897,6 +52917,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "cXCQOU-3n6o",
+        "title": "\"I Have Taken My Place on the Board. We Suffer Not in Vain.\" #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-15T03:00:26Z",
+        "duration": 20,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "JC864y1XtaI",
+          "title": "【原神】「対局に身を投じた以上…苦しみを無駄にはしない。」 #天理に反逆を #アナスターシャ",
+          "publishedAt": "2026-12-15T03:00:11Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "rD0dutgszcI",
+          "title": "「이미 판에 몸을 던진 이상, 고난을 헛되이 하지 않으리라」 #티바트vs파네스 #아나스타샤 #원신",
+          "publishedAt": "2026-12-15T03:00:26Z",
+          "duration": 20,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "SAkhLEyEaAI",
@@ -122814,5 +122863,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T12:30:25.994Z"
+  "updatedAt": "2026-12-15T03:30:20.743Z"
 }

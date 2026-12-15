@@ -6244,6 +6244,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "Mg-XMwvgn5g": {
+        "title": "Wuthering Waves Special Record | Commitment to Tomorrow",
+        "publishedAt": "2026-12-15T03:00:03Z",
+        "duration": 120,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11394,6 +11402,12 @@
           "title": "ネオユニオン速報 | 共鳴リミッター：対立から共栄へ",
           "publishedAt": "2026-12-12T11:00:33Z",
           "duration": 124,
+          "captions": false
+        },
+        "WfQ6jJv-AWw": {
+          "title": "『鳴潮』特別映像記録 | 明日を築く",
+          "publishedAt": "2026-12-15T03:00:29Z",
+          "duration": 120,
           "captions": false
         }
       },
@@ -21101,12 +21115,55 @@
           "publishedAt": "2026-12-12T11:00:27Z",
           "duration": 125,
           "captions": false
+        },
+        "3SB07woqtxI": {
+          "title": "『명조:워더링 웨이브』 특별 영상 | 더 나은 내일",
+          "publishedAt": "2026-12-15T03:00:16Z",
+          "duration": 120,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Mg-XMwvgn5g",
+        "title": "Wuthering Waves Special Record | Commitment to Tomorrow",
+        "publishedAt": "2026-12-15T03:00:03Z",
+        "duration": 120,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "WfQ6jJv-AWw",
+          "title": "『鳴潮』特別映像記録 | 明日を築く",
+          "publishedAt": "2026-12-15T03:00:29Z",
+          "duration": 120,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "oDGh7ZPBPJI",
+          "title": "《鳴潮》特別影像記錄 | 鑄就明日",
+          "publishedAt": "2026-12-15T03:00:02Z",
+          "duration": 120,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "3SB07woqtxI",
+          "title": "『명조:워더링 웨이브』 특별 영상 | 더 나은 내일",
+          "publishedAt": "2026-12-15T03:00:16Z",
+          "duration": 120,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "bfIqAVjIn0I",
@@ -46631,5 +46688,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T03:00:12.640Z"
+  "updatedAt": "2026-12-15T03:30:11.245Z"
 }
