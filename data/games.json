@@ -31,8 +31,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 826,
-      "latest": "2026-12-12T06:00:15Z",
+      "pairCount": 827,
+      "latest": "2026-12-15T04:00:03Z",
       "cover": "OzbfCoIYG-I"
     },
     {
@@ -55,9 +55,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2285,
-      "latest": "2026-12-15T03:00:26Z",
-      "cover": "sjFzNk_wbEM"
+      "pairCount": 2290,
+      "latest": "2026-12-15T04:04:18Z",
+      "cover": "FKS98trxNgM"
     },
     {
       "slug": "czn",
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-15T03:30:23.768Z"
+  "updatedAt": "2026-12-15T04:27:26.667Z"
 }

@@ -7076,6 +7076,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "o0WDpIO7ZkI": {
+        "title": "Trailblaze Memoir | Before Heading to Terra Innominata",
+        "publishedAt": "2026-12-15T04:00:03Z",
+        "duration": 51,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12557,6 +12565,12 @@
           "publishedAt": "2026-12-12T05:00:12Z",
           "duration": 20,
           "captions": false
+        },
+        "ha3VRDEv8sE": {
+          "title": "開拓手記 | ムメイカイへ向かう前に",
+          "publishedAt": "2026-12-15T04:00:37Z",
+          "duration": 51,
+          "captions": false
         }
       },
       "kr": {
@@ -17863,6 +17877,12 @@
           "publishedAt": "2026-12-12T05:00:36Z",
           "duration": 20,
           "captions": false
+        },
+        "mDKUkgOqNrw": {
+          "title": "개척 수기 | 무명계로 향하기 전",
+          "publishedAt": "2026-12-15T04:00:37Z",
+          "duration": 51,
+          "captions": false
         }
       },
       "cn": {
@@ -22899,12 +22919,55 @@
           "publishedAt": "2026-12-12T05:00:26Z",
           "duration": 20,
           "captions": false
+        },
+        "vnC0UvQ9K6Y": {
+          "title": "开拓手记 | 去往无名域之前",
+          "publishedAt": "2026-12-15T04:00:20Z",
+          "duration": 51,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "o0WDpIO7ZkI",
+        "title": "Trailblaze Memoir | Before Heading to Terra Innominata",
+        "publishedAt": "2026-12-15T04:00:03Z",
+        "duration": 51,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ha3VRDEv8sE",
+          "title": "開拓手記 | ムメイカイへ向かう前に",
+          "publishedAt": "2026-12-15T04:00:37Z",
+          "duration": 51,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "mDKUkgOqNrw",
+          "title": "개척 수기 | 무명계로 향하기 전",
+          "publishedAt": "2026-12-15T04:00:37Z",
+          "duration": 51,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "vnC0UvQ9K6Y",
+          "title": "开拓手记 | 去往无名域之前",
+          "publishedAt": "2026-12-15T04:00:20Z",
+          "duration": 51,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "FyA2BGFkKiI",
@@ -52868,5 +52931,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:06:55.629Z"
+  "updatedAt": "2026-12-15T04:27:18.696Z"
 }
