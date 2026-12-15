@@ -6477,6 +6477,14 @@
         "captions": false,
         "maxres": true,
         "short": false
+      },
+      "a0EBZSXFCdM": {
+        "title": "[Arknights X My Little Pony] Collaboration Official Trailer",
+        "publishedAt": "2026-12-15T09:00:23Z",
+        "duration": 95,
+        "captions": false,
+        "short": false,
+        "maxres": false
       }
     },
     "voices": {
@@ -11825,6 +11833,12 @@
           "title": "アークナイツ「密林の腫瘍」アニメPV",
           "publishedAt": "2026-12-14T08:55:10Z",
           "duration": 16,
+          "captions": false
+        },
+        "tfy0PUz89hI": {
+          "title": "アークナイツ × マイリトルポニー コラボPV",
+          "publishedAt": "2026-12-15T09:00:15Z",
+          "duration": 93,
           "captions": false
         }
       },
@@ -17888,12 +17902,47 @@
           "publishedAt": "2026-12-15T03:06:35Z",
           "duration": 25,
           "captions": false
+        },
+        "8pLg7wDDerM": {
+          "title": "[명일방주 X 마이 리틀 포니] 콜라보 이벤트 '우정은 마법' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-15T09:04:09Z",
+          "duration": 95,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "a0EBZSXFCdM",
+        "title": "[Arknights X My Little Pony] Collaboration Official Trailer",
+        "publishedAt": "2026-12-15T09:00:23Z",
+        "duration": 95,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "tfy0PUz89hI",
+          "title": "アークナイツ × マイリトルポニー コラボPV",
+          "publishedAt": "2026-12-15T09:00:15Z",
+          "duration": 93,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "8pLg7wDDerM",
+          "title": "[명일방주 X 마이 리틀 포니] 콜라보 이벤트 '우정은 마법' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-15T09:04:09Z",
+          "duration": 95,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "RUCeaI4JHT0",
@@ -38108,5 +38157,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T03:30:23.298Z"
+  "updatedAt": "2026-12-15T09:30:34.706Z"
 }
