@@ -7508,6 +7508,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "Zu9GSNDrH6Q": {
+        "title": "A.C.P.U.! HO HO HOLD IT! Story Event OST - Go! On! (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-16T06:00:02Z",
+        "duration": 173,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -13558,6 +13566,12 @@
           "title": "【ネタバレ注意】A.C.P.U.! HO HO HOLD IT! カットシーン │ 勝利の女神：NIKKE",
           "publishedAt": "2026-12-14T02:00:20Z",
           "duration": 98,
+          "captions": false
+        },
+        "QCL4vdRYpJ4": {
+          "title": "ストーリーイベントOST  - Go! On! | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-16T06:00:28Z",
+          "duration": 173,
           "captions": false
         }
       },
@@ -20299,6 +20313,12 @@
           "publishedAt": "2026-12-14T02:00:05Z",
           "duration": 98,
           "captions": false
+        },
+        "Ahcwl-PnERY": {
+          "title": "A.C.P.U.! HO HO HOLD IT! 신규 스토리 이벤트 OST - Go! On! | 승리의 여신: 니케",
+          "publishedAt": "2026-12-16T06:00:05Z",
+          "duration": 173,
+          "captions": false
         }
       },
       "cn": {
@@ -25395,12 +25415,55 @@
           "publishedAt": "2026-12-14T02:05:28Z",
           "duration": 98,
           "captions": false
+        },
+        "3hGTdK_YrYs": {
+          "title": "【A.C.P.U.! HO HO HOLD IT! 劇情活動 OST「Go! On!」 - full ver.】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-16T06:05:26Z",
+          "duration": 173,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Zu9GSNDrH6Q",
+        "title": "A.C.P.U.! HO HO HOLD IT! Story Event OST - Go! On! (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-16T06:00:02Z",
+        "duration": 173,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "QCL4vdRYpJ4",
+          "title": "ストーリーイベントOST  - Go! On! | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-16T06:00:28Z",
+          "duration": 173,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Ahcwl-PnERY",
+          "title": "A.C.P.U.! HO HO HOLD IT! 신규 스토리 이벤트 OST - Go! On! | 승리의 여신: 니케",
+          "publishedAt": "2026-12-16T06:00:05Z",
+          "duration": 173,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "3hGTdK_YrYs",
+          "title": "【A.C.P.U.! HO HO HOLD IT! 劇情活動 OST「Go! On!」 - full ver.】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-16T06:05:26Z",
+          "duration": 173,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-FlOuX_UY6Q",
@@ -55522,5 +55585,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T02:30:22.959Z"
+  "updatedAt": "2026-12-16T08:00:22.775Z"
 }
