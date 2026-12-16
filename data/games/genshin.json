@@ -19164,6 +19164,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "GcX_p6WWWsI": {
+        "title": "With the Frostcrown's Arrival, the Long Night Draws to a Close. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T03:35:31Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -49685,6 +49693,12 @@
           "publishedAt": "2026-12-15T04:00:03Z",
           "duration": 162,
           "captions": true
+        },
+        "a1g2PQNwZhU": {
+          "title": "얼음 왕관이 도래했으니, 기나긴 밤은 종언을 맞이하리라 #티바트vs파네스 #아나스타샤 #원신",
+          "publishedAt": "2026-12-16T03:35:26Z",
+          "duration": 25,
+          "captions": false
         }
       },
       "cn": {
@@ -53023,6 +53037,27 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "GcX_p6WWWsI",
+        "title": "With the Frostcrown's Arrival, the Long Night Draws to a Close. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T03:35:31Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "kr": {
+          "id": "a1g2PQNwZhU",
+          "title": "얼음 왕관이 도래했으니, 기나긴 밤은 종언을 맞이하리라 #티바트vs파네스 #아나스타샤 #원신",
+          "publishedAt": "2026-12-16T03:35:26Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "f1EQjYxPDP4",
@@ -123122,5 +123157,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T04:27:24.452Z"
+  "updatedAt": "2026-12-16T04:00:21.959Z"
 }
