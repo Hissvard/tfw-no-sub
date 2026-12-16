@@ -19172,6 +19172,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "FvNt4n7EFgE": {
+        "title": "Version 7.3 Now Available | Genshin Impact #Anastasya #TheWorldSheLoves #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T04:00:20Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "i23lwVfUgDU": {
+        "title": "New Archon Quests Act VII and Act VIII Now Available #TheWorldSheLoves #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T04:00:01Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35255,6 +35271,18 @@
           "publishedAt": "2026-12-15T04:00:39Z",
           "duration": 162,
           "captions": true
+        },
+        "fi3oQtO4vho": {
+          "title": "【原神】Ver.7.3正式リリース#アナスターシャ #彼女が愛する世界 #天理に反逆を",
+          "publishedAt": "2026-12-16T04:00:23Z",
+          "duration": 14,
+          "captions": false
+        },
+        "v2DABJ_0SFA": {
+          "title": "【原神】新たな魔神任務 第七幕、第八幕開放 #彼女が愛する世界 #天理に反逆を",
+          "publishedAt": "2026-12-16T04:00:01Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -49699,6 +49727,18 @@
           "publishedAt": "2026-12-16T03:35:26Z",
           "duration": 25,
           "captions": false
+        },
+        "WPxOAA-DH1Y": {
+          "title": "원신 | 7.3 버전 오픈 #원신 #아나스타샤 #그녀가사랑한세상 #티바트vs파네스",
+          "publishedAt": "2026-12-16T04:00:29Z",
+          "duration": 15,
+          "captions": false
+        },
+        "LlpKTIUYOmg": {
+          "title": "신규 마신 임무 제7막, 제8막 개방 #그녀가사랑한세상 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-16T04:00:11Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -53037,6 +53077,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "FvNt4n7EFgE",
+        "title": "Version 7.3 Now Available | Genshin Impact #Anastasya #TheWorldSheLoves #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T04:00:20Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "fi3oQtO4vho",
+          "title": "【原神】Ver.7.3正式リリース#アナスターシャ #彼女が愛する世界 #天理に反逆を",
+          "publishedAt": "2026-12-16T04:00:23Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "WPxOAA-DH1Y",
+          "title": "원신 | 7.3 버전 오픈 #원신 #아나스타샤 #그녀가사랑한세상 #티바트vs파네스",
+          "publishedAt": "2026-12-16T04:00:29Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "i23lwVfUgDU",
+        "title": "New Archon Quests Act VII and Act VIII Now Available #TheWorldSheLoves #TeyvatVSPhanes",
+        "publishedAt": "2026-12-16T04:00:01Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "v2DABJ_0SFA",
+          "title": "【原神】新たな魔神任務 第七幕、第八幕開放 #彼女が愛する世界 #天理に反逆を",
+          "publishedAt": "2026-12-16T04:00:01Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "LlpKTIUYOmg",
+          "title": "신규 마신 임무 제7막, 제8막 개방 #그녀가사랑한세상 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-16T04:00:11Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "GcX_p6WWWsI",
@@ -123157,5 +123255,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T04:00:21.959Z"
+  "updatedAt": "2026-12-16T05:00:23.356Z"
 }
