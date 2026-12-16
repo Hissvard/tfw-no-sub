@@ -19188,6 +19188,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "o7ey3VK6jps": {
+        "title": "Her Chains, Her Love — Anecdotes of Anastasya #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-16T10:00:14Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35289,6 +35297,12 @@
           "publishedAt": "2026-12-16T04:40:27Z",
           "duration": 25,
           "captions": false
+        },
+        "99NmORbpOm0": {
+          "title": "【原神】彼女の「枷」、彼女の「慈愛」——アナスターシャの逸話 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-16T10:00:39Z",
+          "duration": 30,
+          "captions": false
         }
       },
       "kr": {
@@ -49745,6 +49759,12 @@
           "publishedAt": "2026-12-16T04:00:11Z",
           "duration": 15,
           "captions": false
+        },
+        "XsG7MP1iJTk": {
+          "title": "그녀의 「족쇄」, 그녀의 「자애」——아나스타샤의 일화 #아나스타샤 #그녀가사랑한세상 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-16T10:00:37Z",
+          "duration": 30,
+          "captions": false
         }
       },
       "cn": {
@@ -53083,6 +53103,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "o7ey3VK6jps",
+        "title": "Her Chains, Her Love — Anecdotes of Anastasya #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-16T10:00:14Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "99NmORbpOm0",
+          "title": "【原神】彼女の「枷」、彼女の「慈愛」——アナスターシャの逸話 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-16T10:00:39Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "XsG7MP1iJTk",
+          "title": "그녀의 「족쇄」, 그녀의 「자애」——아나스타샤의 일화 #아나스타샤 #그녀가사랑한세상 #티바트vs파네스 #원신",
+          "publishedAt": "2026-12-16T10:00:37Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "FvNt4n7EFgE",
@@ -123269,5 +123318,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T05:30:20.489Z"
+  "updatedAt": "2026-12-16T10:30:23.894Z"
 }
