@@ -7092,6 +7092,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "ucaMYZbgKTM": {
+        "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
+        "publishedAt": "2026-12-16T04:00:13Z",
+        "duration": 436,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -12585,6 +12593,12 @@
           "publishedAt": "2026-12-16T03:00:35Z",
           "duration": 69,
           "captions": false
+        },
+        "9i6UxLoAbDE": {
+          "title": "【崩壊：スターレイル】イッテ星穹！——「エレン：サメメイドのスゴい魔法」",
+          "publishedAt": "2026-12-16T04:00:33Z",
+          "duration": 436,
+          "captions": true
         }
       },
       "kr": {
@@ -17903,6 +17917,12 @@
           "publishedAt": "2026-12-16T03:00:00Z",
           "duration": 69,
           "captions": false
+        },
+        "hBfgXaQKzQw": {
+          "title": "은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-16T04:00:02Z",
+          "duration": 434,
+          "captions": true
         }
       },
       "cn": {
@@ -22951,12 +22971,55 @@
           "publishedAt": "2026-12-16T03:00:30Z",
           "duration": 69,
           "captions": false
+        },
+        "KfjdV7mMadc": {
+          "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
+          "publishedAt": "2026-12-16T04:00:29Z",
+          "duration": 435,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ucaMYZbgKTM",
+        "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
+        "publishedAt": "2026-12-16T04:00:13Z",
+        "duration": 436,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "9i6UxLoAbDE",
+          "title": "【崩壊：スターレイル】イッテ星穹！——「エレン：サメメイドのスゴい魔法」",
+          "publishedAt": "2026-12-16T04:00:33Z",
+          "duration": 436,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "hBfgXaQKzQw",
+          "title": "은하탐구생활——「엘렌: 상어 하우스키핑의 끝내주는 마법」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-16T04:00:02Z",
+          "duration": 434,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "KfjdV7mMadc",
+          "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
+          "publishedAt": "2026-12-16T04:00:29Z",
+          "duration": 435,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ZRelFP0xNwI",
@@ -52994,5 +53057,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T03:30:28.847Z"
+  "updatedAt": "2026-12-16T05:30:13.885Z"
 }
