@@ -11848,6 +11848,12 @@
           "publishedAt": "2026-12-15T09:00:15Z",
           "duration": 93,
           "captions": false
+        },
+        "sXLHq0d1jyk": {
+          "title": "アークナイツ「密林の腫瘍」イベントPV",
+          "publishedAt": "2026-12-16T09:00:15Z",
+          "duration": 139,
+          "captions": false
         }
       },
       "kr": {
@@ -17922,12 +17928,47 @@
           "publishedAt": "2026-12-16T06:04:59Z",
           "duration": 31,
           "captions": false
+        },
+        "OCfp-WAUJ74": {
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-16T09:02:05Z",
+          "duration": 139,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Oduro5RJ0Yk",
+        "title": "Arknights Official Trailer - Bolívar Diagnosed",
+        "publishedAt": "2026-12-16T09:00:05Z",
+        "duration": 138,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "sXLHq0d1jyk",
+          "title": "アークナイツ「密林の腫瘍」イベントPV",
+          "publishedAt": "2026-12-16T09:00:15Z",
+          "duration": 139,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "OCfp-WAUJ74",
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-16T09:02:05Z",
+          "duration": 139,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "a0EBZSXFCdM",
@@ -38171,5 +38212,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T09:00:22.111Z"
+  "updatedAt": "2026-12-16T09:30:33.183Z"
 }
