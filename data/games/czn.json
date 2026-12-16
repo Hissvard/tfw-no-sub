@@ -2077,6 +2077,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "kR6zJSMiYvE": {
+        "title": "Caught by Idols, Forced to Dance😂 | AGF 2026",
+        "publishedAt": "2026-12-16T14:20:15Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -3748,6 +3756,12 @@
           "publishedAt": "2026-12-14T09:00:28Z",
           "duration": 1595,
           "captions": false
+        },
+        "wmawYNNdmt0": {
+          "title": "アイドルに連行された狂信者の末路😂 | AGF 2026",
+          "publishedAt": "2026-12-16T14:20:12Z",
+          "duration": 30,
+          "captions": false
         }
       },
       "kr": {
@@ -5370,6 +5384,27 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "kR6zJSMiYvE",
+        "title": "Caught by Idols, Forced to Dance😂 | AGF 2026",
+        "publishedAt": "2026-12-16T14:20:15Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "wmawYNNdmt0",
+          "title": "アイドルに連行された狂信者の末路😂 | AGF 2026",
+          "publishedAt": "2026-12-16T14:20:12Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "DyGg2ZWSD5A",
@@ -12144,5 +12179,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T09:30:24.655Z"
+  "updatedAt": "2026-12-16T14:30:33.351Z"
 }
