@@ -5378,6 +5378,12 @@
           "publishedAt": "2026-12-14T09:00:15Z",
           "duration": 1595,
           "captions": false
+        },
+        "_fO0xRvtlt8": {
+          "title": "도망치다 잡혀온 광신도의 최후😂 | AGF 2026",
+          "publishedAt": "2026-12-16T14:20:09Z",
+          "duration": 30,
+          "captions": false
         }
       }
     }
@@ -5399,6 +5405,14 @@
           "id": "wmawYNNdmt0",
           "title": "アイドルに連行された狂信者の末路😂 | AGF 2026",
           "publishedAt": "2026-12-16T14:20:12Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "_fO0xRvtlt8",
+          "title": "도망치다 잡혀온 광신도의 최후😂 | AGF 2026",
+          "publishedAt": "2026-12-16T14:20:09Z",
           "duration": 30,
           "captions": false,
           "offset": 0
@@ -12179,5 +12193,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T14:30:33.351Z"
+  "updatedAt": "2026-12-16T15:00:27.687Z"
 }
