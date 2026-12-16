@@ -7084,6 +7084,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "ZRelFP0xNwI": {
+        "title": "Character Preview | Ellen",
+        "publishedAt": "2026-12-16T03:00:01Z",
+        "duration": 69,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12571,6 +12579,12 @@
           "publishedAt": "2026-12-15T04:00:37Z",
           "duration": 51,
           "captions": false
+        },
+        "JNLBn_vioz4": {
+          "title": "キャラクタープレビュー | エレン",
+          "publishedAt": "2026-12-16T03:00:35Z",
+          "duration": 69,
+          "captions": false
         }
       },
       "kr": {
@@ -17883,6 +17897,12 @@
           "publishedAt": "2026-12-15T04:00:37Z",
           "duration": 51,
           "captions": false
+        },
+        "rE0sntJ15Tw": {
+          "title": "캐릭터 프리뷰 | 엘렌",
+          "publishedAt": "2026-12-16T03:00:00Z",
+          "duration": 69,
+          "captions": false
         }
       },
       "cn": {
@@ -22925,12 +22945,55 @@
           "publishedAt": "2026-12-15T04:00:20Z",
           "duration": 51,
           "captions": false
+        },
+        "TEX0wLRE17g": {
+          "title": "角色预览 | 艾莲",
+          "publishedAt": "2026-12-16T03:00:30Z",
+          "duration": 69,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ZRelFP0xNwI",
+        "title": "Character Preview | Ellen",
+        "publishedAt": "2026-12-16T03:00:01Z",
+        "duration": 69,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "JNLBn_vioz4",
+          "title": "キャラクタープレビュー | エレン",
+          "publishedAt": "2026-12-16T03:00:35Z",
+          "duration": 69,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "rE0sntJ15Tw",
+          "title": "캐릭터 프리뷰 | 엘렌",
+          "publishedAt": "2026-12-16T03:00:00Z",
+          "duration": 69,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "TEX0wLRE17g",
+          "title": "角色预览 | 艾莲",
+          "publishedAt": "2026-12-16T03:00:30Z",
+          "duration": 69,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "o0WDpIO7ZkI",
@@ -52931,5 +52994,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-15T04:27:18.696Z"
+  "updatedAt": "2026-12-16T03:30:28.847Z"
 }
