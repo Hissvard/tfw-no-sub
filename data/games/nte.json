@@ -2797,6 +2797,30 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "y42A0Xg_z8w": {
+        "title": "NTE | Nitsa Animated Short (ver.3)",
+        "publishedAt": "2026-12-17T08:10:06Z",
+        "duration": 46,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "OSuEOdqqWIU": {
+        "title": "NTE | Nitsa Animated Short (ver.2)",
+        "publishedAt": "2026-12-17T08:05:21Z",
+        "duration": 61,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "L3o-8tF2-6o": {
+        "title": "NTE | Nitsa Animated Short (ver.1)",
+        "publishedAt": "2026-12-17T08:00:15Z",
+        "duration": 49,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5062,6 +5086,24 @@
           "publishedAt": "2026-12-17T03:00:23Z",
           "duration": 216,
           "captions": true
+        },
+        "3NImND0Bm6o": {
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.3)",
+          "publishedAt": "2026-12-17T08:10:17Z",
+          "duration": 46,
+          "captions": false
+        },
+        "f7TBx776poU": {
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.2)",
+          "publishedAt": "2026-12-17T08:05:03Z",
+          "duration": 61,
+          "captions": false
+        },
+        "DzKUC8MT70o": {
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.1)",
+          "publishedAt": "2026-12-17T08:00:36Z",
+          "duration": 49,
+          "captions": false
         }
       },
       "kr": {
@@ -7074,12 +7116,117 @@
           "publishedAt": "2026-12-17T03:00:01Z",
           "duration": 216,
           "captions": true
+        },
+        "tfN_FBzX93k": {
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.3)",
+          "publishedAt": "2026-12-17T08:10:19Z",
+          "duration": 46,
+          "captions": false
+        },
+        "nehx4CPFK68": {
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.2)",
+          "publishedAt": "2026-12-17T08:05:16Z",
+          "duration": 61,
+          "captions": false
+        },
+        "5iuRIceKBXE": {
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.1)",
+          "publishedAt": "2026-12-17T08:00:30Z",
+          "duration": 49,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "y42A0Xg_z8w",
+        "title": "NTE | Nitsa Animated Short (ver.3)",
+        "publishedAt": "2026-12-17T08:10:06Z",
+        "duration": 46,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "3NImND0Bm6o",
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.3)",
+          "publishedAt": "2026-12-17T08:10:17Z",
+          "duration": 46,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "tfN_FBzX93k",
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.3)",
+          "publishedAt": "2026-12-17T08:10:19Z",
+          "duration": 46,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "OSuEOdqqWIU",
+        "title": "NTE | Nitsa Animated Short (ver.2)",
+        "publishedAt": "2026-12-17T08:05:21Z",
+        "duration": 61,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "f7TBx776poU",
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.2)",
+          "publishedAt": "2026-12-17T08:05:03Z",
+          "duration": 61,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "nehx4CPFK68",
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.2)",
+          "publishedAt": "2026-12-17T08:05:16Z",
+          "duration": 61,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "L3o-8tF2-6o",
+        "title": "NTE | Nitsa Animated Short (ver.1)",
+        "publishedAt": "2026-12-17T08:00:15Z",
+        "duration": 49,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "DzKUC8MT70o",
+          "title": "【NTE】ニーシャ キャラアニメ (Short Ver.1)",
+          "publishedAt": "2026-12-17T08:00:36Z",
+          "duration": 49,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "5iuRIceKBXE",
+          "title": "「이환」 니샤 캐릭터 애니메이션 (Short Ver.1)",
+          "publishedAt": "2026-12-17T08:00:30Z",
+          "duration": 49,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "dpX9JkRsNSs",
@@ -16552,5 +16699,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T03:30:14.995Z"
+  "updatedAt": "2026-12-17T08:30:18.788Z"
 }
