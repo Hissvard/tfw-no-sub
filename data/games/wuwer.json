@@ -6268,6 +6268,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "qzzA0mGHxzM": {
+        "title": "Post-Lament Anthropocene: Stars Intertwined | Anna",
+        "publishedAt": "2026-12-17T03:00:36Z",
+        "duration": 56,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11437,6 +11445,12 @@
           "publishedAt": "2026-12-17T02:00:24Z",
           "duration": 16,
           "captions": false
+        },
+        "Z86reZdJ8Oo": {
+          "title": "『後悲鳴人類記事:交錯する星群れ』共鳴者紹介 | アンナ",
+          "publishedAt": "2026-12-17T03:00:19Z",
+          "duration": 56,
+          "captions": false
         }
       },
       "cn": {
@@ -16172,6 +16186,12 @@
           "title": "新聯邦，見面在即Ⅴ",
           "publishedAt": "2026-12-17T02:00:12Z",
           "duration": 16,
+          "captions": false
+        },
+        "ME6lNMSOpA4": {
+          "title": "《寰宇人類注疏：群星交錯》共鳴者展示 | 安娜",
+          "publishedAt": "2026-12-17T03:00:17Z",
+          "duration": 56,
           "captions": false
         }
       },
@@ -21173,12 +21193,55 @@
           "publishedAt": "2026-12-17T02:00:21Z",
           "duration": 16,
           "captions": false
+        },
+        "DviYKt0k60U": {
+          "title": "공명자 화면 | 안나 #명조 #명조워더링웨이브 #안나",
+          "publishedAt": "2026-12-17T03:00:29Z",
+          "duration": 56,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "qzzA0mGHxzM",
+        "title": "Post-Lament Anthropocene: Stars Intertwined | Anna",
+        "publishedAt": "2026-12-17T03:00:36Z",
+        "duration": 56,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Z86reZdJ8Oo",
+          "title": "『後悲鳴人類記事:交錯する星群れ』共鳴者紹介 | アンナ",
+          "publishedAt": "2026-12-17T03:00:19Z",
+          "duration": 56,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ME6lNMSOpA4",
+          "title": "《寰宇人類注疏：群星交錯》共鳴者展示 | 安娜",
+          "publishedAt": "2026-12-17T03:00:17Z",
+          "duration": 56,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "DviYKt0k60U",
+          "title": "공명자 화면 | 안나 #명조 #명조워더링웨이브 #안나",
+          "publishedAt": "2026-12-17T03:00:29Z",
+          "duration": 56,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "nliQtfKCxJc",
@@ -46814,5 +46877,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T02:24:33.346Z"
+  "updatedAt": "2026-12-17T03:30:14.346Z"
 }

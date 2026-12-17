@@ -7100,6 +7100,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "lmKk7pnfvbI": {
+        "title": "Character Preview | Astra Yao",
+        "publishedAt": "2026-12-17T03:00:29Z",
+        "duration": 61,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12599,6 +12607,12 @@
           "publishedAt": "2026-12-16T04:00:33Z",
           "duration": 436,
           "captions": true
+        },
+        "mLqG5T6ETx8": {
+          "title": "キャラクタープレビュー | アストラ・ヤオ",
+          "publishedAt": "2026-12-17T03:00:31Z",
+          "duration": 61,
+          "captions": false
         }
       },
       "kr": {
@@ -17923,6 +17937,12 @@
           "publishedAt": "2026-12-16T04:00:02Z",
           "duration": 434,
           "captions": true
+        },
+        "UIMRgRR0Uls": {
+          "title": "캐릭터 프리뷰 | 아스트라 야오",
+          "publishedAt": "2026-12-17T03:00:11Z",
+          "duration": 61,
+          "captions": false
         }
       },
       "cn": {
@@ -22977,12 +22997,55 @@
           "publishedAt": "2026-12-16T04:00:29Z",
           "duration": 435,
           "captions": true
+        },
+        "NiNr3yJPn1A": {
+          "title": "角色预览 | 耀嘉音",
+          "publishedAt": "2026-12-17T03:00:39Z",
+          "duration": 61,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "lmKk7pnfvbI",
+        "title": "Character Preview | Astra Yao",
+        "publishedAt": "2026-12-17T03:00:29Z",
+        "duration": 61,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "mLqG5T6ETx8",
+          "title": "キャラクタープレビュー | アストラ・ヤオ",
+          "publishedAt": "2026-12-17T03:00:31Z",
+          "duration": 61,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "UIMRgRR0Uls",
+          "title": "캐릭터 프리뷰 | 아스트라 야오",
+          "publishedAt": "2026-12-17T03:00:11Z",
+          "duration": 61,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "NiNr3yJPn1A",
+          "title": "角色预览 | 耀嘉音",
+          "publishedAt": "2026-12-17T03:00:39Z",
+          "duration": 61,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ucaMYZbgKTM",
@@ -53057,5 +53120,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T05:30:13.885Z"
+  "updatedAt": "2026-12-17T03:30:18.780Z"
 }

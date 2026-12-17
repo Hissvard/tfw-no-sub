@@ -2789,6 +2789,14 @@
         "short": false,
         "maxres": true,
         "captions": false
+      },
+      "dpX9JkRsNSs": {
+        "title": "NTE Nitsa Animated Short | Friends",
+        "publishedAt": "2026-12-17T03:00:23Z",
+        "duration": 216,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -5048,6 +5056,12 @@
           "publishedAt": "2026-12-10T03:00:29Z",
           "duration": 344,
           "captions": false
+        },
+        "HMWmrqx4Gww": {
+          "title": "【NTE】ニーシャ キャラアニメ｜友達",
+          "publishedAt": "2026-12-17T03:00:23Z",
+          "duration": 216,
+          "captions": true
         }
       },
       "kr": {
@@ -7066,6 +7080,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "dpX9JkRsNSs",
+        "title": "NTE Nitsa Animated Short | Friends",
+        "publishedAt": "2026-12-17T03:00:23Z",
+        "duration": 216,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "HMWmrqx4Gww",
+          "title": "【NTE】ニーシャ キャラアニメ｜友達",
+          "publishedAt": "2026-12-17T03:00:23Z",
+          "duration": 216,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "DtDmeDVSBdc",
+          "title": "「이환」 니샤 캐릭터 애니메이션丨친구",
+          "publishedAt": "2026-12-17T03:00:01Z",
+          "duration": 216,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "22Y3_kvqjG4",
@@ -16509,5 +16552,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T03:00:11.371Z"
+  "updatedAt": "2026-12-17T03:30:14.995Z"
 }
