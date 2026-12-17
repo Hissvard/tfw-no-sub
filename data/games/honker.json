@@ -7108,6 +7108,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "uC5rxoX-PH8": {
+        "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
+        "publishedAt": "2026-12-17T04:00:33Z",
+        "duration": 550,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -12613,6 +12621,12 @@
           "publishedAt": "2026-12-17T03:00:31Z",
           "duration": 61,
           "captions": false
+        },
+        "P5O9cn2eUqk": {
+          "title": "【崩壊：スターレイル】イッテ星穹！——「アストラ・ヤオ：アストラは輝くスター！」",
+          "publishedAt": "2026-12-17T04:00:04Z",
+          "duration": 549,
+          "captions": true
         }
       },
       "kr": {
@@ -17943,6 +17957,12 @@
           "publishedAt": "2026-12-17T03:00:11Z",
           "duration": 61,
           "captions": false
+        },
+        "U64qEF7NKjk": {
+          "title": "은하탐구생활——「아스트라 야오: 아스트라와 별빛 목소리」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-17T04:00:38Z",
+          "duration": 548,
+          "captions": true
         }
       },
       "cn": {
@@ -23003,12 +23023,55 @@
           "publishedAt": "2026-12-17T03:00:39Z",
           "duration": 61,
           "captions": false
+        },
+        "E2eLKmHFyns": {
+          "title": "《崩坏：星穹铁道》走近星穹——「耀嘉音：是嘉音，也是佳音」",
+          "publishedAt": "2026-12-17T04:00:37Z",
+          "duration": 550,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "uC5rxoX-PH8",
+        "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
+        "publishedAt": "2026-12-17T04:00:33Z",
+        "duration": 550,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "P5O9cn2eUqk",
+          "title": "【崩壊：スターレイル】イッテ星穹！——「アストラ・ヤオ：アストラは輝くスター！」",
+          "publishedAt": "2026-12-17T04:00:04Z",
+          "duration": 549,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "U64qEF7NKjk",
+          "title": "은하탐구생활——「아스트라 야오: 아스트라와 별빛 목소리」|〈붕괴: 스타레일〉",
+          "publishedAt": "2026-12-17T04:00:38Z",
+          "duration": 548,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "E2eLKmHFyns",
+          "title": "《崩坏：星穹铁道》走近星穹——「耀嘉音：是嘉音，也是佳音」",
+          "publishedAt": "2026-12-17T04:00:37Z",
+          "duration": 550,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "lmKk7pnfvbI",
@@ -53120,5 +53183,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T03:30:18.780Z"
+  "updatedAt": "2026-12-17T04:30:31.931Z"
 }
