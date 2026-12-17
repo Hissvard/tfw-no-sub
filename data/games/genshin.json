@@ -19196,6 +19196,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "Pl2vHa-raVY": {
+        "title": "\"Darkness, perish!\" #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-17T10:05:13Z",
+        "duration": 23,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "2qyiPykr36o": {
+        "title": "Matrix of Eternally Transcendent Algorithms #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-17T10:00:36Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35315,6 +35331,18 @@
           "publishedAt": "2026-12-17T04:00:11Z",
           "duration": 83,
           "captions": false
+        },
+        "u55l_Lk7rTU": {
+          "title": "【原神】「闇夜よ、消え去りなさい！」 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-17T10:05:28Z",
+          "duration": 23,
+          "captions": false
+        },
+        "YDvtntA_iXE": {
+          "title": "【原神】「永久超越統制マトリックス」 #原神 #天理に反逆を",
+          "publishedAt": "2026-12-17T10:00:11Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "kr": {
@@ -49777,6 +49805,18 @@
           "publishedAt": "2026-12-16T10:00:37Z",
           "duration": 30,
           "captions": false
+        },
+        "EpqQfUYt37E": {
+          "title": "「어둠이여, 흩어져라!」 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-17T10:05:06Z",
+          "duration": 23,
+          "captions": false
+        },
+        "LsPxZlM3OD0": {
+          "title": "「메타트론」 #원신 #티바트vs파네스",
+          "publishedAt": "2026-12-17T10:00:01Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "cn": {
@@ -53115,6 +53155,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Pl2vHa-raVY",
+        "title": "\"Darkness, perish!\" #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-17T10:05:13Z",
+        "duration": 23,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "u55l_Lk7rTU",
+          "title": "【原神】「闇夜よ、消え去りなさい！」 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-17T10:05:28Z",
+          "duration": 23,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "EpqQfUYt37E",
+          "title": "「어둠이여, 흩어져라!」 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-17T10:05:06Z",
+          "duration": 23,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "2qyiPykr36o",
+        "title": "Matrix of Eternally Transcendent Algorithms #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-17T10:00:36Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "YDvtntA_iXE",
+          "title": "【原神】「永久超越統制マトリックス」 #原神 #天理に反逆を",
+          "publishedAt": "2026-12-17T10:00:11Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "LsPxZlM3OD0",
+          "title": "「메타트론」 #원신 #티바트vs파네스",
+          "publishedAt": "2026-12-17T10:00:01Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "o7ey3VK6jps",
@@ -123330,5 +123428,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T04:30:36.959Z"
+  "updatedAt": "2026-12-17T10:30:20.318Z"
 }
