@@ -6284,6 +6284,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "AQkuWYyymQQ": {
+        "title": "Wuthering Waves Resonator Combat Showcase | Anna",
+        "publishedAt": "2026-12-18T03:00:36Z",
+        "duration": 100,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -16219,6 +16227,12 @@
           "publishedAt": "2026-12-18T02:00:29Z",
           "duration": 16,
           "captions": false
+        },
+        "ZARXV9n_dno": {
+          "title": "《鳴潮》共鳴者戰鬥演示 | 安娜",
+          "publishedAt": "2026-12-18T03:00:36Z",
+          "duration": 100,
+          "captions": false
         }
       },
       "kr": {
@@ -21231,12 +21245,55 @@
           "publishedAt": "2026-12-18T02:00:30Z",
           "duration": 16,
           "captions": false
+        },
+        "nzz8byxf1fk": {
+          "title": "공명자 전투 모션 | 안나",
+          "publishedAt": "2026-12-18T03:00:34Z",
+          "duration": 100,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "AQkuWYyymQQ",
+        "title": "Wuthering Waves Resonator Combat Showcase | Anna",
+        "publishedAt": "2026-12-18T03:00:36Z",
+        "duration": 100,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "h5pPLKlhK7E",
+          "title": "『鳴潮』共鳴者実戦トレーラー | アンナ",
+          "publishedAt": "2026-12-18T03:00:19Z",
+          "duration": 100,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ZARXV9n_dno",
+          "title": "《鳴潮》共鳴者戰鬥演示 | 安娜",
+          "publishedAt": "2026-12-18T03:00:36Z",
+          "duration": 100,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "nzz8byxf1fk",
+          "title": "공명자 전투 모션 | 안나",
+          "publishedAt": "2026-12-18T03:00:34Z",
+          "duration": 100,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "unltANjtjBg",
@@ -46946,5 +47003,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T03:00:33.853Z"
+  "updatedAt": "2026-12-18T03:30:12.779Z"
 }
