@@ -19212,6 +19212,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "TxAd2FCFHbg": {
+        "title": "Should you require anything, do not hesitate to let me know. #Danica #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-18T10:00:38Z",
+        "duration": 8,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "uZ_B4tzWSnU": {
+        "title": "\"Let the fire of heaven rain down, and scour the mortal realm.\" #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-18T10:00:01Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35355,6 +35371,18 @@
           "publishedAt": "2026-12-18T04:15:25Z",
           "duration": 79,
           "captions": false
+        },
+        "Kf7JVkzqVHU": {
+          "title": "【原神】ご用命の際は、いつでもお呼びください。 #原神 #ダニカ #天理に反逆を",
+          "publishedAt": "2026-12-18T10:00:31Z",
+          "duration": 8,
+          "captions": false
+        },
+        "_JcQW4o3qJg": {
+          "title": "【原神】「墜ちよ、天の火が俗世の宮殿を焼き払わん。」 #原神 #天理に反逆を #永久超越統制マトリックス",
+          "publishedAt": "2026-12-18T10:00:19Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "kr": {
@@ -49829,6 +49857,18 @@
           "publishedAt": "2026-12-17T10:00:01Z",
           "duration": 13,
           "captions": false
+        },
+        "DoFRMOo5lNw": {
+          "title": "필요한 게 있으시면 언제든지 불러주십시오 #원신 #다니카 #티바트vs파네스",
+          "publishedAt": "2026-12-18T10:00:19Z",
+          "duration": 8,
+          "captions": false
+        },
+        "2goPyzcziUY": {
+          "title": "「강림하라, 하늘의 불이 세속의 궁전을 불태울지니」 #원신 #티바트vs파네스 #메타트론",
+          "publishedAt": "2026-12-18T10:00:07Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "cn": {
@@ -53167,6 +53207,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "TxAd2FCFHbg",
+        "title": "Should you require anything, do not hesitate to let me know. #Danica #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-18T10:00:38Z",
+        "duration": 8,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Kf7JVkzqVHU",
+          "title": "【原神】ご用命の際は、いつでもお呼びください。 #原神 #ダニカ #天理に反逆を",
+          "publishedAt": "2026-12-18T10:00:31Z",
+          "duration": 8,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "DoFRMOo5lNw",
+          "title": "필요한 게 있으시면 언제든지 불러주십시오 #원신 #다니카 #티바트vs파네스",
+          "publishedAt": "2026-12-18T10:00:19Z",
+          "duration": 8,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "uZ_B4tzWSnU",
+        "title": "\"Let the fire of heaven rain down, and scour the mortal realm.\" #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-18T10:00:01Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "_JcQW4o3qJg",
+          "title": "【原神】「墜ちよ、天の火が俗世の宮殿を焼き払わん。」 #原神 #天理に反逆を #永久超越統制マトリックス",
+          "publishedAt": "2026-12-18T10:00:19Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "2goPyzcziUY",
+          "title": "「강림하라, 하늘의 불이 세속의 궁전을 불태울지니」 #원신 #티바트vs파네스 #메타트론",
+          "publishedAt": "2026-12-18T10:00:07Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Pl2vHa-raVY",
@@ -123440,5 +123538,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T04:30:24.189Z"
+  "updatedAt": "2026-12-18T10:30:32.795Z"
 }
