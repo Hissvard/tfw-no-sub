@@ -6292,6 +6292,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "jHnUlJKQprk": {
+        "title": "New 5-Star Weapon \"Nightmare's Desire\" Coming Soon",
+        "publishedAt": "2026-12-18T10:30:32Z",
+        "duration": 29,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11479,6 +11487,12 @@
           "publishedAt": "2026-12-18T03:00:19Z",
           "duration": 100,
           "captions": false
+        },
+        "e1iVqaumr5g": {
+          "title": "新星5武器「ナイトメア・デザイアー」まもなく登場",
+          "publishedAt": "2026-12-18T10:30:14Z",
+          "duration": 29,
+          "captions": false
         }
       },
       "cn": {
@@ -16232,6 +16246,12 @@
           "title": "《鳴潮》共鳴者戰鬥演示 | 安娜",
           "publishedAt": "2026-12-18T03:00:36Z",
           "duration": 100,
+          "captions": false
+        },
+        "0Ixupdtg0P8": {
+          "title": "全新5星武器「魘欲」即將上線",
+          "publishedAt": "2026-12-18T10:30:27Z",
+          "duration": 29,
           "captions": false
         }
       },
@@ -21251,12 +21271,55 @@
           "publishedAt": "2026-12-18T03:00:34Z",
           "duration": 100,
           "captions": false
+        },
+        "olEHF_1t0Fo": {
+          "title": "신규 5성 무기 「악몽의 욕망」이 곧 출시됩니다!",
+          "publishedAt": "2026-12-18T10:30:38Z",
+          "duration": 29,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "jHnUlJKQprk",
+        "title": "New 5-Star Weapon \"Nightmare's Desire\" Coming Soon",
+        "publishedAt": "2026-12-18T10:30:32Z",
+        "duration": 29,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "e1iVqaumr5g",
+          "title": "新星5武器「ナイトメア・デザイアー」まもなく登場",
+          "publishedAt": "2026-12-18T10:30:14Z",
+          "duration": 29,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "0Ixupdtg0P8",
+          "title": "全新5星武器「魘欲」即將上線",
+          "publishedAt": "2026-12-18T10:30:27Z",
+          "duration": 29,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "olEHF_1t0Fo",
+          "title": "신규 5성 무기 「악몽의 욕망」이 곧 출시됩니다!",
+          "publishedAt": "2026-12-18T10:30:38Z",
+          "duration": 29,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "AQkuWYyymQQ",
@@ -47003,5 +47066,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T03:30:12.779Z"
+  "updatedAt": "2026-12-18T11:00:16.912Z"
 }
