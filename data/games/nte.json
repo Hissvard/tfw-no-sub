@@ -2821,6 +2821,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "0SKDsbV8YRs": {
+        "title": "First Impressions | Nitsa",
+        "publishedAt": "2026-12-18T04:00:15Z",
+        "duration": 27,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5104,6 +5112,12 @@
           "publishedAt": "2026-12-17T08:00:36Z",
           "duration": 49,
           "captions": false
+        },
+        "7maMWUFE8rM": {
+          "title": "【NTE】初コンタクト丨ニーシャ",
+          "publishedAt": "2026-12-18T04:00:00Z",
+          "duration": 27,
+          "captions": false
         }
       },
       "kr": {
@@ -7134,12 +7148,47 @@
           "publishedAt": "2026-12-17T08:00:30Z",
           "duration": 49,
           "captions": false
+        },
+        "jp0kG1S1CRs": {
+          "title": "첫인상丨니샤",
+          "publishedAt": "2026-12-18T04:00:40Z",
+          "duration": 27,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "0SKDsbV8YRs",
+        "title": "First Impressions | Nitsa",
+        "publishedAt": "2026-12-18T04:00:15Z",
+        "duration": 27,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "7maMWUFE8rM",
+          "title": "【NTE】初コンタクト丨ニーシャ",
+          "publishedAt": "2026-12-18T04:00:00Z",
+          "duration": 27,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "jp0kG1S1CRs",
+          "title": "첫인상丨니샤",
+          "publishedAt": "2026-12-18T04:00:40Z",
+          "duration": 27,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "y42A0Xg_z8w",
@@ -16699,5 +16748,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T08:30:18.788Z"
+  "updatedAt": "2026-12-18T04:30:16.779Z"
 }
