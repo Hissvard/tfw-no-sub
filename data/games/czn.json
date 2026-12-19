@@ -2085,6 +2085,38 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "aS_BqIFbXfg": {
+        "title": "[Chaos Zero Nightmare] Ethea | Combat Motion",
+        "publishedAt": "2026-12-19T03:15:01Z",
+        "duration": 179,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "HEDzds9e3bY": {
+        "title": "★5 Ethea | Researcher",
+        "publishedAt": "2026-12-19T03:11:47Z",
+        "duration": 32,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "NX4GmZuoIv4": {
+        "title": "[Chaos Zero Nightmare] Ethea Character PV",
+        "publishedAt": "2026-12-19T03:11:17Z",
+        "duration": 76,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "vCIc-Gpu1iA": {
+        "title": "[Chaos Zero Nightmare] Galactic Disaster Season 6 “Immortality: A Hypothesis” PV",
+        "publishedAt": "2026-12-19T03:08:39Z",
+        "duration": 74,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -3762,6 +3794,30 @@
           "publishedAt": "2026-12-16T14:20:12Z",
           "duration": 30,
           "captions": false
+        },
+        "GYSU0-D7TOU": {
+          "title": "【カオスゼロナイトメア】エーテア | 戦闘モーション",
+          "publishedAt": "2026-12-19T03:15:03Z",
+          "duration": 179,
+          "captions": false
+        },
+        "I6VIHP5eW8I": {
+          "title": "★5 エーテア | 研究員",
+          "publishedAt": "2026-12-19T03:11:50Z",
+          "duration": 32,
+          "captions": false
+        },
+        "GGRR6D0fZW4": {
+          "title": "【カオスゼロナイトメア】「エーテア」キャラクターPV",
+          "publishedAt": "2026-12-19T03:11:15Z",
+          "duration": 76,
+          "captions": false
+        },
+        "fkHOto_W1Bs": {
+          "title": "【カオスゼロナイトメア】銀河系災害シーズン6「不滅の仮説」PV",
+          "publishedAt": "2026-12-19T03:08:40Z",
+          "duration": 74,
+          "captions": false
         }
       },
       "kr": {
@@ -5384,12 +5440,152 @@
           "publishedAt": "2026-12-16T14:20:09Z",
           "duration": 30,
           "captions": false
+        },
+        "oBD6oxkAvMQ": {
+          "title": "[카오스 제로 나이트메어] 에테아 | 전투 모션",
+          "publishedAt": "2026-12-19T03:15:00Z",
+          "duration": 177,
+          "captions": false
+        },
+        "D5NPLX5-zWQ": {
+          "title": "★5 에테아 | 연구자",
+          "publishedAt": "2026-12-19T03:11:44Z",
+          "duration": 32,
+          "captions": false
+        },
+        "tnr6FUPC_us": {
+          "title": "[카오스 제로 나이트메어] 에테아 캐릭터 PV",
+          "publishedAt": "2026-12-19T03:11:18Z",
+          "duration": 75,
+          "captions": false
+        },
+        "-EkK1w5Nq-Q": {
+          "title": "[카오스 제로 나이트메어] 은하계 재해 시즌6 \"불멸에 관한 가설\" PV",
+          "publishedAt": "2026-12-19T03:08:37Z",
+          "duration": 74,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "aS_BqIFbXfg",
+        "title": "[Chaos Zero Nightmare] Ethea | Combat Motion",
+        "publishedAt": "2026-12-19T03:15:01Z",
+        "duration": 179,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "GYSU0-D7TOU",
+          "title": "【カオスゼロナイトメア】エーテア | 戦闘モーション",
+          "publishedAt": "2026-12-19T03:15:03Z",
+          "duration": 179,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "oBD6oxkAvMQ",
+          "title": "[카오스 제로 나이트메어] 에테아 | 전투 모션",
+          "publishedAt": "2026-12-19T03:15:00Z",
+          "duration": 177,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "HEDzds9e3bY",
+        "title": "★5 Ethea | Researcher",
+        "publishedAt": "2026-12-19T03:11:47Z",
+        "duration": 32,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "I6VIHP5eW8I",
+          "title": "★5 エーテア | 研究員",
+          "publishedAt": "2026-12-19T03:11:50Z",
+          "duration": 32,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "D5NPLX5-zWQ",
+          "title": "★5 에테아 | 연구자",
+          "publishedAt": "2026-12-19T03:11:44Z",
+          "duration": 32,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "NX4GmZuoIv4",
+        "title": "[Chaos Zero Nightmare] Ethea Character PV",
+        "publishedAt": "2026-12-19T03:11:17Z",
+        "duration": 76,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "GGRR6D0fZW4",
+          "title": "【カオスゼロナイトメア】「エーテア」キャラクターPV",
+          "publishedAt": "2026-12-19T03:11:15Z",
+          "duration": 76,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "tnr6FUPC_us",
+          "title": "[카오스 제로 나이트메어] 에테아 캐릭터 PV",
+          "publishedAt": "2026-12-19T03:11:18Z",
+          "duration": 75,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "vCIc-Gpu1iA",
+        "title": "[Chaos Zero Nightmare] Galactic Disaster Season 6 “Immortality: A Hypothesis” PV",
+        "publishedAt": "2026-12-19T03:08:39Z",
+        "duration": 74,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "fkHOto_W1Bs",
+          "title": "【カオスゼロナイトメア】銀河系災害シーズン6「不滅の仮説」PV",
+          "publishedAt": "2026-12-19T03:08:40Z",
+          "duration": 74,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "-EkK1w5Nq-Q",
+          "title": "[카오스 제로 나이트메어] 은하계 재해 시즌6 \"불멸에 관한 가설\" PV",
+          "publishedAt": "2026-12-19T03:08:37Z",
+          "duration": 74,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "kR6zJSMiYvE",
@@ -12193,5 +12389,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T15:00:27.687Z"
+  "updatedAt": "2026-12-19T03:30:36.271Z"
 }
