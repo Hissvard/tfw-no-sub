@@ -2117,6 +2117,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "4nOa5RsqzPQ": {
+        "title": "[Chaos Zero Nightmare] 2027 Roadmap Showcase",
+        "publishedAt": "2026-12-19T02:45:10Z",
+        "duration": 5684,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -3818,6 +3826,12 @@
           "publishedAt": "2026-12-19T03:08:40Z",
           "duration": 74,
           "captions": false
+        },
+        "iWAAf5ZSSXw": {
+          "title": "【カオスゼロナイトメア】 2027年ロードマップショーケース",
+          "publishedAt": "2026-12-19T02:45:07Z",
+          "duration": 5684,
+          "captions": false
         }
       },
       "kr": {
@@ -5464,6 +5478,12 @@
           "publishedAt": "2026-12-19T03:08:37Z",
           "duration": 74,
           "captions": false
+        },
+        "OJ3dIj8NJDw": {
+          "title": "[카오스 제로 나이트메어] 2027 로드맵 쇼케이스",
+          "publishedAt": "2026-12-19T02:45:10Z",
+          "duration": 5684,
+          "captions": false
         }
       }
     }
@@ -5581,6 +5601,35 @@
           "title": "[카오스 제로 나이트메어] 은하계 재해 시즌6 \"불멸에 관한 가설\" PV",
           "publishedAt": "2026-12-19T03:08:37Z",
           "duration": 74,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "4nOa5RsqzPQ",
+        "title": "[Chaos Zero Nightmare] 2027 Roadmap Showcase",
+        "publishedAt": "2026-12-19T02:45:10Z",
+        "duration": 5684,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "iWAAf5ZSSXw",
+          "title": "【カオスゼロナイトメア】 2027年ロードマップショーケース",
+          "publishedAt": "2026-12-19T02:45:07Z",
+          "duration": 5684,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "OJ3dIj8NJDw",
+          "title": "[카오스 제로 나이트메어] 2027 로드맵 쇼케이스",
+          "publishedAt": "2026-12-19T02:45:10Z",
+          "duration": 5684,
           "captions": false,
           "offset": 0
         }
@@ -12389,5 +12438,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T03:30:36.271Z"
+  "updatedAt": "2026-12-19T04:30:34.326Z"
 }

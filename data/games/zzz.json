@@ -5508,6 +5508,14 @@
         "short": false,
         "maxres": true,
         "captions": true
+      },
+      "6_LCM7Me8GA": {
+        "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-19T03:59:58Z",
+        "duration": 239,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -9758,6 +9766,12 @@
           "title": "『ゼンレスゾーンゼロ』Trailer - Welcome to 終末世界！新エリー都へご案内！",
           "publishedAt": "2022-05-13T04:00:15Z",
           "duration": 161,
+          "captions": true
+        },
+        "zek43P4FOys": {
+          "title": "アストラEP「10万回の拍動」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-19T03:59:59Z",
+          "duration": 239,
           "captions": true
         }
       },
@@ -14057,6 +14071,12 @@
           "publishedAt": "2022-05-13T03:59:51Z",
           "duration": 161,
           "captions": true
+        },
+        "bnXPNlGFSJs": {
+          "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-19T04:00:00Z",
+          "duration": 239,
+          "captions": true
         }
       },
       "cn": {
@@ -17887,12 +17907,55 @@
           "publishedAt": "2022-05-13T04:00:02Z",
           "duration": 161,
           "captions": true
+        },
+        "t3eFwxJvSUA": {
+          "title": "《絕區零》耀嘉音EP｜十萬次心跳",
+          "publishedAt": "2026-12-19T04:00:01Z",
+          "duration": 239,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "6_LCM7Me8GA",
+        "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-19T03:59:58Z",
+        "duration": 239,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "zek43P4FOys",
+          "title": "アストラEP「10万回の拍動」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-19T03:59:59Z",
+          "duration": 239,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "bnXPNlGFSJs",
+          "title": "아스트라 야오 EP 「십만 번의 고동」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-19T04:00:00Z",
+          "duration": 239,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "t3eFwxJvSUA",
+          "title": "《絕區零》耀嘉音EP｜十萬次心跳",
+          "publishedAt": "2026-12-19T04:00:01Z",
+          "duration": 239,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "W90kuxizNCg",
@@ -41169,5 +41232,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:27:01.334Z"
+  "updatedAt": "2026-12-19T04:30:25.970Z"
 }
