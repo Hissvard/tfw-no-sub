@@ -6300,6 +6300,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "G2SV3iMFVPw": {
+        "title": "The New Federation Beckons III",
+        "publishedAt": "2026-12-19T02:00:39Z",
+        "duration": 15,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11493,6 +11501,12 @@
           "publishedAt": "2026-12-18T10:30:14Z",
           "duration": 29,
           "captions": false
+        },
+        "gwbmFPY6Vnc": {
+          "title": "ネオユニオン、まもなく到着Ⅲ",
+          "publishedAt": "2026-12-19T02:00:32Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -16252,6 +16266,12 @@
           "title": "全新5星武器「魘欲」即將上線",
           "publishedAt": "2026-12-18T10:30:27Z",
           "duration": 29,
+          "captions": false
+        },
+        "q4ywJg3Hm_0": {
+          "title": "新聯邦，見面在即Ⅲ",
+          "publishedAt": "2026-12-19T02:00:35Z",
+          "duration": 15,
           "captions": false
         }
       },
@@ -21277,12 +21297,55 @@
           "publishedAt": "2026-12-18T10:30:38Z",
           "duration": 29,
           "captions": false
+        },
+        "xT-IVO6kaGU": {
+          "title": "신 연방, 만남의 순간까지 Ⅲ",
+          "publishedAt": "2026-12-19T02:00:22Z",
+          "duration": 15,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "G2SV3iMFVPw",
+        "title": "The New Federation Beckons III",
+        "publishedAt": "2026-12-19T02:00:39Z",
+        "duration": 15,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "gwbmFPY6Vnc",
+          "title": "ネオユニオン、まもなく到着Ⅲ",
+          "publishedAt": "2026-12-19T02:00:32Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "q4ywJg3Hm_0",
+          "title": "新聯邦，見面在即Ⅲ",
+          "publishedAt": "2026-12-19T02:00:35Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "xT-IVO6kaGU",
+          "title": "신 연방, 만남의 순간까지 Ⅲ",
+          "publishedAt": "2026-12-19T02:00:22Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "jHnUlJKQprk",
@@ -47066,5 +47129,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T11:00:16.912Z"
+  "updatedAt": "2026-12-19T02:30:15.087Z"
 }
