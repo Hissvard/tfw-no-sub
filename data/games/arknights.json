@@ -6493,6 +6493,14 @@
         "captions": false,
         "short": false,
         "maxres": false
+      },
+      "y96y0uwzXsY": {
+        "title": "Arknights EP - Conflicted Remedy",
+        "publishedAt": "2026-12-19T09:00:28Z",
+        "duration": 220,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11853,6 +11861,12 @@
           "title": "アークナイツ「密林の腫瘍」イベントPV",
           "publishedAt": "2026-12-16T09:00:15Z",
           "duration": 139,
+          "captions": false
+        },
+        "H_sM4_XtK34": {
+          "title": "「Complicated Remedy」Monster Siren Records",
+          "publishedAt": "2026-12-19T09:00:02Z",
+          "duration": 220,
           "captions": false
         }
       },
@@ -17934,12 +17948,47 @@
           "publishedAt": "2026-12-16T09:02:05Z",
           "duration": 139,
           "captions": false
+        },
+        "siTvQfZPsvo": {
+          "title": "명일방주 EP - Conflicted Remedy",
+          "publishedAt": "2026-12-19T09:20:09Z",
+          "duration": 220,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "y96y0uwzXsY",
+        "title": "Arknights EP - Conflicted Remedy",
+        "publishedAt": "2026-12-19T09:00:28Z",
+        "duration": 220,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "H_sM4_XtK34",
+          "title": "「Complicated Remedy」Monster Siren Records",
+          "publishedAt": "2026-12-19T09:00:02Z",
+          "duration": 220,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "siTvQfZPsvo",
+          "title": "명일방주 EP - Conflicted Remedy",
+          "publishedAt": "2026-12-19T09:20:09Z",
+          "duration": 220,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Oduro5RJ0Yk",
@@ -38212,5 +38261,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T09:30:33.183Z"
+  "updatedAt": "2026-12-19T09:30:26.404Z"
 }
