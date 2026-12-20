@@ -2829,6 +2829,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "zTvTQwLtkGM": {
+        "title": "NTE Nitsa Character PV | Doing My Best",
+        "publishedAt": "2026-12-20T03:00:19Z",
+        "duration": 197,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -5118,6 +5126,12 @@
           "publishedAt": "2026-12-18T04:00:00Z",
           "duration": 27,
           "captions": false
+        },
+        "hNH5mcktqJk": {
+          "title": "【NTE】ニーシャ キャラPV｜努力",
+          "publishedAt": "2026-12-20T03:00:16Z",
+          "duration": 197,
+          "captions": true
         }
       },
       "kr": {
@@ -7154,12 +7168,47 @@
           "publishedAt": "2026-12-18T04:00:40Z",
           "duration": 27,
           "captions": false
+        },
+        "AaElGTa9j2c": {
+          "title": "「이환」 니샤 캐릭터 PV丨노력",
+          "publishedAt": "2026-12-20T03:00:39Z",
+          "duration": 197,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "zTvTQwLtkGM",
+        "title": "NTE Nitsa Character PV | Doing My Best",
+        "publishedAt": "2026-12-20T03:00:19Z",
+        "duration": 197,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "hNH5mcktqJk",
+          "title": "【NTE】ニーシャ キャラPV｜努力",
+          "publishedAt": "2026-12-20T03:00:16Z",
+          "duration": 197,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "AaElGTa9j2c",
+          "title": "「이환」 니샤 캐릭터 PV丨노력",
+          "publishedAt": "2026-12-20T03:00:39Z",
+          "duration": 197,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "0SKDsbV8YRs",
@@ -16748,5 +16797,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T04:30:16.779Z"
+  "updatedAt": "2026-12-20T03:30:15.126Z"
 }

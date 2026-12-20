@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 720,
-      "latest": "2026-12-20T02:00:38Z",
-      "cover": "qjG68Btv8Ts"
+      "pairCount": 721,
+      "latest": "2026-12-20T03:00:38Z",
+      "cover": "Q5Liq-FO2JY"
     },
     {
       "slug": "nte",
@@ -19,9 +19,9 @@
         "jp",
         "kr"
       ],
-      "pairCount": 335,
-      "latest": "2026-12-18T04:00:15Z",
-      "cover": "dpX9JkRsNSs"
+      "pairCount": 336,
+      "latest": "2026-12-20T03:00:19Z",
+      "cover": "zTvTQwLtkGM"
     },
     {
       "slug": "honker",
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-20T02:30:21.712Z"
+  "updatedAt": "2026-12-20T03:30:24.701Z"
 }
