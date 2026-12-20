@@ -2837,6 +2837,22 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "U86iuTiVW4U": {
+        "title": "NTE | Nitsa Character Short (ver.2)",
+        "publishedAt": "2026-12-20T08:05:33Z",
+        "duration": 60,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "sTx5OtJ8PX4": {
+        "title": "NTE | Nitsa Character Short (ver.1)",
+        "publishedAt": "2026-12-20T08:00:26Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5132,6 +5148,18 @@
           "publishedAt": "2026-12-20T03:00:16Z",
           "duration": 197,
           "captions": true
+        },
+        "AiFyWNaGjew": {
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.2)",
+          "publishedAt": "2026-12-20T08:05:06Z",
+          "duration": 60,
+          "captions": false
+        },
+        "hF7ZjIaWQIA": {
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.1)",
+          "publishedAt": "2026-12-20T08:00:29Z",
+          "duration": 30,
+          "captions": false
         }
       },
       "kr": {
@@ -7174,12 +7202,82 @@
           "publishedAt": "2026-12-20T03:00:39Z",
           "duration": 197,
           "captions": false
+        },
+        "q00SfiScJIA": {
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.2)",
+          "publishedAt": "2026-12-20T08:05:30Z",
+          "duration": 60,
+          "captions": false
+        },
+        "rjm0nZz0mj4": {
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.1)",
+          "publishedAt": "2026-12-20T08:00:25Z",
+          "duration": 30,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "U86iuTiVW4U",
+        "title": "NTE | Nitsa Character Short (ver.2)",
+        "publishedAt": "2026-12-20T08:05:33Z",
+        "duration": 60,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "AiFyWNaGjew",
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.2)",
+          "publishedAt": "2026-12-20T08:05:06Z",
+          "duration": 60,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "q00SfiScJIA",
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.2)",
+          "publishedAt": "2026-12-20T08:05:30Z",
+          "duration": 60,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "sTx5OtJ8PX4",
+        "title": "NTE | Nitsa Character Short (ver.1)",
+        "publishedAt": "2026-12-20T08:00:26Z",
+        "duration": 30,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "hF7ZjIaWQIA",
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.1)",
+          "publishedAt": "2026-12-20T08:00:29Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "rjm0nZz0mj4",
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.1)",
+          "publishedAt": "2026-12-20T08:00:25Z",
+          "duration": 30,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "zTvTQwLtkGM",
@@ -16797,5 +16895,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T03:30:15.126Z"
+  "updatedAt": "2026-12-20T08:09:20.300Z"
 }
