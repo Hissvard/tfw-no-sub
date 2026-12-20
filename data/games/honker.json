@@ -7116,6 +7116,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "HqH2rtxa1zo": {
+        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "publishedAt": "2026-12-20T04:00:18Z",
+        "duration": 149,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -12627,6 +12635,12 @@
           "publishedAt": "2026-12-17T04:00:04Z",
           "duration": 549,
           "captions": true
+        },
+        "nXit7k-Qv2E": {
+          "title": "『崩壊：スターレイル』×『ゼンレスゾーンゼロ』コラボPV 「キング・オブ・ドラマ」",
+          "publishedAt": "2026-12-20T04:00:20Z",
+          "duration": 148,
+          "captions": true
         }
       },
       "kr": {
@@ -17963,6 +17977,12 @@
           "publishedAt": "2026-12-17T04:00:38Z",
           "duration": 548,
           "captions": true
+        },
+        "czjuznKbCNE": {
+          "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+          "publishedAt": "2026-12-20T04:00:27Z",
+          "duration": 149,
+          "captions": true
         }
       },
       "cn": {
@@ -23029,12 +23049,55 @@
           "publishedAt": "2026-12-17T04:00:37Z",
           "duration": 550,
           "captions": true
+        },
+        "GhIxLMDC8rk": {
+          "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+          "publishedAt": "2026-12-20T04:00:10Z",
+          "duration": 149,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "HqH2rtxa1zo",
+        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "publishedAt": "2026-12-20T04:00:18Z",
+        "duration": 149,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nXit7k-Qv2E",
+          "title": "『崩壊：スターレイル』×『ゼンレスゾーンゼロ』コラボPV 「キング・オブ・ドラマ」",
+          "publishedAt": "2026-12-20T04:00:20Z",
+          "duration": 148,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "czjuznKbCNE",
+          "title": "〈붕괴: 스타레일〉 × 〈젠레스 존 제로〉 콜라보 PV——「연극의 왕」",
+          "publishedAt": "2026-12-20T04:00:27Z",
+          "duration": 149,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "GhIxLMDC8rk",
+          "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+          "publishedAt": "2026-12-20T04:00:10Z",
+          "duration": 149,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "uC5rxoX-PH8",
@@ -53183,5 +53246,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T04:30:31.931Z"
+  "updatedAt": "2026-12-20T04:30:18.179Z"
 }
