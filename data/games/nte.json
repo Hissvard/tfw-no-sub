@@ -2853,6 +2853,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "MNqu68rba1A": {
+        "title": "NTE | Nitsa Character Short (ver.3)",
+        "publishedAt": "2026-12-20T08:10:29Z",
+        "duration": 39,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5160,6 +5168,12 @@
           "publishedAt": "2026-12-20T08:00:29Z",
           "duration": 30,
           "captions": false
+        },
+        "1WOnLgfOIrY": {
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.3)",
+          "publishedAt": "2026-12-20T08:10:08Z",
+          "duration": 39,
+          "captions": false
         }
       },
       "kr": {
@@ -7214,12 +7228,47 @@
           "publishedAt": "2026-12-20T08:00:25Z",
           "duration": 30,
           "captions": false
+        },
+        "MlASQ4OZV7w": {
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.3)",
+          "publishedAt": "2026-12-20T08:10:07Z",
+          "duration": 39,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "MNqu68rba1A",
+        "title": "NTE | Nitsa Character Short (ver.3)",
+        "publishedAt": "2026-12-20T08:10:29Z",
+        "duration": 39,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "1WOnLgfOIrY",
+          "title": "【NTE】ニーシャ キャラPV (Short Ver.3)",
+          "publishedAt": "2026-12-20T08:10:08Z",
+          "duration": 39,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "MlASQ4OZV7w",
+          "title": "「이환」 니샤 캐릭터 PV (Short Ver.3)",
+          "publishedAt": "2026-12-20T08:10:07Z",
+          "duration": 39,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "U86iuTiVW4U",
@@ -16895,5 +16944,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T08:09:20.300Z"
+  "updatedAt": "2026-12-20T08:30:21.562Z"
 }
