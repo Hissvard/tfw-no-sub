@@ -6332,6 +6332,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "bm4X9ei3MXI": {
+        "title": "Wuthering Waves EP—Anna - \"APPETITE\"",
+        "publishedAt": "2026-12-21T04:00:32Z",
+        "duration": 183,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11549,6 +11557,12 @@
           "publishedAt": "2026-12-21T02:00:23Z",
           "duration": 16,
           "captions": false
+        },
+        "6mfkpri1_Eg": {
+          "title": "『鳴潮』先駆ラジオEP——アンナ「APPETITE」",
+          "publishedAt": "2026-12-21T04:00:15Z",
+          "duration": 183,
+          "captions": false
         }
       },
       "cn": {
@@ -16332,6 +16346,12 @@
           "title": "新聯邦，見面在即Ⅰ",
           "publishedAt": "2026-12-21T02:00:13Z",
           "duration": 16,
+          "captions": false
+        },
+        "Na2mMabWEp4": {
+          "title": "《鳴潮》先約電臺EP——安娜《APPETITE（嗜）》",
+          "publishedAt": "2026-12-21T04:00:02Z",
+          "duration": 183,
           "captions": false
         }
       },
@@ -21381,12 +21401,55 @@
           "publishedAt": "2026-12-21T02:00:08Z",
           "duration": 16,
           "captions": false
+        },
+        "LFGV1GndcFU": {
+          "title": "『명조:워더링 웨이브』 선약 방송국 EP ── 안나 「APPETITE」",
+          "publishedAt": "2026-12-21T04:00:37Z",
+          "duration": 183,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "bm4X9ei3MXI",
+        "title": "Wuthering Waves EP—Anna - \"APPETITE\"",
+        "publishedAt": "2026-12-21T04:00:32Z",
+        "duration": 183,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "6mfkpri1_Eg",
+          "title": "『鳴潮』先駆ラジオEP——アンナ「APPETITE」",
+          "publishedAt": "2026-12-21T04:00:15Z",
+          "duration": 183,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "Na2mMabWEp4",
+          "title": "《鳴潮》先約電臺EP——安娜《APPETITE（嗜）》",
+          "publishedAt": "2026-12-21T04:00:02Z",
+          "duration": 183,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "LFGV1GndcFU",
+          "title": "『명조:워더링 웨이브』 선약 방송국 EP ── 안나 「APPETITE」",
+          "publishedAt": "2026-12-21T04:00:37Z",
+          "duration": 183,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "W3YYJJnOZLQ",
@@ -47318,5 +47381,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T02:30:16.220Z"
+  "updatedAt": "2026-12-21T05:30:13.920Z"
 }
