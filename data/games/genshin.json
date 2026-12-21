@@ -19228,6 +19228,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "dt3rGKpNVcc": {
+        "title": "Natlan: Give it your all, \"Tumaini.\" #GenshinImpact #Mavuika #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-21T10:00:22Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35383,6 +35391,12 @@
           "publishedAt": "2026-12-18T10:00:19Z",
           "duration": 13,
           "captions": false
+        },
+        "xzMWbCd6NTY": {
+          "title": "【原神】「ナタ」——頼んだぞ、我らが「トゥマイニ」。 #原神 #マーヴィカ #天理に反逆を",
+          "publishedAt": "2026-12-21T10:00:39Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "kr": {
@@ -49869,6 +49883,12 @@
           "publishedAt": "2026-12-18T10:00:07Z",
           "duration": 13,
           "captions": false
+        },
+        "vJ2ybe8GSjc": {
+          "title": "「나타」——힘내, 우리 「투마이니」 #원신 #마비카 #티바트vs파네스",
+          "publishedAt": "2026-12-21T10:00:32Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "cn": {
@@ -53207,6 +53227,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "dt3rGKpNVcc",
+        "title": "Natlan: Give it your all, \"Tumaini.\" #GenshinImpact #Mavuika #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-21T10:00:22Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "xzMWbCd6NTY",
+          "title": "【原神】「ナタ」——頼んだぞ、我らが「トゥマイニ」。 #原神 #マーヴィカ #天理に反逆を",
+          "publishedAt": "2026-12-21T10:00:39Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "vJ2ybe8GSjc",
+          "title": "「나타」——힘내, 우리 「투마이니」 #원신 #마비카 #티바트vs파네스",
+          "publishedAt": "2026-12-21T10:00:32Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "TxAd2FCFHbg",
@@ -123538,5 +123587,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T10:30:32.795Z"
+  "updatedAt": "2026-12-21T10:30:24.251Z"
 }
