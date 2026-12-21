@@ -6501,6 +6501,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "JwmIRZAW1VQ": {
+        "title": "Arknights Official Trailer - The Black Flow of the Drowning Seekers",
+        "publishedAt": "2026-12-21T09:00:13Z",
+        "duration": 108,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11867,6 +11875,12 @@
           "title": "「Complicated Remedy」Monster Siren Records",
           "publishedAt": "2026-12-19T09:00:02Z",
           "duration": 220,
+          "captions": false
+        },
+        "4YCj_PByZbw": {
+          "title": "アークナイツ「堕落者の黒流樹海」イベントPV",
+          "publishedAt": "2026-12-21T09:00:36Z",
+          "duration": 108,
           "captions": false
         }
       },
@@ -17954,12 +17968,47 @@
           "publishedAt": "2026-12-19T09:20:09Z",
           "duration": 220,
           "captions": true
+        },
+        "31riMr-Irlo": {
+          "title": "[통합 전략] '침몰자의 블랙 플로우' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-21T09:12:18Z",
+          "duration": 108,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "JwmIRZAW1VQ",
+        "title": "Arknights Official Trailer - The Black Flow of the Drowning Seekers",
+        "publishedAt": "2026-12-21T09:00:13Z",
+        "duration": 108,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "4YCj_PByZbw",
+          "title": "アークナイツ「堕落者の黒流樹海」イベントPV",
+          "publishedAt": "2026-12-21T09:00:36Z",
+          "duration": 108,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "31riMr-Irlo",
+          "title": "[통합 전략] '침몰자의 블랙 플로우' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-21T09:12:18Z",
+          "duration": 108,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "y96y0uwzXsY",
@@ -38261,5 +38310,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T09:30:26.404Z"
+  "updatedAt": "2026-12-21T09:30:32.917Z"
 }
