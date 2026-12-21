@@ -6324,6 +6324,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "W3YYJJnOZLQ": {
+        "title": "The New Federation Beckons I",
+        "publishedAt": "2026-12-21T02:00:39Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11535,6 +11543,12 @@
           "publishedAt": "2026-12-20T03:00:29Z",
           "duration": 287,
           "captions": false
+        },
+        "z9EzleoAZIs": {
+          "title": "ネオユニオン、まもなく到着Ⅰ",
+          "publishedAt": "2026-12-21T02:00:23Z",
+          "duration": 16,
+          "captions": false
         }
       },
       "cn": {
@@ -16312,6 +16326,12 @@
           "title": "《鳴潮》共鳴者「安娜」PV | 籌碼",
           "publishedAt": "2026-12-20T03:00:08Z",
           "duration": 287,
+          "captions": false
+        },
+        "SAqvuNvI_Vo": {
+          "title": "新聯邦，見面在即Ⅰ",
+          "publishedAt": "2026-12-21T02:00:13Z",
+          "duration": 16,
           "captions": false
         }
       },
@@ -21355,12 +21375,55 @@
           "publishedAt": "2026-12-20T03:00:34Z",
           "duration": 287,
           "captions": false
+        },
+        "LJZgNXWwsSE": {
+          "title": "신 연방, 만남의 순간까지 Ⅰ",
+          "publishedAt": "2026-12-21T02:00:08Z",
+          "duration": 16,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "W3YYJJnOZLQ",
+        "title": "The New Federation Beckons I",
+        "publishedAt": "2026-12-21T02:00:39Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "z9EzleoAZIs",
+          "title": "ネオユニオン、まもなく到着Ⅰ",
+          "publishedAt": "2026-12-21T02:00:23Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "SAqvuNvI_Vo",
+          "title": "新聯邦，見面在即Ⅰ",
+          "publishedAt": "2026-12-21T02:00:13Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "LJZgNXWwsSE",
+          "title": "신 연방, 만남의 순간까지 Ⅰ",
+          "publishedAt": "2026-12-21T02:00:08Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Q5Liq-FO2JY",
@@ -47255,5 +47318,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T03:30:14.356Z"
+  "updatedAt": "2026-12-21T02:30:16.220Z"
 }
