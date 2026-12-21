@@ -19236,6 +19236,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "MuaDEloWTuY": {
+        "title": "Inazuma: Let your heart guide the way. #GenshinImpact #RaidenShogun #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-21T12:00:04Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35397,6 +35405,12 @@
           "publishedAt": "2026-12-21T10:00:39Z",
           "duration": 10,
           "captions": false
+        },
+        "PmuyALpb5iA": {
+          "title": "【原神】「稲妻」——願いを追い求めてください。 #原神 #雷電将軍 #天理に反逆を",
+          "publishedAt": "2026-12-21T12:00:02Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "kr": {
@@ -49889,6 +49903,12 @@
           "publishedAt": "2026-12-21T10:00:32Z",
           "duration": 10,
           "captions": false
+        },
+        "Y8esz30bXtQ": {
+          "title": "「이나즈마」——가서 네 염원을 좇아 #원신 #라이덴쇼군 #티바트vs파네스",
+          "publishedAt": "2026-12-21T12:00:24Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "cn": {
@@ -53227,6 +53247,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "MuaDEloWTuY",
+        "title": "Inazuma: Let your heart guide the way. #GenshinImpact #RaidenShogun #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-21T12:00:04Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "PmuyALpb5iA",
+          "title": "【原神】「稲妻」——願いを追い求めてください。 #原神 #雷電将軍 #天理に反逆を",
+          "publishedAt": "2026-12-21T12:00:02Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Y8esz30bXtQ",
+          "title": "「이나즈마」——가서 네 염원을 좇아 #원신 #라이덴쇼군 #티바트vs파네스",
+          "publishedAt": "2026-12-21T12:00:24Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "dt3rGKpNVcc",
@@ -123587,5 +123636,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T10:30:24.251Z"
+  "updatedAt": "2026-12-21T12:30:25.892Z"
 }
