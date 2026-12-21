@@ -6340,6 +6340,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "9sIADeYKIbc": {
+        "title": "New Fed, First Impressions | Anna",
+        "publishedAt": "2026-12-21T11:00:19Z",
+        "duration": 27,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11563,6 +11571,12 @@
           "publishedAt": "2026-12-21T04:00:15Z",
           "duration": 183,
           "captions": false
+        },
+        "RSq0Te7gyAs": {
+          "title": "ネオ印象 | アンナ",
+          "publishedAt": "2026-12-21T11:00:39Z",
+          "duration": 27,
+          "captions": false
         }
       },
       "cn": {
@@ -16352,6 +16366,12 @@
           "title": "《鳴潮》先約電臺EP——安娜《APPETITE（嗜）》",
           "publishedAt": "2026-12-21T04:00:02Z",
           "duration": 183,
+          "captions": false
+        },
+        "K5jftzFILi8": {
+          "title": "新邦映像 | 安娜",
+          "publishedAt": "2026-12-21T11:00:35Z",
+          "duration": 27,
           "captions": false
         }
       },
@@ -21407,12 +21427,55 @@
           "publishedAt": "2026-12-21T04:00:37Z",
           "duration": 183,
           "captions": false
+        },
+        "iuBek0I4dxY": {
+          "title": "인상, 신 연방 | 안나 #명조 #명조워더링웨이브 #안나",
+          "publishedAt": "2026-12-21T11:00:37Z",
+          "duration": 27,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "9sIADeYKIbc",
+        "title": "New Fed, First Impressions | Anna",
+        "publishedAt": "2026-12-21T11:00:19Z",
+        "duration": 27,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "RSq0Te7gyAs",
+          "title": "ネオ印象 | アンナ",
+          "publishedAt": "2026-12-21T11:00:39Z",
+          "duration": 27,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "K5jftzFILi8",
+          "title": "新邦映像 | 安娜",
+          "publishedAt": "2026-12-21T11:00:35Z",
+          "duration": 27,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "iuBek0I4dxY",
+          "title": "인상, 신 연방 | 안나 #명조 #명조워더링웨이브 #안나",
+          "publishedAt": "2026-12-21T11:00:37Z",
+          "duration": 27,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "bm4X9ei3MXI",
@@ -47381,5 +47444,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T05:30:13.920Z"
+  "updatedAt": "2026-12-21T11:30:18.085Z"
 }
