@@ -6348,6 +6348,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "uMLb2INq1ys": {
+        "title": "[PRE-LIVE] Countdown to Chapter of the Year",
+        "publishedAt": "2026-12-18T09:42:52Z",
+        "duration": 42901,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11589,6 +11597,12 @@
           "publishedAt": "2026-12-21T16:00:04Z",
           "duration": 503,
           "captions": false
+        },
+        "oRgl6KpWHFw": {
+          "title": "【ウォーミングアップ配信】年間大型新章開幕カウントダウン",
+          "publishedAt": "2026-12-22T02:25:11Z",
+          "duration": 42899,
+          "captions": false
         }
       },
       "cn": {
@@ -16384,6 +16398,12 @@
           "title": "新邦映像 | 安娜",
           "publishedAt": "2026-12-21T11:00:35Z",
           "duration": 27,
+          "captions": false
+        },
+        "ARgLcf1VkO8": {
+          "title": "【預熱直播】年度篇章開啟倒數計時",
+          "publishedAt": "2026-12-22T02:24:19Z",
+          "duration": 42901,
           "captions": false
         }
       },
@@ -21451,6 +21471,12 @@
           "publishedAt": "2026-12-21T13:00:19Z",
           "duration": 37,
           "captions": false
+        },
+        "FBMFFbdrc4Y": {
+          "title": "[카운트다운 라이브] 연간 대형 스토리 업데이트 카운트다운",
+          "publishedAt": "2026-12-18T09:45:19Z",
+          "duration": 42898,
+          "captions": false
         }
       }
     }
@@ -21711,6 +21737,27 @@
           "title": "신규 5성 무기 「악몽의 욕망」이 곧 출시됩니다!",
           "publishedAt": "2026-12-18T10:30:38Z",
           "duration": 29,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "uMLb2INq1ys",
+        "title": "[PRE-LIVE] Countdown to Chapter of the Year",
+        "publishedAt": "2026-12-18T09:42:52Z",
+        "duration": 42901,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "kr": {
+          "id": "FBMFFbdrc4Y",
+          "title": "[카운트다운 라이브] 연간 대형 스토리 업데이트 카운트다운",
+          "publishedAt": "2026-12-18T09:45:19Z",
+          "duration": 42898,
           "captions": false,
           "offset": 0
         }
@@ -47462,5 +47509,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T16:30:19.837Z"
+  "updatedAt": "2026-12-22T02:30:29.095Z"
 }
