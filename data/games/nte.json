@@ -2861,6 +2861,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "MLBnUaSNNB4": {
+        "title": "Containment Rehearsal | Nitsa",
+        "publishedAt": "2026-12-22T08:00:12Z",
+        "duration": 75,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -7234,12 +7242,39 @@
           "publishedAt": "2026-12-20T08:10:07Z",
           "duration": 39,
           "captions": false
+        },
+        "yTMrtue0x_Y": {
+          "title": "수용 훈련丨니샤",
+          "publishedAt": "2026-12-22T08:00:05Z",
+          "duration": 75,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "MLBnUaSNNB4",
+        "title": "Containment Rehearsal | Nitsa",
+        "publishedAt": "2026-12-22T08:00:12Z",
+        "duration": 75,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "kr": {
+          "id": "yTMrtue0x_Y",
+          "title": "수용 훈련丨니샤",
+          "publishedAt": "2026-12-22T08:00:05Z",
+          "duration": 75,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "MNqu68rba1A",
@@ -16944,5 +16979,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T08:30:21.562Z"
+  "updatedAt": "2026-12-22T08:00:18.248Z"
 }
