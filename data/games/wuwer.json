@@ -6356,6 +6356,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "qU5EVzq_i7A": {
+        "title": "⚡️An explosive eruption of music⚡️",
+        "publishedAt": "2026-12-22T02:30:08Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11603,6 +11611,12 @@
           "publishedAt": "2026-12-22T02:25:11Z",
           "duration": 42899,
           "captions": false
+        },
+        "ipGcDIlEEYo": {
+          "title": "⚡️力強い音楽が鳴り響く⚡️",
+          "publishedAt": "2026-12-22T02:30:32Z",
+          "duration": 25,
+          "captions": false
         }
       },
       "cn": {
@@ -16404,6 +16418,12 @@
           "title": "【預熱直播】年度篇章開啟倒數計時",
           "publishedAt": "2026-12-22T02:24:19Z",
           "duration": 42901,
+          "captions": false
+        },
+        "xdNri4zvFjY": {
+          "title": "⚡️一陣強勁的音樂⚡️",
+          "publishedAt": "2026-12-22T02:30:13Z",
+          "duration": 25,
           "captions": false
         }
       },
@@ -21477,12 +21497,55 @@
           "publishedAt": "2026-12-18T09:45:19Z",
           "duration": 42898,
           "captions": false
+        },
+        "5aMmHwMEI4o": {
+          "title": "⚡️대충 엄청 신나는 브금⚡️",
+          "publishedAt": "2026-12-22T02:30:16Z",
+          "duration": 25,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "qU5EVzq_i7A",
+        "title": "⚡️An explosive eruption of music⚡️",
+        "publishedAt": "2026-12-22T02:30:08Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ipGcDIlEEYo",
+          "title": "⚡️力強い音楽が鳴り響く⚡️",
+          "publishedAt": "2026-12-22T02:30:32Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "xdNri4zvFjY",
+          "title": "⚡️一陣強勁的音樂⚡️",
+          "publishedAt": "2026-12-22T02:30:13Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "5aMmHwMEI4o",
+          "title": "⚡️대충 엄청 신나는 브금⚡️",
+          "publishedAt": "2026-12-22T02:30:16Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "9sIADeYKIbc",
@@ -47509,5 +47572,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T02:30:29.095Z"
+  "updatedAt": "2026-12-22T03:00:16.601Z"
 }
