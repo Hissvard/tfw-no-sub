@@ -6364,6 +6364,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "pFtrVt8lUbs": {
+        "title": "Wuthering Waves Version 4.0 Opening Cinematics | Rustbone's Plaint",
+        "publishedAt": "2026-12-22T04:00:02Z",
+        "duration": 503,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11617,6 +11625,12 @@
           "publishedAt": "2026-12-22T02:30:32Z",
           "duration": 25,
           "captions": false
+        },
+        "Xt5qOntWTUc": {
+          "title": "『鳴潮』Ver.4.0オープニング映像 | 朽骨のレクイエム",
+          "publishedAt": "2026-12-22T04:00:07Z",
+          "duration": 503,
+          "captions": false
         }
       },
       "cn": {
@@ -16424,6 +16438,12 @@
           "title": "⚡️一陣強勁的音樂⚡️",
           "publishedAt": "2026-12-22T02:30:13Z",
           "duration": 25,
+          "captions": false
+        },
+        "Ow2PuWY51Ag": {
+          "title": "《鳴潮》4.0版本開場動畫 | 鏽骨的輓歌",
+          "publishedAt": "2026-12-22T04:00:36Z",
+          "duration": 503,
           "captions": false
         }
       },
@@ -21503,12 +21523,55 @@
           "publishedAt": "2026-12-22T02:30:16Z",
           "duration": 25,
           "captions": false
+        },
+        "ACgNBd8Xlqo": {
+          "title": "『명조:워더링 웨이브』 4.0 버전 오프닝 애니메이션 | 녹슨 뼈의 장송곡",
+          "publishedAt": "2026-12-22T04:00:04Z",
+          "duration": 503,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "pFtrVt8lUbs",
+        "title": "Wuthering Waves Version 4.0 Opening Cinematics | Rustbone's Plaint",
+        "publishedAt": "2026-12-22T04:00:02Z",
+        "duration": 503,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Xt5qOntWTUc",
+          "title": "『鳴潮』Ver.4.0オープニング映像 | 朽骨のレクイエム",
+          "publishedAt": "2026-12-22T04:00:07Z",
+          "duration": 503,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "Ow2PuWY51Ag",
+          "title": "《鳴潮》4.0版本開場動畫 | 鏽骨的輓歌",
+          "publishedAt": "2026-12-22T04:00:36Z",
+          "duration": 503,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "ACgNBd8Xlqo",
+          "title": "『명조:워더링 웨이브』 4.0 버전 오프닝 애니메이션 | 녹슨 뼈의 장송곡",
+          "publishedAt": "2026-12-22T04:00:04Z",
+          "duration": 503,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "qU5EVzq_i7A",
@@ -47572,5 +47635,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T03:00:16.601Z"
+  "updatedAt": "2026-12-22T04:30:17.094Z"
 }

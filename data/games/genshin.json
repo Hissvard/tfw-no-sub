@@ -19244,6 +19244,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "am96mQmivG0": {
+        "title": "Pingmo: Moonlight Reflects the Heart #GenshinImpact #Pingmo",
+        "publishedAt": "2026-12-22T04:03:27Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35411,6 +35419,12 @@
           "publishedAt": "2026-12-21T12:00:02Z",
           "duration": 10,
           "captions": false
+        },
+        "kgdKLIFaHjs": {
+          "title": "【原神】萍末（ピンマ）・璘光照心 #原神 #萍末 #ピンマ",
+          "publishedAt": "2026-12-22T04:03:05Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -49909,6 +49923,12 @@
           "publishedAt": "2026-12-21T12:00:24Z",
           "duration": 10,
           "captions": false
+        },
+        "QcNnZ5Z0KDI": {
+          "title": "평말‧달빛 마음 #원신 #평말",
+          "publishedAt": "2026-12-22T04:03:00Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -53247,6 +53267,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "am96mQmivG0",
+        "title": "Pingmo: Moonlight Reflects the Heart #GenshinImpact #Pingmo",
+        "publishedAt": "2026-12-22T04:03:27Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "kgdKLIFaHjs",
+          "title": "【原神】萍末（ピンマ）・璘光照心 #原神 #萍末 #ピンマ",
+          "publishedAt": "2026-12-22T04:03:05Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "QcNnZ5Z0KDI",
+          "title": "평말‧달빛 마음 #원신 #평말",
+          "publishedAt": "2026-12-22T04:03:00Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "MuaDEloWTuY",
@@ -123636,5 +123685,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T12:30:25.892Z"
+  "updatedAt": "2026-12-22T04:30:25.920Z"
 }
