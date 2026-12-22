@@ -19252,6 +19252,30 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "VkfXMnOIN2w": {
+        "title": "Qingping: Decisive Match #GenshinImpact #Qingping",
+        "publishedAt": "2026-12-22T10:03:33Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "fAMG2Iu7c-s": {
+        "title": "\"I do not forget.\" #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T10:00:37Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "B4xszI39UjM": {
+        "title": "Fontaine: The show must go on, right? #GenshinImpact #Furina #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T10:00:09Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35425,6 +35449,24 @@
           "publishedAt": "2026-12-22T04:03:05Z",
           "duration": 15,
           "captions": false
+        },
+        "AXGBbm31f1c": {
+          "title": "【原神】青枰（ツィンピン）・一手傾楸 #原神 #青枰 #ツィンピン",
+          "publishedAt": "2026-12-22T10:03:01Z",
+          "duration": 15,
+          "captions": false
+        },
+        "BFIbbtvEbW4": {
+          "title": "【原神】「フォンテーヌ」——僕たちの公演はまだ終わってない——そうだろう？ #原神 #フリーナ #天理に反逆を",
+          "publishedAt": "2026-12-22T10:00:36Z",
+          "duration": 13,
+          "captions": false
+        },
+        "F-jsQF8_l5c": {
+          "title": "【原神】「見過ごさないわ。」 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-22T10:00:07Z",
+          "duration": 25,
+          "captions": false
         }
       },
       "kr": {
@@ -49929,6 +49971,24 @@
           "publishedAt": "2026-12-22T04:03:00Z",
           "duration": 15,
           "captions": false
+        },
+        "uEKlrD_gsik": {
+          "title": "청평‧신의 한 수 #원신 #청평",
+          "publishedAt": "2026-12-22T10:03:31Z",
+          "duration": 15,
+          "captions": false
+        },
+        "BfxOjF6xpl0": {
+          "title": "「용서하지 않겠다」 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-22T10:00:29Z",
+          "duration": 25,
+          "captions": false
+        },
+        "-OuY-wjUlJw": {
+          "title": "「폰타인」——우리 공연은 아직 끝나지 않았어, 그렇지? #원신 #푸리나 #티바트vs파네스",
+          "publishedAt": "2026-12-22T10:00:17Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "cn": {
@@ -53267,6 +53327,93 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "VkfXMnOIN2w",
+        "title": "Qingping: Decisive Match #GenshinImpact #Qingping",
+        "publishedAt": "2026-12-22T10:03:33Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "AXGBbm31f1c",
+          "title": "【原神】青枰（ツィンピン）・一手傾楸 #原神 #青枰 #ツィンピン",
+          "publishedAt": "2026-12-22T10:03:01Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "uEKlrD_gsik",
+          "title": "청평‧신의 한 수 #원신 #청평",
+          "publishedAt": "2026-12-22T10:03:31Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "fAMG2Iu7c-s",
+        "title": "\"I do not forget.\" #GenshinImpact #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T10:00:37Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "F-jsQF8_l5c",
+          "title": "【原神】「見過ごさないわ。」 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-22T10:00:07Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "BfxOjF6xpl0",
+          "title": "「용서하지 않겠다」 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-22T10:00:29Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "B4xszI39UjM",
+        "title": "Fontaine: The show must go on, right? #GenshinImpact #Furina #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T10:00:09Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "BFIbbtvEbW4",
+          "title": "【原神】「フォンテーヌ」——僕たちの公演はまだ終わってない——そうだろう？ #原神 #フリーナ #天理に反逆を",
+          "publishedAt": "2026-12-22T10:00:36Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "-OuY-wjUlJw",
+          "title": "「폰타인」——우리 공연은 아직 끝나지 않았어, 그렇지? #원신 #푸리나 #티바트vs파네스",
+          "publishedAt": "2026-12-22T10:00:17Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "am96mQmivG0",
@@ -123685,5 +123832,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T04:30:25.920Z"
+  "updatedAt": "2026-12-22T10:30:24.972Z"
 }
