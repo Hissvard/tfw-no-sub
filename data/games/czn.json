@@ -2125,6 +2125,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "wxCoQpEU7r4": {
+        "title": "I'm a worthless person… | Ethea Mental Breakdown",
+        "publishedAt": "2026-12-22T12:25:02Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -3832,6 +3840,18 @@
           "publishedAt": "2026-12-19T02:45:07Z",
           "duration": 5684,
           "captions": false
+        },
+        "hA5MGCH7OTU": {
+          "title": "私は、無価値な人間… | エーテア崩壊",
+          "publishedAt": "2026-12-22T12:25:27Z",
+          "duration": 13,
+          "captions": false
+        },
+        "Iqyjh9NjNt0": {
+          "title": "『カオゼロ』前田のゆるっと生放送 - シーズン6「不滅の仮説」【カオスゼロナイトメア】",
+          "publishedAt": "2026-12-21T09:37:53Z",
+          "duration": 9275,
+          "captions": false
         }
       },
       "kr": {
@@ -5490,12 +5510,47 @@
           "publishedAt": "2026-12-22T11:29:19Z",
           "duration": 8669,
           "captions": false
+        },
+        "6SD87fQE7Lg": {
+          "title": "나는 가치 없는 인간… l 에테아 붕괴",
+          "publishedAt": "2026-12-22T12:24:22Z",
+          "duration": 13,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "wxCoQpEU7r4",
+        "title": "I'm a worthless person… | Ethea Mental Breakdown",
+        "publishedAt": "2026-12-22T12:25:02Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "hA5MGCH7OTU",
+          "title": "私は、無価値な人間… | エーテア崩壊",
+          "publishedAt": "2026-12-22T12:25:27Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "6SD87fQE7Lg",
+          "title": "나는 가치 없는 인간… l 에테아 붕괴",
+          "publishedAt": "2026-12-22T12:24:22Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "aS_BqIFbXfg",
@@ -12444,5 +12499,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T11:30:31.870Z"
+  "updatedAt": "2026-12-22T12:30:50.359Z"
 }

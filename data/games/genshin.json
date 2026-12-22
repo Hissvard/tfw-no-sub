@@ -19276,6 +19276,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "igTN0lpn-4k": {
+        "title": "Sumeru: I know you will find a way for life to endure. #Nahida #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T12:00:34Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35467,6 +35475,12 @@
           "publishedAt": "2026-12-22T10:00:07Z",
           "duration": 25,
           "captions": false
+        },
+        "k1rLJeqwOeE": {
+          "title": "【原神】「スメール」——あなたなら、命を繋ぐ道を見つけられるわ。 #原神 #ナヒーダ #天理に反逆を",
+          "publishedAt": "2026-12-22T12:00:39Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "kr": {
@@ -49989,6 +50003,12 @@
           "publishedAt": "2026-12-22T10:00:17Z",
           "duration": 13,
           "captions": false
+        },
+        "YTg1ZDpHUPc": {
+          "title": "「수메르」——넌 생명이 존속할 길을 찾을 수 있을 거야 #원신 #나히다 #티바트vs파네스",
+          "publishedAt": "2026-12-22T12:00:31Z",
+          "duration": 13,
+          "captions": false
         }
       },
       "cn": {
@@ -53327,6 +53347,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "igTN0lpn-4k",
+        "title": "Sumeru: I know you will find a way for life to endure. #Nahida #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-22T12:00:34Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "k1rLJeqwOeE",
+          "title": "【原神】「スメール」——あなたなら、命を繋ぐ道を見つけられるわ。 #原神 #ナヒーダ #天理に反逆を",
+          "publishedAt": "2026-12-22T12:00:39Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "YTg1ZDpHUPc",
+          "title": "「수메르」——넌 생명이 존속할 길을 찾을 수 있을 거야 #원신 #나히다 #티바트vs파네스",
+          "publishedAt": "2026-12-22T12:00:31Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "VkfXMnOIN2w",
@@ -123832,5 +123881,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T10:30:24.972Z"
+  "updatedAt": "2026-12-22T12:30:48.075Z"
 }
