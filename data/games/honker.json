@@ -7124,6 +7124,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "Z1QFQemNnu4": {
+        "title": "Welcome to Version 4.8 \"Traveler from the Film Reel\"!",
+        "publishedAt": "2026-12-23T03:00:33Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12641,6 +12649,12 @@
           "publishedAt": "2026-12-20T04:00:20Z",
           "duration": 148,
           "captions": true
+        },
+        "9bts5YwCqdw": {
+          "title": "Ver.4.8「フィルムから来た旅人」へようこそ！",
+          "publishedAt": "2026-12-23T03:00:18Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "kr": {
@@ -17983,6 +17997,12 @@
           "publishedAt": "2026-12-20T04:00:27Z",
           "duration": 149,
           "captions": true
+        },
+        "6Ek9BrHUlQ4": {
+          "title": "4.8 버전 「필름에서 온 여행객」에 오신 것을 환영합니다!",
+          "publishedAt": "2026-12-23T03:00:25Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "cn": {
@@ -23055,12 +23075,55 @@
           "publishedAt": "2026-12-20T04:00:10Z",
           "duration": 149,
           "captions": true
+        },
+        "ceXaJb-UCj8": {
+          "title": "欢迎来到4.8版本「来自胶卷的旅客」！",
+          "publishedAt": "2026-12-23T03:12:53Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Z1QFQemNnu4",
+        "title": "Welcome to Version 4.8 \"Traveler from the Film Reel\"!",
+        "publishedAt": "2026-12-23T03:00:33Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "9bts5YwCqdw",
+          "title": "Ver.4.8「フィルムから来た旅人」へようこそ！",
+          "publishedAt": "2026-12-23T03:00:18Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "6Ek9BrHUlQ4",
+          "title": "4.8 버전 「필름에서 온 여행객」에 오신 것을 환영합니다!",
+          "publishedAt": "2026-12-23T03:00:25Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ceXaJb-UCj8",
+          "title": "欢迎来到4.8版本「来自胶卷的旅客」！",
+          "publishedAt": "2026-12-23T03:12:53Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "HqH2rtxa1zo",
@@ -53246,5 +53309,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T04:30:18.179Z"
+  "updatedAt": "2026-12-23T03:30:24.203Z"
 }

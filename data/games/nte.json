@@ -2869,6 +2869,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "cLjxbFB3Un4": {
+        "title": "NTE Nitsa EP | Halfway to Somewhere",
+        "publishedAt": "2026-12-23T03:00:38Z",
+        "duration": 225,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "eRMhbSSTUFQ": {
+        "title": "Ver.1.6 \"Crimson Vows and Final Bows\" is now live!",
+        "publishedAt": "2026-12-23T03:00:32Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5188,6 +5204,18 @@
           "publishedAt": "2026-12-22T08:00:17Z",
           "duration": 75,
           "captions": false
+        },
+        "OuwqSK94tZU": {
+          "title": "【NTE】Ver.1.6 「緋き願いの終曲」配信開始！",
+          "publishedAt": "2026-12-23T03:00:16Z",
+          "duration": 14,
+          "captions": false
+        },
+        "myHgmg2cJ94": {
+          "title": "【NTE】ニーシャ EP｜Halfway to Somewhere",
+          "publishedAt": "2026-12-23T03:00:01Z",
+          "duration": 225,
+          "captions": true
         }
       },
       "kr": {
@@ -7254,12 +7282,82 @@
           "publishedAt": "2026-12-22T08:00:05Z",
           "duration": 75,
           "captions": false
+        },
+        "ssnldj1DLhg": {
+          "title": "이환 1.6 버전 「인형의 아름다운 소원」오픈!",
+          "publishedAt": "2026-12-23T03:00:33Z",
+          "duration": 14,
+          "captions": false
+        },
+        "Yh4Ef4VIwV4": {
+          "title": "「이환」丨 니샤 EP丨Halfway to Somewhere",
+          "publishedAt": "2026-12-23T03:00:25Z",
+          "duration": 225,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "cLjxbFB3Un4",
+        "title": "NTE Nitsa EP | Halfway to Somewhere",
+        "publishedAt": "2026-12-23T03:00:38Z",
+        "duration": 225,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "myHgmg2cJ94",
+          "title": "【NTE】ニーシャ EP｜Halfway to Somewhere",
+          "publishedAt": "2026-12-23T03:00:01Z",
+          "duration": 225,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Yh4Ef4VIwV4",
+          "title": "「이환」丨 니샤 EP丨Halfway to Somewhere",
+          "publishedAt": "2026-12-23T03:00:25Z",
+          "duration": 225,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "eRMhbSSTUFQ",
+        "title": "Ver.1.6 \"Crimson Vows and Final Bows\" is now live!",
+        "publishedAt": "2026-12-23T03:00:32Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "OuwqSK94tZU",
+          "title": "【NTE】Ver.1.6 「緋き願いの終曲」配信開始！",
+          "publishedAt": "2026-12-23T03:00:16Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "ssnldj1DLhg",
+          "title": "이환 1.6 버전 「인형의 아름다운 소원」오픈!",
+          "publishedAt": "2026-12-23T03:00:33Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "MLBnUaSNNB4",
@@ -16993,5 +17091,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T08:30:15.608Z"
+  "updatedAt": "2026-12-23T03:30:20.200Z"
 }

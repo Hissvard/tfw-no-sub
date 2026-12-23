@@ -19,9 +19,9 @@
         "jp",
         "kr"
       ],
-      "pairCount": 340,
-      "latest": "2026-12-22T08:00:12Z",
-      "cover": "zTvTQwLtkGM"
+      "pairCount": 342,
+      "latest": "2026-12-23T03:00:38Z",
+      "cover": "cLjxbFB3Un4"
     },
     {
       "slug": "honker",
@@ -31,8 +31,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 832,
-      "latest": "2026-12-20T04:00:18Z",
+      "pairCount": 833,
+      "latest": "2026-12-23T03:00:33Z",
       "cover": "HqH2rtxa1zo"
     },
     {
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-22T12:30:54.377Z"
+  "updatedAt": "2026-12-23T03:30:41.121Z"
 }

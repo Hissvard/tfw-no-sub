@@ -502,6 +502,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "XRYe_Rtzubk": {
+        "title": "Silver Palace | Spotted Around the World - Global Launch Showcase",
+        "publishedAt": "2026-12-23T03:00:27Z",
+        "duration": 104,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -2015,5 +2023,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T05:30:19.034Z"
+  "updatedAt": "2026-12-23T03:30:41.120Z"
 }
