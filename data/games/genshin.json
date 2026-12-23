@@ -19284,6 +19284,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "0jk0woLlQ8U": {
+        "title": "Snezhnaya: Dispel the curse. Restore this world to its true form. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-23T10:00:12Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35481,6 +35489,12 @@
           "publishedAt": "2026-12-22T12:00:39Z",
           "duration": 13,
           "captions": false
+        },
+        "3F4S0sqIBIc": {
+          "title": "【原神】「スネージナヤ」——呪いを消し去り、世界をあるべき姿へ。 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-23T10:00:22Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "kr": {
@@ -50009,6 +50023,12 @@
           "publishedAt": "2026-12-22T12:00:31Z",
           "duration": 13,
           "captions": false
+        },
+        "ZjOOuqXz5s4": {
+          "title": "「스네즈나야」——저주를 걷어내고, 세상을 본래 모습으로 되돌려라 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-23T10:00:15Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "cn": {
@@ -53347,6 +53367,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "0jk0woLlQ8U",
+        "title": "Snezhnaya: Dispel the curse. Restore this world to its true form. #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-23T10:00:12Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "3F4S0sqIBIc",
+          "title": "【原神】「スネージナヤ」——呪いを消し去り、世界をあるべき姿へ。 #原神 #アナスターシャ #天理に反逆を",
+          "publishedAt": "2026-12-23T10:00:22Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "ZjOOuqXz5s4",
+          "title": "「스네즈나야」——저주를 걷어내고, 세상을 본래 모습으로 되돌려라 #원신 #아나스타샤 #티바트vs파네스",
+          "publishedAt": "2026-12-23T10:00:15Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "igTN0lpn-4k",
@@ -123881,5 +123930,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T12:30:48.075Z"
+  "updatedAt": "2026-12-23T10:30:21.888Z"
 }
