@@ -19292,6 +19292,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "_EdwYt-B1j4": {
+        "title": "Mondstadt: Have faith. None of this will be in vain. #Venti #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-23T12:00:34Z",
+        "duration": 8,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35495,6 +35503,12 @@
           "publishedAt": "2026-12-23T10:00:22Z",
           "duration": 10,
           "captions": false
+        },
+        "ma6mM278p38": {
+          "title": "【原神】「モンド」——信じるんだ、すべてに意味があると。 #原神 #ウェンティ #天理に反逆を",
+          "publishedAt": "2026-12-23T12:00:03Z",
+          "duration": 8,
+          "captions": false
         }
       },
       "kr": {
@@ -50029,6 +50043,12 @@
           "publishedAt": "2026-12-23T10:00:15Z",
           "duration": 10,
           "captions": false
+        },
+        "QY6b7gAWfVY": {
+          "title": "「몬드」——이 모든 것에 의미가 있음을 믿어야 해 #원신 #벤티 #티바트vs파네스",
+          "publishedAt": "2026-12-23T12:00:30Z",
+          "duration": 8,
+          "captions": false
         }
       },
       "cn": {
@@ -53367,6 +53387,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "_EdwYt-B1j4",
+        "title": "Mondstadt: Have faith. None of this will be in vain. #Venti #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-23T12:00:34Z",
+        "duration": 8,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "ma6mM278p38",
+          "title": "【原神】「モンド」——信じるんだ、すべてに意味があると。 #原神 #ウェンティ #天理に反逆を",
+          "publishedAt": "2026-12-23T12:00:03Z",
+          "duration": 8,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "QY6b7gAWfVY",
+          "title": "「몬드」——이 모든 것에 의미가 있음을 믿어야 해 #원신 #벤티 #티바트vs파네스",
+          "publishedAt": "2026-12-23T12:00:30Z",
+          "duration": 8,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "0jk0woLlQ8U",
@@ -123930,5 +123979,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T10:30:21.888Z"
+  "updatedAt": "2026-12-23T12:30:29.771Z"
 }
