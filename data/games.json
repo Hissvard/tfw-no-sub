@@ -19,8 +19,8 @@
         "jp",
         "kr"
       ],
-      "pairCount": 343,
-      "latest": "2026-12-24T03:30:30Z",
+      "pairCount": 344,
+      "latest": "2026-12-24T10:00:19Z",
       "cover": "cLjxbFB3Un4"
     },
     {
@@ -55,8 +55,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2307,
-      "latest": "2026-12-23T12:00:34Z",
+      "pairCount": 2309,
+      "latest": "2026-12-24T10:05:35Z",
       "cover": "FKS98trxNgM"
     },
     {
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-24T09:30:22.924Z"
+  "updatedAt": "2026-12-24T10:30:46.906Z"
 }

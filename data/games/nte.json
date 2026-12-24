@@ -2893,6 +2893,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "pz4dUQ693bg": {
+        "title": "Slices of Life | Nitsa",
+        "publishedAt": "2026-12-24T10:00:19Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5230,6 +5238,12 @@
           "publishedAt": "2026-12-24T03:30:28Z",
           "duration": 11,
           "captions": false
+        },
+        "wCuPpi0E-CA": {
+          "title": "【NTE】瞬刻フィルム｜ニーシャ",
+          "publishedAt": "2026-12-24T10:00:10Z",
+          "duration": 17,
+          "captions": false
         }
       },
       "kr": {
@@ -7314,12 +7328,47 @@
           "publishedAt": "2026-12-24T03:30:33Z",
           "duration": 11,
           "captions": false
+        },
+        "NuSAv0yPLVQ": {
+          "title": "추억의 파편丨니샤",
+          "publishedAt": "2026-12-24T10:00:20Z",
+          "duration": 17,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "pz4dUQ693bg",
+        "title": "Slices of Life | Nitsa",
+        "publishedAt": "2026-12-24T10:00:19Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "wCuPpi0E-CA",
+          "title": "【NTE】瞬刻フィルム｜ニーシャ",
+          "publishedAt": "2026-12-24T10:00:10Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "NuSAv0yPLVQ",
+          "title": "추억의 파편丨니샤",
+          "publishedAt": "2026-12-24T10:00:20Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "WH12Z3c73PU",
@@ -17140,5 +17189,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T08:00:23.195Z"
+  "updatedAt": "2026-12-24T10:30:30.632Z"
 }

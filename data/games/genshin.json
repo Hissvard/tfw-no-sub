@@ -19300,6 +19300,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "c9sQ6GLQD1o": {
+        "title": "Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow.",
+        "publishedAt": "2026-12-24T10:05:35Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "DuyLzjivnrU": {
+        "title": "Liyue: You shall yet voyage across the heavens and traverse the sea of stars. #Zhongli",
+        "publishedAt": "2026-12-24T10:00:35Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35509,6 +35525,18 @@
           "publishedAt": "2026-12-23T12:00:03Z",
           "duration": 8,
           "captions": false
+        },
+        "nizOQ2dCzMM": {
+          "title": "【原神】月の下、ひらりひらりと舞う影。雪の中、いつまでも響く歌声。 #原神 #ダニカ #アナスターシャ #オデット #ヴォジャニーツァ",
+          "publishedAt": "2026-12-24T10:05:05Z",
+          "duration": 15,
+          "captions": false
+        },
+        "8zFG7Z3eBE8": {
+          "title": "【原神】「璃月」——この先もお前は、いくつもの天を渡り、星海を越えてゆくだろう。 #原神 #鍾離 #天理に反逆を",
+          "publishedAt": "2026-12-24T10:00:03Z",
+          "duration": 14,
+          "captions": false
         }
       },
       "kr": {
@@ -50049,6 +50077,18 @@
           "publishedAt": "2026-12-23T12:00:30Z",
           "duration": 8,
           "captions": false
+        },
+        "IaV4tnk2b_g": {
+          "title": "달빛 아래 그림자가 사뿐사뿐 춤추고, 내리는 눈 사이로 노랫소리가 길게 울려 퍼집니다. #원신 #다니카 #아나스타샤 #오데트 #보댜니차",
+          "publishedAt": "2026-12-24T10:05:27Z",
+          "duration": 15,
+          "captions": false
+        },
+        "gZny7TwFCxo": {
+          "title": "「리월」——자네는 앞으로도 하늘을 건너 별바다를 누빌 것일세 #원신 #종려 #티바트vs파네스",
+          "publishedAt": "2026-12-24T10:00:11Z",
+          "duration": 14,
+          "captions": false
         }
       },
       "cn": {
@@ -53387,6 +53427,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "c9sQ6GLQD1o",
+        "title": "Beneath the moon, graceful figures dance as the soft strains of song linger in the falling snow.",
+        "publishedAt": "2026-12-24T10:05:35Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nizOQ2dCzMM",
+          "title": "【原神】月の下、ひらりひらりと舞う影。雪の中、いつまでも響く歌声。 #原神 #ダニカ #アナスターシャ #オデット #ヴォジャニーツァ",
+          "publishedAt": "2026-12-24T10:05:05Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "IaV4tnk2b_g",
+          "title": "달빛 아래 그림자가 사뿐사뿐 춤추고, 내리는 눈 사이로 노랫소리가 길게 울려 퍼집니다. #원신 #다니카 #아나스타샤 #오데트 #보댜니차",
+          "publishedAt": "2026-12-24T10:05:27Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "DuyLzjivnrU",
+        "title": "Liyue: You shall yet voyage across the heavens and traverse the sea of stars. #Zhongli",
+        "publishedAt": "2026-12-24T10:00:35Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "8zFG7Z3eBE8",
+          "title": "【原神】「璃月」——この先もお前は、いくつもの天を渡り、星海を越えてゆくだろう。 #原神 #鍾離 #天理に反逆を",
+          "publishedAt": "2026-12-24T10:00:03Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "gZny7TwFCxo",
+          "title": "「리월」——자네는 앞으로도 하늘을 건너 별바다를 누빌 것일세 #원신 #종려 #티바트vs파네스",
+          "publishedAt": "2026-12-24T10:00:11Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "_EdwYt-B1j4",
@@ -123979,5 +124077,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T12:30:29.771Z"
+  "updatedAt": "2026-12-24T10:30:41.272Z"
 }
