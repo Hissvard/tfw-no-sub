@@ -7132,6 +7132,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "2LGOyl7SUug": {
+        "title": "Astral Glamor | Ellen",
+        "publishedAt": "2026-12-24T12:00:34Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12655,6 +12663,12 @@
           "publishedAt": "2026-12-23T03:00:18Z",
           "duration": 11,
           "captions": false
+        },
+        "6p1CKDcjLi0": {
+          "title": "ステラ美学 | エレン",
+          "publishedAt": "2026-12-24T12:00:26Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "kr": {
@@ -18003,6 +18017,12 @@
           "publishedAt": "2026-12-23T03:00:25Z",
           "duration": 11,
           "captions": false
+        },
+        "I5Z_8Wuo8Pw": {
+          "title": "은하 미학 | 엘렌",
+          "publishedAt": "2026-12-24T12:00:16Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "cn": {
@@ -23081,12 +23101,55 @@
           "publishedAt": "2026-12-23T03:12:53Z",
           "duration": 11,
           "captions": false
+        },
+        "H13T08-sKjI": {
+          "title": "星穹美学 | 艾莲",
+          "publishedAt": "2026-12-24T12:00:37Z",
+          "duration": 26,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "2LGOyl7SUug",
+        "title": "Astral Glamor | Ellen",
+        "publishedAt": "2026-12-24T12:00:34Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "6p1CKDcjLi0",
+          "title": "ステラ美学 | エレン",
+          "publishedAt": "2026-12-24T12:00:26Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "I5Z_8Wuo8Pw",
+          "title": "은하 미학 | 엘렌",
+          "publishedAt": "2026-12-24T12:00:16Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "H13T08-sKjI",
+          "title": "星穹美学 | 艾莲",
+          "publishedAt": "2026-12-24T12:00:37Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Z1QFQemNnu4",
@@ -53309,5 +53372,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T03:30:24.203Z"
+  "updatedAt": "2026-12-24T12:30:18.865Z"
 }

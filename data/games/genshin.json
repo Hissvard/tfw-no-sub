@@ -19316,6 +19316,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "16T4VpbJezM": {
+        "title": "Nod-Krai: Come. Let us bring truth back to this world. #Columbina #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-24T12:00:33Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35537,6 +35545,12 @@
           "publishedAt": "2026-12-24T10:00:03Z",
           "duration": 14,
           "captions": false
+        },
+        "fOsymB8HJ3Q": {
+          "title": "【原神】「ナド・クライ」——さあ、「真実」を世界へ持ち帰ろう。 #原神 #コロンビーナ #天理に反逆を",
+          "publishedAt": "2026-12-24T12:00:18Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -50089,6 +50103,12 @@
           "publishedAt": "2026-12-24T10:00:11Z",
           "duration": 14,
           "captions": false
+        },
+        "zv9TBSN9R6E": {
+          "title": "「노드크라이」——자, 「진실」을 세상에 가져다주자 #원신 #콜롬비나 #티바트vs파네스",
+          "publishedAt": "2026-12-24T12:00:10Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -53427,6 +53447,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "16T4VpbJezM",
+        "title": "Nod-Krai: Come. Let us bring truth back to this world. #Columbina #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-24T12:00:33Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "fOsymB8HJ3Q",
+          "title": "【原神】「ナド・クライ」——さあ、「真実」を世界へ持ち帰ろう。 #原神 #コロンビーナ #天理に反逆を",
+          "publishedAt": "2026-12-24T12:00:18Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "zv9TBSN9R6E",
+          "title": "「노드크라이」——자, 「진실」을 세상에 가져다주자 #원신 #콜롬비나 #티바트vs파네스",
+          "publishedAt": "2026-12-24T12:00:10Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "c9sQ6GLQD1o",
@@ -124077,5 +124126,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T10:30:41.272Z"
+  "updatedAt": "2026-12-24T12:30:24.401Z"
 }
