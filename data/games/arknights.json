@@ -11904,6 +11904,12 @@
           "publishedAt": "2026-12-23T12:29:43Z",
           "duration": 115,
           "captions": false
+        },
+        "VLnrKg224Ak": {
+          "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
+          "publishedAt": "2026-12-24T10:32:29Z",
+          "duration": 16,
+          "captions": false
         }
       },
       "kr": {
@@ -18054,6 +18060,14 @@
         "maxres": true
       },
       "voices": {
+        "jp": {
+          "id": "VLnrKg224Ak",
+          "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
+          "publishedAt": "2026-12-24T10:32:29Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
         "kr": {
           "id": "e7yNaNsjO8A",
           "title": "명일방주 재개방 SideStory '붉게 물든 벨벳' 애니메이션 PV",
@@ -38394,5 +38408,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T09:30:22.390Z"
+  "updatedAt": "2026-12-24T11:00:21.679Z"
 }
