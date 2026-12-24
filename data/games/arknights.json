@@ -6509,6 +6509,22 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "hR-F3VS-S_U": {
+        "title": "Arknights Special PV - A Wish of Delicate Grace",
+        "publishedAt": "2026-12-24T09:13:16Z",
+        "duration": 116,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "XMIcjXafBa8": {
+        "title": "Arknights Animation PV - Act or Die",
+        "publishedAt": "2026-12-24T09:00:14Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -17986,12 +18002,68 @@
           "publishedAt": "2026-12-23T12:32:14Z",
           "duration": 116,
           "captions": false
+        },
+        "e7yNaNsjO8A": {
+          "title": "명일방주 재개방 SideStory '붉게 물든 벨벳' 애니메이션 PV",
+          "publishedAt": "2026-12-24T09:01:00Z",
+          "duration": 16,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "hR-F3VS-S_U",
+        "title": "Arknights Special PV - A Wish of Delicate Grace",
+        "publishedAt": "2026-12-24T09:13:16Z",
+        "duration": 116,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "j_mNytiyxjk",
+          "title": "アークナイツ「玲瓏たる願い」スペシャル記念PV",
+          "publishedAt": "2026-12-23T12:29:43Z",
+          "duration": 115,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "l4NVKrLMpXk",
+          "title": "명일방주 기간 한정 이벤트 '영롱한 소원' PV",
+          "publishedAt": "2026-12-23T12:32:14Z",
+          "duration": 116,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "XMIcjXafBa8",
+        "title": "Arknights Animation PV - Act or Die",
+        "publishedAt": "2026-12-24T09:00:14Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "kr": {
+          "id": "e7yNaNsjO8A",
+          "title": "명일방주 재개방 SideStory '붉게 물든 벨벳' 애니메이션 PV",
+          "publishedAt": "2026-12-24T09:01:00Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "JwmIRZAW1VQ",
@@ -38322,5 +38394,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T13:00:30.268Z"
+  "updatedAt": "2026-12-24T09:30:22.390Z"
 }
