@@ -6380,6 +6380,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "CVh88napoPg": {
+        "title": "Ready to hit the road?",
+        "publishedAt": "2026-12-24T03:00:32Z",
+        "duration": 28,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11645,6 +11653,12 @@
           "publishedAt": "2026-12-23T04:00:23Z",
           "duration": 19,
           "captions": false
+        },
+        "Q4WzTxyG0-s": {
+          "title": "一緒に旅する準備はできた？",
+          "publishedAt": "2026-12-24T03:00:11Z",
+          "duration": 28,
+          "captions": false
         }
       },
       "cn": {
@@ -16464,6 +16478,12 @@
           "title": "共鳴者瞬間 | 安娜",
           "publishedAt": "2026-12-23T04:00:20Z",
           "duration": 19,
+          "captions": false
+        },
+        "cm_IToT2AVs": {
+          "title": "準備好一起出發了嗎？",
+          "publishedAt": "2026-12-24T03:00:03Z",
+          "duration": 28,
           "captions": false
         }
       },
@@ -21567,12 +21587,55 @@
           "publishedAt": "2026-12-23T11:30:07Z",
           "duration": 41,
           "captions": false
+        },
+        "BLZj5jEAlk0": {
+          "title": "함께 떠날 준비는 되셨나요?",
+          "publishedAt": "2026-12-24T03:00:16Z",
+          "duration": 28,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "CVh88napoPg",
+        "title": "Ready to hit the road?",
+        "publishedAt": "2026-12-24T03:00:32Z",
+        "duration": 28,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Q4WzTxyG0-s",
+          "title": "一緒に旅する準備はできた？",
+          "publishedAt": "2026-12-24T03:00:11Z",
+          "duration": 28,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "cm_IToT2AVs",
+          "title": "準備好一起出發了嗎？",
+          "publishedAt": "2026-12-24T03:00:03Z",
+          "duration": 28,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "BLZj5jEAlk0",
+          "title": "함께 떠날 준비는 되셨나요?",
+          "publishedAt": "2026-12-24T03:00:16Z",
+          "duration": 28,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "lwD7jGlBKWs",
@@ -47710,5 +47773,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T12:00:16.779Z"
+  "updatedAt": "2026-12-24T08:00:21.051Z"
 }

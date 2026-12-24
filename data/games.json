@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 728,
-      "latest": "2026-12-23T04:00:31Z",
-      "cover": "pFtrVt8lUbs"
+      "pairCount": 729,
+      "latest": "2026-12-24T03:00:32Z",
+      "cover": "CVh88napoPg"
     },
     {
       "slug": "nte",
@@ -19,8 +19,8 @@
         "jp",
         "kr"
       ],
-      "pairCount": 342,
-      "latest": "2026-12-23T03:00:38Z",
+      "pairCount": 343,
+      "latest": "2026-12-24T03:30:30Z",
       "cover": "cLjxbFB3Un4"
     },
     {
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-23T12:30:34.215Z"
+  "updatedAt": "2026-12-24T08:00:34.892Z"
 }

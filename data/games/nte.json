@@ -2885,6 +2885,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "WH12Z3c73PU": {
+        "title": "Voice of Hethereau | Cozy Winter Express",
+        "publishedAt": "2026-12-24T03:30:30Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5216,6 +5224,12 @@
           "publishedAt": "2026-12-23T03:00:01Z",
           "duration": 225,
           "captions": true
+        },
+        "Reiuuo0_Ue8": {
+          "title": "【NTE】ヘテロシティの声丨ぽかぽか冬のお届け便",
+          "publishedAt": "2026-12-24T03:30:28Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "kr": {
@@ -7294,12 +7308,47 @@
           "publishedAt": "2026-12-23T03:00:25Z",
           "duration": 225,
           "captions": true
+        },
+        "8OyTXSi2Plw": {
+          "title": "헤테로의 목소리丨따끈따끈 겨울 선물",
+          "publishedAt": "2026-12-24T03:30:33Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "WH12Z3c73PU",
+        "title": "Voice of Hethereau | Cozy Winter Express",
+        "publishedAt": "2026-12-24T03:30:30Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Reiuuo0_Ue8",
+          "title": "【NTE】ヘテロシティの声丨ぽかぽか冬のお届け便",
+          "publishedAt": "2026-12-24T03:30:28Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "8OyTXSi2Plw",
+          "title": "헤테로의 목소리丨따끈따끈 겨울 선물",
+          "publishedAt": "2026-12-24T03:30:33Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "cLjxbFB3Un4",
@@ -17091,5 +17140,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T03:30:20.200Z"
+  "updatedAt": "2026-12-24T08:00:23.195Z"
 }
