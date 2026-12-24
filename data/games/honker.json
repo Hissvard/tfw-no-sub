@@ -7140,6 +7140,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "TdbdRgS_Ics": {
+        "title": "Stellar Photography | \"Please accept my invitation to take the stage.\"",
+        "publishedAt": "2026-12-24T16:00:31Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12669,6 +12677,12 @@
           "publishedAt": "2026-12-24T12:00:26Z",
           "duration": 26,
           "captions": false
+        },
+        "kqbHhd11o5s": {
+          "title": "星旅の記念写真 | 「あたしからの招待、受けてくれる？」",
+          "publishedAt": "2026-12-24T16:00:25Z",
+          "duration": 12,
+          "captions": false
         }
       },
       "kr": {
@@ -18023,6 +18037,12 @@
           "publishedAt": "2026-12-24T12:00:16Z",
           "duration": 26,
           "captions": false
+        },
+        "FcU5SVPkmOQ": {
+          "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
+          "publishedAt": "2026-12-24T16:00:05Z",
+          "duration": 12,
+          "captions": false
         }
       },
       "cn": {
@@ -23107,12 +23127,55 @@
           "publishedAt": "2026-12-24T12:00:37Z",
           "duration": 26,
           "captions": false
+        },
+        "L4sZaNHIBDI": {
+          "title": "星旅留影 | 「请接受我的登台邀请。」",
+          "publishedAt": "2026-12-24T16:00:14Z",
+          "duration": 12,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "TdbdRgS_Ics",
+        "title": "Stellar Photography | \"Please accept my invitation to take the stage.\"",
+        "publishedAt": "2026-12-24T16:00:31Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "kqbHhd11o5s",
+          "title": "星旅の記念写真 | 「あたしからの招待、受けてくれる？」",
+          "publishedAt": "2026-12-24T16:00:25Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "FcU5SVPkmOQ",
+          "title": "그림자를 남기는 별의 여정 | 「내 초대에 응해 무대로 올라와 줘」",
+          "publishedAt": "2026-12-24T16:00:05Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "L4sZaNHIBDI",
+          "title": "星旅留影 | 「请接受我的登台邀请。」",
+          "publishedAt": "2026-12-24T16:00:14Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "2LGOyl7SUug",
@@ -53372,5 +53435,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T12:30:18.865Z"
+  "updatedAt": "2026-12-24T16:29:39.551Z"
 }
