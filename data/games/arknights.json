@@ -6525,6 +6525,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "flHo2grskN0": {
+        "title": "Arknights EP - Slowly Flow, Hearthlight Glow",
+        "publishedAt": "2026-12-25T09:00:03Z",
+        "duration": 210,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11909,6 +11917,12 @@
           "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
           "publishedAt": "2026-12-24T10:32:29Z",
           "duration": 16,
+          "captions": false
+        },
+        "8ou44o3Kt_U": {
+          "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
+          "publishedAt": "2026-12-25T08:58:55Z",
+          "duration": 210,
           "captions": false
         }
       },
@@ -18014,12 +18028,47 @@
           "publishedAt": "2026-12-24T09:01:00Z",
           "duration": 16,
           "captions": false
+        },
+        "cSEFdecIkfo": {
+          "title": "명일방주 EP - Slowly Flow, Hearthlight Glow",
+          "publishedAt": "2026-12-25T09:01:36Z",
+          "duration": 210,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "flHo2grskN0",
+        "title": "Arknights EP - Slowly Flow, Hearthlight Glow",
+        "publishedAt": "2026-12-25T09:00:03Z",
+        "duration": 210,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "8ou44o3Kt_U",
+          "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
+          "publishedAt": "2026-12-25T08:58:55Z",
+          "duration": 210,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "cSEFdecIkfo",
+          "title": "명일방주 EP - Slowly Flow, Hearthlight Glow",
+          "publishedAt": "2026-12-25T09:01:36Z",
+          "duration": 210,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "hR-F3VS-S_U",
@@ -38408,5 +38457,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T11:00:21.679Z"
+  "updatedAt": "2026-12-25T09:30:34.182Z"
 }
