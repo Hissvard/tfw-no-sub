@@ -2901,6 +2901,30 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "nskqRMmO39g": {
+        "title": "Hethereau Wardrobe | Nitsa Outfit Showcase",
+        "publishedAt": "2026-12-25T06:00:06Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "Y_DN9G9Q2po": {
+        "title": "NTE Hethereau Records | Snowfall's Hush",
+        "publishedAt": "2026-12-25T03:00:02Z",
+        "duration": 71,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "EoclJ5b4oI8": {
+        "title": "Voice of Hethereau | Business as Usual",
+        "publishedAt": "2026-12-25T02:00:18Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5244,6 +5268,24 @@
           "publishedAt": "2026-12-24T10:00:10Z",
           "duration": 17,
           "captions": false
+        },
+        "iTYFS84twGg": {
+          "title": "【NTE】ヘテロシティクローゼット｜ニーシャ",
+          "publishedAt": "2026-12-25T06:00:02Z",
+          "duration": 15,
+          "captions": false
+        },
+        "6dnbv0UFZHs": {
+          "title": "【NTE】ヘテロシティ実録｜白ゆきポンポン コスチュームプレビュー",
+          "publishedAt": "2026-12-25T03:00:04Z",
+          "duration": 71,
+          "captions": false
+        },
+        "PvXMf64MVbM": {
+          "title": "【NTE】ヘテロシティの声｜オフィスの一角",
+          "publishedAt": "2026-12-25T02:00:15Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -7334,12 +7376,117 @@
           "publishedAt": "2026-12-24T10:00:20Z",
           "duration": 17,
           "captions": false
+        },
+        "EFSh5RMWpeo": {
+          "title": "헤테로 클로젯 | 니샤 코스튬 전시",
+          "publishedAt": "2026-12-25T06:00:17Z",
+          "duration": 15,
+          "captions": false
+        },
+        "ktwXgo41IYo": {
+          "title": "이환 헤테로 실록丨눈이 그친 밤 코스튬 전시",
+          "publishedAt": "2026-12-25T03:00:08Z",
+          "duration": 71,
+          "captions": false
+        },
+        "C13ebZeIwZc": {
+          "title": "헤테로의 목소리丨사무실 한 켠",
+          "publishedAt": "2026-12-25T02:00:39Z",
+          "duration": 15,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "nskqRMmO39g",
+        "title": "Hethereau Wardrobe | Nitsa Outfit Showcase",
+        "publishedAt": "2026-12-25T06:00:06Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "iTYFS84twGg",
+          "title": "【NTE】ヘテロシティクローゼット｜ニーシャ",
+          "publishedAt": "2026-12-25T06:00:02Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "EFSh5RMWpeo",
+          "title": "헤테로 클로젯 | 니샤 코스튬 전시",
+          "publishedAt": "2026-12-25T06:00:17Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Y_DN9G9Q2po",
+        "title": "NTE Hethereau Records | Snowfall's Hush",
+        "publishedAt": "2026-12-25T03:00:02Z",
+        "duration": 71,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "6dnbv0UFZHs",
+          "title": "【NTE】ヘテロシティ実録｜白ゆきポンポン コスチュームプレビュー",
+          "publishedAt": "2026-12-25T03:00:04Z",
+          "duration": 71,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "ktwXgo41IYo",
+          "title": "이환 헤테로 실록丨눈이 그친 밤 코스튬 전시",
+          "publishedAt": "2026-12-25T03:00:08Z",
+          "duration": 71,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "EoclJ5b4oI8",
+        "title": "Voice of Hethereau | Business as Usual",
+        "publishedAt": "2026-12-25T02:00:18Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "PvXMf64MVbM",
+          "title": "【NTE】ヘテロシティの声｜オフィスの一角",
+          "publishedAt": "2026-12-25T02:00:15Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "C13ebZeIwZc",
+          "title": "헤테로의 목소리丨사무실 한 켠",
+          "publishedAt": "2026-12-25T02:00:39Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "pz4dUQ693bg",
@@ -17189,5 +17336,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T10:30:30.632Z"
+  "updatedAt": "2026-12-25T08:00:14.222Z"
 }
