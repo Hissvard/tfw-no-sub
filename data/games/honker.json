@@ -7148,6 +7148,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "_rXbQ-i3bOo": {
+        "title": "Astral Glamor | Astra Yao",
+        "publishedAt": "2026-12-25T12:00:02Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12683,6 +12691,12 @@
           "publishedAt": "2026-12-24T16:00:25Z",
           "duration": 12,
           "captions": false
+        },
+        "euRXdCYqbn4": {
+          "title": "ステラ美学 | アストラ・ヤオ",
+          "publishedAt": "2026-12-25T12:00:17Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "kr": {
@@ -18043,6 +18057,12 @@
           "publishedAt": "2026-12-24T16:00:05Z",
           "duration": 12,
           "captions": false
+        },
+        "qLNWicuWkvA": {
+          "title": "은하 미학 | 아스트라 야오",
+          "publishedAt": "2026-12-25T12:00:00Z",
+          "duration": 26,
+          "captions": false
         }
       },
       "cn": {
@@ -23133,12 +23153,55 @@
           "publishedAt": "2026-12-24T16:00:14Z",
           "duration": 12,
           "captions": false
+        },
+        "riCmj1Y7Htw": {
+          "title": "星穹美学 | 耀嘉音",
+          "publishedAt": "2026-12-25T12:00:03Z",
+          "duration": 26,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "_rXbQ-i3bOo",
+        "title": "Astral Glamor | Astra Yao",
+        "publishedAt": "2026-12-25T12:00:02Z",
+        "duration": 26,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "euRXdCYqbn4",
+          "title": "ステラ美学 | アストラ・ヤオ",
+          "publishedAt": "2026-12-25T12:00:17Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "qLNWicuWkvA",
+          "title": "은하 미학 | 아스트라 야오",
+          "publishedAt": "2026-12-25T12:00:00Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "riCmj1Y7Htw",
+          "title": "星穹美学 | 耀嘉音",
+          "publishedAt": "2026-12-25T12:00:03Z",
+          "duration": 26,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "TdbdRgS_Ics",
@@ -53435,5 +53498,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T16:29:39.551Z"
+  "updatedAt": "2026-12-25T12:30:17.788Z"
 }
