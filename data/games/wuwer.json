@@ -11665,6 +11665,12 @@
           "publishedAt": "2026-12-25T12:00:28Z",
           "duration": 62,
           "captions": false
+        },
+        "dXJysPzN5M4": {
+          "title": "先駆ラジオ 深夜チャンネル | アンナ",
+          "publishedAt": "2026-12-25T13:00:28Z",
+          "duration": 316,
+          "captions": false
         }
       },
       "cn": {
@@ -16490,6 +16496,12 @@
           "title": "準備好一起出發了嗎？",
           "publishedAt": "2026-12-24T03:00:03Z",
           "duration": 28,
+          "captions": false
+        },
+        "oo9dN5y3B50": {
+          "title": "先約電臺深夜頻道 | 安娜",
+          "publishedAt": "2026-12-25T13:00:25Z",
+          "duration": 292,
           "captions": false
         }
       },
@@ -21598,6 +21610,12 @@
           "title": "함께 떠날 준비는 되셨나요?",
           "publishedAt": "2026-12-24T03:00:16Z",
           "duration": 28,
+          "captions": false
+        },
+        "gco5Qdw8HU8": {
+          "title": "📻[선약 방송국] 심야 채널 | 안나",
+          "publishedAt": "2026-12-25T13:00:07Z",
+          "duration": 310,
           "captions": false
         }
       }
@@ -47779,5 +47797,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T12:30:15.122Z"
+  "updatedAt": "2026-12-25T13:30:18.476Z"
 }
