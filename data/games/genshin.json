@@ -19332,6 +19332,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "-0-j8PKFPgA": {
+        "title": "Purpose of a Journey #GenshinImpact #Aether #Lumine #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-26T10:00:15Z",
+        "duration": 21,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35565,6 +35573,12 @@
           "publishedAt": "2026-12-26T04:00:04Z",
           "duration": 17,
           "captions": false
+        },
+        "zORWH_V018E": {
+          "title": "【原神】「旅の意味」 #原神 #空 #蛍 #天理に反逆を",
+          "publishedAt": "2026-12-26T10:00:16Z",
+          "duration": 21,
+          "captions": false
         }
       },
       "kr": {
@@ -50129,6 +50143,12 @@
           "publishedAt": "2026-12-26T04:00:30Z",
           "duration": 17,
           "captions": false
+        },
+        "KXoBZXaDZEc": {
+          "title": "「여행의 의미」 #원신 #아이테르 #루미네 #티바트vs파네스",
+          "publishedAt": "2026-12-26T10:00:37Z",
+          "duration": 21,
+          "captions": false
         }
       },
       "cn": {
@@ -53467,6 +53487,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "-0-j8PKFPgA",
+        "title": "Purpose of a Journey #GenshinImpact #Aether #Lumine #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-26T10:00:15Z",
+        "duration": 21,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "zORWH_V018E",
+          "title": "【原神】「旅の意味」 #原神 #空 #蛍 #天理に反逆を",
+          "publishedAt": "2026-12-26T10:00:16Z",
+          "duration": 21,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "KXoBZXaDZEc",
+          "title": "「여행의 의미」 #원신 #아이테르 #루미네 #티바트vs파네스",
+          "publishedAt": "2026-12-26T10:00:37Z",
+          "duration": 21,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "QzXNnarIrxU",
@@ -124175,5 +124224,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T08:00:26.262Z"
+  "updatedAt": "2026-12-26T10:30:30.980Z"
 }

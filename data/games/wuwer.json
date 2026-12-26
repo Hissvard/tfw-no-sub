@@ -6388,6 +6388,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "5Q8ZOZ8I70Q": {
+        "title": "[Invitation... ACCEPTED]",
+        "publishedAt": "2026-12-26T10:00:35Z",
+        "duration": 31,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11671,6 +11679,12 @@
           "publishedAt": "2026-12-25T13:00:28Z",
           "duration": 316,
           "captions": false
+        },
+        "qEYzrw5vEC4": {
+          "title": "［招待……受諾完了］",
+          "publishedAt": "2026-12-26T10:00:06Z",
+          "duration": 31,
+          "captions": false
         }
       },
       "cn": {
@@ -16502,6 +16516,12 @@
           "title": "先約電臺深夜頻道 | 安娜",
           "publishedAt": "2026-12-25T13:00:25Z",
           "duration": 292,
+          "captions": false
+        },
+        "tCxeAJBJnvc": {
+          "title": "[邀請……已通過]",
+          "publishedAt": "2026-12-26T10:00:07Z",
+          "duration": 31,
           "captions": false
         }
       },
@@ -21617,12 +21637,55 @@
           "publishedAt": "2026-12-25T13:00:07Z",
           "duration": 310,
           "captions": false
+        },
+        "6RrhYrTi3v4": {
+          "title": "[초대... 승인 완료]",
+          "publishedAt": "2026-12-26T10:00:08Z",
+          "duration": 31,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "5Q8ZOZ8I70Q",
+        "title": "[Invitation... ACCEPTED]",
+        "publishedAt": "2026-12-26T10:00:35Z",
+        "duration": 31,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "qEYzrw5vEC4",
+          "title": "［招待……受諾完了］",
+          "publishedAt": "2026-12-26T10:00:06Z",
+          "duration": 31,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "tCxeAJBJnvc",
+          "title": "[邀請……已通過]",
+          "publishedAt": "2026-12-26T10:00:07Z",
+          "duration": 31,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "6RrhYrTi3v4",
+          "title": "[초대... 승인 완료]",
+          "publishedAt": "2026-12-26T10:00:08Z",
+          "duration": 31,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "CVh88napoPg",
@@ -47797,5 +47860,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T13:30:18.476Z"
+  "updatedAt": "2026-12-26T10:30:18.549Z"
 }
