@@ -2925,6 +2925,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "LWNs43V41K8": {
+        "title": "Ghroth Dispatch | Nemo",
+        "publishedAt": "2026-12-26T03:00:07Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5286,6 +5294,12 @@
           "publishedAt": "2026-12-25T02:00:15Z",
           "duration": 15,
           "captions": false
+        },
+        "xEgr77dYdko": {
+          "title": "【NTE】グーヘロス島通信 | ニーモ",
+          "publishedAt": "2026-12-26T03:00:31Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "kr": {
@@ -7394,12 +7408,47 @@
           "publishedAt": "2026-12-25T02:00:39Z",
           "duration": 15,
           "captions": false
+        },
+        "SaHH0yCKrrM": {
+          "title": "게흐로스 섬 통신 | 네모",
+          "publishedAt": "2026-12-26T03:00:05Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "LWNs43V41K8",
+        "title": "Ghroth Dispatch | Nemo",
+        "publishedAt": "2026-12-26T03:00:07Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "xEgr77dYdko",
+          "title": "【NTE】グーヘロス島通信 | ニーモ",
+          "publishedAt": "2026-12-26T03:00:31Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "SaHH0yCKrrM",
+          "title": "게흐로스 섬 통신 | 네모",
+          "publishedAt": "2026-12-26T03:00:05Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "nskqRMmO39g",
@@ -17336,5 +17385,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T08:00:14.222Z"
+  "updatedAt": "2026-12-26T05:30:29.410Z"
 }
