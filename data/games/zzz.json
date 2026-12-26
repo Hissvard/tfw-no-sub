@@ -5516,6 +5516,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "Xty6XM3WiFM": {
+        "title": "The Ridu Tour: Vlog Edition",
+        "publishedAt": "2026-12-26T03:59:57Z",
+        "duration": 89,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -9790,6 +9798,12 @@
           "title": "『ゼンレスゾーンゼロ』声優さんからの新年お祝いメッセージ - カフカ編",
           "publishedAt": "2026-12-26T02:00:34Z",
           "duration": 181,
+          "captions": false
+        },
+        "uKuYkQvXsl4": {
+          "title": "『エリーガイド・Vlog版』",
+          "publishedAt": "2026-12-26T03:59:58Z",
+          "duration": 89,
           "captions": false
         }
       },
@@ -14113,6 +14127,12 @@
           "publishedAt": "2026-12-26T02:00:26Z",
           "duration": 107,
           "captions": false
+        },
+        "qWE87piYb1A": {
+          "title": "〈리두 투어·Vlog 버전〉",
+          "publishedAt": "2026-12-26T03:59:59Z",
+          "duration": 89,
+          "captions": false
         }
       },
       "cn": {
@@ -17949,12 +17969,55 @@
           "publishedAt": "2026-12-19T04:00:01Z",
           "duration": 239,
           "captions": true
+        },
+        "iiCbn0DOZAQ": {
+          "title": "《麗都導覽·Vlog版》",
+          "publishedAt": "2026-12-26T04:00:00Z",
+          "duration": 89,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "Xty6XM3WiFM",
+        "title": "The Ridu Tour: Vlog Edition",
+        "publishedAt": "2026-12-26T03:59:57Z",
+        "duration": 89,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "uKuYkQvXsl4",
+          "title": "『エリーガイド・Vlog版』",
+          "publishedAt": "2026-12-26T03:59:58Z",
+          "duration": 89,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "qWE87piYb1A",
+          "title": "〈리두 투어·Vlog 버전〉",
+          "publishedAt": "2026-12-26T03:59:59Z",
+          "duration": 89,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "iiCbn0DOZAQ",
+          "title": "《麗都導覽·Vlog版》",
+          "publishedAt": "2026-12-26T04:00:00Z",
+          "duration": 89,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "6_LCM7Me8GA",
@@ -41268,5 +41331,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T02:30:16.611Z"
+  "updatedAt": "2026-12-26T08:00:19.349Z"
 }

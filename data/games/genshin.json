@@ -19324,6 +19324,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "QzXNnarIrxU": {
+        "title": "Looking Ahead: The Journey Continues #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-26T04:00:13Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35551,6 +35559,12 @@
           "publishedAt": "2026-12-24T12:00:18Z",
           "duration": 15,
           "captions": false
+        },
+        "IymD7n_J6E0": {
+          "title": "【原神】展望——なおも紡がれゆく旅路 #原神 #天理に反逆を",
+          "publishedAt": "2026-12-26T04:00:04Z",
+          "duration": 17,
+          "captions": false
         }
       },
       "kr": {
@@ -50109,6 +50123,12 @@
           "publishedAt": "2026-12-24T12:00:10Z",
           "duration": 15,
           "captions": false
+        },
+        "xnaQ-jL6nQE": {
+          "title": "전망: 계속되는 여정 #원신 #티바트vs파네스",
+          "publishedAt": "2026-12-26T04:00:30Z",
+          "duration": 17,
+          "captions": false
         }
       },
       "cn": {
@@ -53447,6 +53467,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "QzXNnarIrxU",
+        "title": "Looking Ahead: The Journey Continues #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-26T04:00:13Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "IymD7n_J6E0",
+          "title": "【原神】展望——なおも紡がれゆく旅路 #原神 #天理に反逆を",
+          "publishedAt": "2026-12-26T04:00:04Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "xnaQ-jL6nQE",
+          "title": "전망: 계속되는 여정 #원신 #티바트vs파네스",
+          "publishedAt": "2026-12-26T04:00:30Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "16T4VpbJezM",
@@ -124126,5 +124175,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T12:30:24.401Z"
+  "updatedAt": "2026-12-26T08:00:26.262Z"
 }

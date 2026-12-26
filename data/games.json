@@ -43,9 +43,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 640,
-      "latest": "2026-12-19T03:59:58Z",
-      "cover": "6_LCM7Me8GA"
+      "pairCount": 641,
+      "latest": "2026-12-26T03:59:57Z",
+      "cover": "Xty6XM3WiFM"
     },
     {
       "slug": "genshin",
@@ -55,8 +55,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2310,
-      "latest": "2026-12-24T12:00:33Z",
+      "pairCount": 2311,
+      "latest": "2026-12-26T04:00:13Z",
       "cover": "FKS98trxNgM"
     },
     {
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-26T05:30:34.501Z"
+  "updatedAt": "2026-12-26T08:00:30.096Z"
 }
