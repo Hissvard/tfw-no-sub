@@ -31,8 +31,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 836,
-      "latest": "2026-12-25T12:00:02Z",
+      "pairCount": 837,
+      "latest": "2026-12-27T10:00:20Z",
       "cover": "HqH2rtxa1zo"
     },
     {
@@ -43,8 +43,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 642,
-      "latest": "2026-12-27T04:00:06Z",
+      "pairCount": 643,
+      "latest": "2026-12-27T10:00:32Z",
       "cover": "Xty6XM3WiFM"
     },
     {
@@ -55,8 +55,8 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2312,
-      "latest": "2026-12-26T10:00:15Z",
+      "pairCount": 2314,
+      "latest": "2026-12-27T10:05:35Z",
       "cover": "FKS98trxNgM"
     },
     {
@@ -78,9 +78,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 881,
-      "latest": "2026-12-16T06:00:02Z",
-      "cover": "Zu9GSNDrH6Q"
+      "pairCount": 883,
+      "latest": "2026-12-27T10:23:02Z",
+      "cover": "HtpVpGi-nxk"
     },
     {
       "slug": "arknights",
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2026-12-27T08:00:57.773Z"
+  "updatedAt": "2026-12-27T10:30:40.768Z"
 }

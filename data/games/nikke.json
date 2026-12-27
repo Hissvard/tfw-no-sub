@@ -7516,6 +7516,22 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "HtpVpGi-nxk": {
+        "title": "FAIRY TALE'S END PV (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:23:02Z",
+        "duration": 176,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "7tOff8gVgFc": {
+        "title": "Dynamic Profile - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:16:36Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -13572,6 +13588,12 @@
           "title": "ストーリーイベントOST  - Go! On! | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-16T06:00:28Z",
           "duration": 173,
+          "captions": false
+        },
+        "lPPtIgJp5aA": {
+          "title": "ニケ紹介 - ドロシー：ゴッデス(Dorothy: Goddess) | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:17:36Z",
+          "duration": 18,
           "captions": false
         }
       },
@@ -20325,6 +20347,18 @@
           "publishedAt": "2026-12-23T06:00:08Z",
           "duration": 97,
           "captions": false
+        },
+        "AJZH05_v-p0": {
+          "title": "PV - 새해 신규 풀 보이스 스토리 이벤트 : FAIRY TALE’S END (Full Ver.) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-27T10:22:21Z",
+          "duration": 176,
+          "captions": false
+        },
+        "WQJ5SnSX6Lc": {
+          "title": "NIKKE 프로필 - ​도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-27T10:16:35Z",
+          "duration": 18,
+          "captions": false
         }
       },
       "cn": {
@@ -25427,12 +25461,90 @@
           "publishedAt": "2026-12-16T06:05:26Z",
           "duration": 173,
           "captions": false
+        },
+        "VzE2K6zjGHY": {
+          "title": "【新年全新全語音劇情活動FAIRY TALE’S END版本PV Full Ver. 】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:23:35Z",
+          "duration": 176,
+          "captions": false
+        },
+        "KEOeyu6wn20": {
+          "title": "【全新妮姬：桃樂絲：女神】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:20:49Z",
+          "duration": 18,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "HtpVpGi-nxk",
+        "title": "FAIRY TALE'S END PV (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:23:02Z",
+        "duration": 176,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "kr": {
+          "id": "AJZH05_v-p0",
+          "title": "PV - 새해 신규 풀 보이스 스토리 이벤트 : FAIRY TALE’S END (Full Ver.) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-27T10:22:21Z",
+          "duration": 176,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "VzE2K6zjGHY",
+          "title": "【新年全新全語音劇情活動FAIRY TALE’S END版本PV Full Ver. 】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:23:35Z",
+          "duration": 176,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "7tOff8gVgFc",
+        "title": "Dynamic Profile - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:16:36Z",
+        "duration": 18,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "lPPtIgJp5aA",
+          "title": "ニケ紹介 - ドロシー：ゴッデス(Dorothy: Goddess) | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:17:36Z",
+          "duration": 18,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "WQJ5SnSX6Lc",
+          "title": "NIKKE 프로필 - ​도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-27T10:16:35Z",
+          "duration": 18,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "KEOeyu6wn20",
+          "title": "【全新妮姬：桃樂絲：女神】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:20:49Z",
+          "duration": 18,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Zu9GSNDrH6Q",
@@ -55591,5 +55703,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T08:00:29.141Z"
+  "updatedAt": "2026-12-27T10:30:37.224Z"
 }

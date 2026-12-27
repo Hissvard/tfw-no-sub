@@ -5532,6 +5532,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "8CXEJ4o-nhQ": {
+        "title": "For Display Only | Kafka",
+        "publishedAt": "2026-12-27T10:00:32Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -9824,6 +9832,12 @@
           "title": "Random Play｜バトルシミュレーション - カフカ",
           "publishedAt": "2026-12-27T04:00:29Z",
           "duration": 36,
+          "captions": false
+        },
+        "zjh2Hl7Ly9o": {
+          "title": "【非売品ビデオ】カフカ",
+          "publishedAt": "2026-12-27T10:00:11Z",
+          "duration": 15,
           "captions": false
         }
       },
@@ -14165,6 +14179,12 @@
           "publishedAt": "2026-12-27T04:00:32Z",
           "duration": 36,
           "captions": false
+        },
+        "lJ9qyr-duP4": {
+          "title": "판매 불가 영상 | 카프카",
+          "publishedAt": "2026-12-27T10:00:24Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -18013,12 +18033,55 @@
           "publishedAt": "2026-12-27T04:00:23Z",
           "duration": 36,
           "captions": false
+        },
+        "bZWz8dnEtkE": {
+          "title": "非賣品影像｜卡芙卡",
+          "publishedAt": "2026-12-27T10:00:14Z",
+          "duration": 15,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "8CXEJ4o-nhQ",
+        "title": "For Display Only | Kafka",
+        "publishedAt": "2026-12-27T10:00:32Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "zjh2Hl7Ly9o",
+          "title": "【非売品ビデオ】カフカ",
+          "publishedAt": "2026-12-27T10:00:11Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "lJ9qyr-duP4",
+          "title": "판매 불가 영상 | 카프카",
+          "publishedAt": "2026-12-27T10:00:24Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "bZWz8dnEtkE",
+          "title": "非賣品影像｜卡芙卡",
+          "publishedAt": "2026-12-27T10:00:14Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-uMR4soAsSk",
@@ -41406,5 +41469,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T08:00:43.395Z"
+  "updatedAt": "2026-12-27T10:30:24.200Z"
 }

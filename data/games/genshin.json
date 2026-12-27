@@ -19340,6 +19340,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "p0_rcVli6J8": {
+        "title": "I just assumed you'll be with me on every journey from now on. #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-27T10:05:35Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "ffR0YHEapQM": {
+        "title": "Your next adventure... is Paimon invited too...? #Paimon #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-27T10:00:37Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35579,6 +35595,18 @@
           "publishedAt": "2026-12-26T10:00:16Z",
           "duration": 21,
           "captions": false
+        },
+        "nx6TOPd-LCU": {
+          "title": "【原神】これからもずっと、一緒に旅をするのが当たり前だよ。 #原神 #天理に反逆を #最高の仲間",
+          "publishedAt": "2026-12-27T10:05:37Z",
+          "duration": 17,
+          "captions": false
+        },
+        "11OviAlAaJM": {
+          "title": "【原神】次の旅も…オイラを連れてってくれるのか？ #原神 #パイモン #天理に反逆を",
+          "publishedAt": "2026-12-27T10:00:35Z",
+          "duration": 14,
+          "captions": false
         }
       },
       "kr": {
@@ -50149,6 +50177,18 @@
           "publishedAt": "2026-12-26T10:00:37Z",
           "duration": 21,
           "captions": false
+        },
+        "lIvvOn-oSug": {
+          "title": "굳이 널 데려가겠다고 말하지 않은 건… 앞으로도 당연히 네가 함께할 거잖아? #원신 #티바트vs파네스 #최고의파트너",
+          "publishedAt": "2026-12-27T10:05:30Z",
+          "duration": 17,
+          "captions": false
+        },
+        "jeO6syI8sO0": {
+          "title": "다음 여행에도… 날 데려가 줄 거야? #원신 #페이몬 #티바트vs파네스",
+          "publishedAt": "2026-12-27T10:00:01Z",
+          "duration": 14,
+          "captions": false
         }
       },
       "cn": {
@@ -53487,6 +53527,64 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "p0_rcVli6J8",
+        "title": "I just assumed you'll be with me on every journey from now on. #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-27T10:05:35Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nx6TOPd-LCU",
+          "title": "【原神】これからもずっと、一緒に旅をするのが当たり前だよ。 #原神 #天理に反逆を #最高の仲間",
+          "publishedAt": "2026-12-27T10:05:37Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "lIvvOn-oSug",
+          "title": "굳이 널 데려가겠다고 말하지 않은 건… 앞으로도 당연히 네가 함께할 거잖아? #원신 #티바트vs파네스 #최고의파트너",
+          "publishedAt": "2026-12-27T10:05:30Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ffR0YHEapQM",
+        "title": "Your next adventure... is Paimon invited too...? #Paimon #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-27T10:00:37Z",
+        "duration": 14,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "11OviAlAaJM",
+          "title": "【原神】次の旅も…オイラを連れてってくれるのか？ #原神 #パイモン #天理に反逆を",
+          "publishedAt": "2026-12-27T10:00:35Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "jeO6syI8sO0",
+          "title": "다음 여행에도… 날 데려가 줄 거야? #원신 #페이몬 #티바트vs파네스",
+          "publishedAt": "2026-12-27T10:00:01Z",
+          "duration": 14,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-0-j8PKFPgA",
@@ -124224,5 +124322,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T10:30:30.980Z"
+  "updatedAt": "2026-12-27T10:30:32.053Z"
 }

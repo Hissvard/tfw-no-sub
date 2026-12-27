@@ -7156,6 +7156,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "QerDIgIz9pc": {
+        "title": "🌟 Let's Have A Vacation Here! Firefly's Dream Getaway Is...",
+        "publishedAt": "2026-12-27T10:00:20Z",
+        "duration": 41,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12697,6 +12705,12 @@
           "publishedAt": "2026-12-25T12:00:17Z",
           "duration": 26,
           "captions": false
+        },
+        "C5cNR0Akd0g": {
+          "title": "🌟休暇はここへ！ホタル憧れのリゾート地",
+          "publishedAt": "2026-12-27T10:00:25Z",
+          "duration": 44,
+          "captions": false
         }
       },
       "kr": {
@@ -18063,6 +18077,12 @@
           "publishedAt": "2026-12-25T12:00:00Z",
           "duration": 26,
           "captions": false
+        },
+        "nex--DPTnDY": {
+          "title": "🌟 휴가는 이곳으로! 반디가 꿈꾸던 휴양지는……",
+          "publishedAt": "2026-12-27T10:00:30Z",
+          "duration": 44,
+          "captions": false
         }
       },
       "cn": {
@@ -23159,12 +23179,55 @@
           "publishedAt": "2026-12-25T12:00:03Z",
           "duration": 26,
           "captions": false
+        },
+        "vHFu_T2wX7A": {
+          "title": "🌟假期就去这里吧！流萤向往的度假地是……",
+          "publishedAt": "2026-12-27T10:00:26Z",
+          "duration": 37,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "QerDIgIz9pc",
+        "title": "🌟 Let's Have A Vacation Here! Firefly's Dream Getaway Is...",
+        "publishedAt": "2026-12-27T10:00:20Z",
+        "duration": 41,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "C5cNR0Akd0g",
+          "title": "🌟休暇はここへ！ホタル憧れのリゾート地",
+          "publishedAt": "2026-12-27T10:00:25Z",
+          "duration": 44,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "nex--DPTnDY",
+          "title": "🌟 휴가는 이곳으로! 반디가 꿈꾸던 휴양지는……",
+          "publishedAt": "2026-12-27T10:00:30Z",
+          "duration": 44,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "vHFu_T2wX7A",
+          "title": "🌟假期就去这里吧！流萤向往的度假地是……",
+          "publishedAt": "2026-12-27T10:00:26Z",
+          "duration": 37,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "_rXbQ-i3bOo",
@@ -53498,5 +53561,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T12:30:17.788Z"
+  "updatedAt": "2026-12-27T10:30:21.922Z"
 }
