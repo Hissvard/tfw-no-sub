@@ -7540,6 +7540,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "EhLFuesdALE": {
+        "title": "GODDESS OF VICTORY: NIKKE | New Year Special Livestream",
+        "publishedAt": "2026-12-27T11:09:37Z",
+        "duration": 6010,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -13614,6 +13622,12 @@
           "title": "バージョンPV - FAIRY TALE'S END │ 勝利の女神：NIKKE",
           "publishedAt": "2026-12-27T10:23:31Z",
           "duration": 176,
+          "captions": false
+        },
+        "Oynxd1MtrF4": {
+          "title": "【勝利の女神：NIKKE】SP放送 - アークからの新春だより",
+          "publishedAt": "2026-12-27T11:29:54Z",
+          "duration": 6791,
           "captions": false
         }
       },
@@ -20385,6 +20399,12 @@
           "publishedAt": "2026-12-27T10:40:12Z",
           "duration": 25,
           "captions": false
+        },
+        "pAbIma0Xr-Y": {
+          "title": "새해 기념 특별 방송 | 승리의 여신 : 니케",
+          "publishedAt": "2026-12-27T11:10:39Z",
+          "duration": 5676,
+          "captions": false
         }
       },
       "cn": {
@@ -25504,6 +25524,12 @@
           "title": "聯動預告｜全新的聯動任務即將到來！｜勝利女神 : 妮姬｜請從背後，看見真實的我",
           "publishedAt": "2026-12-27T10:40:43Z",
           "duration": 25,
+          "captions": false
+        },
+        "Tw0Gjlrdze4": {
+          "title": "【妮姬年末SP生放送】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T11:19:01Z",
+          "duration": 6149,
           "captions": false
         }
       }
@@ -55780,5 +55806,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T11:00:37.705Z"
+  "updatedAt": "2026-12-27T11:30:24.818Z"
 }
