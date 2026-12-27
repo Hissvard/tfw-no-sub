@@ -5524,6 +5524,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "-uMR4soAsSk": {
+        "title": "Random Play | Holographic Trial - Kafka",
+        "publishedAt": "2026-12-27T04:00:06Z",
+        "duration": 36,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -9810,6 +9818,12 @@
           "title": "『ゼンレスゾーンゼロ』声優さんからの新年お祝いメッセージ - ロビン編",
           "publishedAt": "2026-12-27T02:00:31Z",
           "duration": 231,
+          "captions": false
+        },
+        "mMqVS-y-VEY": {
+          "title": "Random Play｜バトルシミュレーション - カフカ",
+          "publishedAt": "2026-12-27T04:00:29Z",
+          "duration": 36,
           "captions": false
         }
       },
@@ -14145,6 +14159,12 @@
           "publishedAt": "2026-12-27T02:00:03Z",
           "duration": 93,
           "captions": false
+        },
+        "Iu5RJ3A_xTI": {
+          "title": "Random Play | 홀로그램 훈련 - 카프카",
+          "publishedAt": "2026-12-27T04:00:32Z",
+          "duration": 36,
+          "captions": false
         }
       },
       "cn": {
@@ -17987,12 +18007,55 @@
           "publishedAt": "2026-12-26T04:00:00Z",
           "duration": 89,
           "captions": false
+        },
+        "SJWapmGuguI": {
+          "title": "Random Play｜全像試煉－卡芙卡",
+          "publishedAt": "2026-12-27T04:00:23Z",
+          "duration": 36,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "-uMR4soAsSk",
+        "title": "Random Play | Holographic Trial - Kafka",
+        "publishedAt": "2026-12-27T04:00:06Z",
+        "duration": 36,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "mMqVS-y-VEY",
+          "title": "Random Play｜バトルシミュレーション - カフカ",
+          "publishedAt": "2026-12-27T04:00:29Z",
+          "duration": 36,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Iu5RJ3A_xTI",
+          "title": "Random Play | 홀로그램 훈련 - 카프카",
+          "publishedAt": "2026-12-27T04:00:32Z",
+          "duration": 36,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "SJWapmGuguI",
+          "title": "Random Play｜全像試煉－卡芙卡",
+          "publishedAt": "2026-12-27T04:00:23Z",
+          "duration": 36,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "Xty6XM3WiFM",
@@ -41343,5 +41406,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T02:30:25.629Z"
+  "updatedAt": "2026-12-27T08:00:43.395Z"
 }

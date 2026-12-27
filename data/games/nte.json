@@ -5308,6 +5308,12 @@
           "publishedAt": "2026-12-26T03:00:31Z",
           "duration": 11,
           "captions": false
+        },
+        "O6jF7t0yJbA": {
+          "title": "【NTE】グーヘロス島通信 | ヨウヨウ",
+          "publishedAt": "2026-12-27T03:00:21Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "kr": {
@@ -7422,12 +7428,47 @@
           "publishedAt": "2026-12-26T03:00:05Z",
           "duration": 11,
           "captions": false
+        },
+        "xuehN-pggx4": {
+          "title": "게흐로스 섬 통신 | 도요",
+          "publishedAt": "2026-12-27T03:00:00Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "MQAKI8T9BPM",
+        "title": "Ghroth Dispatch | YAO",
+        "publishedAt": "2026-12-27T03:00:02Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "O6jF7t0yJbA",
+          "title": "【NTE】グーヘロス島通信 | ヨウヨウ",
+          "publishedAt": "2026-12-27T03:00:21Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "xuehN-pggx4",
+          "title": "게흐로스 섬 통신 | 도요",
+          "publishedAt": "2026-12-27T03:00:00Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "LWNs43V41K8",
@@ -17393,5 +17434,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T03:00:24.791Z"
+  "updatedAt": "2026-12-27T08:00:38.420Z"
 }
