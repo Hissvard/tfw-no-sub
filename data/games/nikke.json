@@ -7532,6 +7532,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "o6g9MAxmHms": {
+        "title": "Collaboration Teaser | New Collaboration Quest Coming Soon! | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:40:48Z",
+        "duration": 25,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -13594,6 +13602,18 @@
           "title": "ニケ紹介 - ドロシー：ゴッデス(Dorothy: Goddess) | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-27T10:17:36Z",
           "duration": 18,
+          "captions": false
+        },
+        "t2ru0KdPqCs": {
+          "title": "コラボ予告 - 新たなコラボミッションがまもなく登場！│ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:41:31Z",
+          "duration": 25,
+          "captions": false
+        },
+        "vCoBjZxjpEI": {
+          "title": "バージョンPV - FAIRY TALE'S END │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:23:31Z",
+          "duration": 176,
           "captions": false
         }
       },
@@ -20359,6 +20379,12 @@
           "publishedAt": "2026-12-27T10:16:35Z",
           "duration": 18,
           "captions": false
+        },
+        "FmczVMtYkxg": {
+          "title": "콜라보 예고｜새로운 콜라보 퀘스트가 찾아옵니다!",
+          "publishedAt": "2026-12-27T10:40:12Z",
+          "duration": 25,
+          "captions": false
         }
       },
       "cn": {
@@ -25473,12 +25499,55 @@
           "publishedAt": "2026-12-27T10:20:49Z",
           "duration": 18,
           "captions": false
+        },
+        "NkEkW2HI-wI": {
+          "title": "聯動預告｜全新的聯動任務即將到來！｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:40:43Z",
+          "duration": 25,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "o6g9MAxmHms",
+        "title": "Collaboration Teaser | New Collaboration Quest Coming Soon! | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-27T10:40:48Z",
+        "duration": 25,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "t2ru0KdPqCs",
+          "title": "コラボ予告 - 新たなコラボミッションがまもなく登場！│ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:41:31Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "FmczVMtYkxg",
+          "title": "콜라보 예고｜새로운 콜라보 퀘스트가 찾아옵니다!",
+          "publishedAt": "2026-12-27T10:40:12Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "NkEkW2HI-wI",
+          "title": "聯動預告｜全新的聯動任務即將到來！｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-27T10:40:43Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "HtpVpGi-nxk",
@@ -25490,6 +25559,14 @@
         "maxres": true
       },
       "voices": {
+        "jp": {
+          "id": "vCoBjZxjpEI",
+          "title": "バージョンPV - FAIRY TALE'S END │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-27T10:23:31Z",
+          "duration": 176,
+          "captions": false,
+          "offset": 0
+        },
         "kr": {
           "id": "AJZH05_v-p0",
           "title": "PV - 새해 신규 풀 보이스 스토리 이벤트 : FAIRY TALE’S END (Full Ver.) | 승리의 여신: 니케",
@@ -55703,5 +55780,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T10:30:37.224Z"
+  "updatedAt": "2026-12-27T11:00:37.705Z"
 }
