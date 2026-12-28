@@ -6533,6 +6533,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "ccWuso0MoVo": {
+        "title": "Arknights - Black Flow: Survival",
+        "publishedAt": "2026-12-28T07:00:01Z",
+        "duration": 188,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11923,6 +11931,12 @@
           "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
           "publishedAt": "2026-12-25T08:58:55Z",
           "duration": 210,
+          "captions": false
+        },
+        "STA0GRKqGF8": {
+          "title": "アークナイツ特別PV「黒流樹海：生還者の記録」",
+          "publishedAt": "2026-12-28T07:00:31Z",
+          "duration": 188,
           "captions": false
         }
       },
@@ -18034,12 +18048,47 @@
           "publishedAt": "2026-12-25T09:01:36Z",
           "duration": 210,
           "captions": true
+        },
+        "gj8YFc0F8rE": {
+          "title": "명일방주 특별 PV [블랙 플로우: 생존 실록]",
+          "publishedAt": "2026-12-28T07:04:42Z",
+          "duration": 188,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ccWuso0MoVo",
+        "title": "Arknights - Black Flow: Survival",
+        "publishedAt": "2026-12-28T07:00:01Z",
+        "duration": 188,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "STA0GRKqGF8",
+          "title": "アークナイツ特別PV「黒流樹海：生還者の記録」",
+          "publishedAt": "2026-12-28T07:00:31Z",
+          "duration": 188,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "gj8YFc0F8rE",
+          "title": "명일방주 특별 PV [블랙 플로우: 생존 실록]",
+          "publishedAt": "2026-12-28T07:04:42Z",
+          "duration": 188,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "flHo2grskN0",
@@ -38457,5 +38506,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T09:30:34.182Z"
+  "updatedAt": "2026-12-28T08:00:22.828Z"
 }
