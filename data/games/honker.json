@@ -7164,6 +7164,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "62CkHj9SUi0": {
+        "title": "🌟 Relaaax~ Try Out Kafka's Relaxation Technique",
+        "publishedAt": "2026-12-28T10:00:28Z",
+        "duration": 52,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12710,6 +12718,12 @@
           "title": "🌟休暇はここへ！ホタル憧れのリゾート地",
           "publishedAt": "2026-12-27T10:00:25Z",
           "duration": 44,
+          "captions": false
+        },
+        "YMgs4Lhgc6E": {
+          "title": "🌟リラックス～カフカの休息術",
+          "publishedAt": "2026-12-28T10:00:20Z",
+          "duration": 48,
           "captions": false
         }
       },
@@ -23191,12 +23205,55 @@
           "publishedAt": "2026-12-27T10:00:26Z",
           "duration": 37,
           "captions": false
+        },
+        "b6mVZfTuENo": {
+          "title": "🌟放~轻~松，试试卡芙卡的休息术",
+          "publishedAt": "2026-12-28T10:00:26Z",
+          "duration": 43,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "62CkHj9SUi0",
+        "title": "🌟 Relaaax~ Try Out Kafka's Relaxation Technique",
+        "publishedAt": "2026-12-28T10:00:28Z",
+        "duration": 52,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "YMgs4Lhgc6E",
+          "title": "🌟リラックス～カフカの休息術",
+          "publishedAt": "2026-12-28T10:00:20Z",
+          "duration": 48,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "RL_OE57ret0",
+          "title": "🌟 긴장 풀고~ 카프카의 휴식법을 시도해 보세요.",
+          "publishedAt": "2026-12-28T10:00:21Z",
+          "duration": 52,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "b6mVZfTuENo",
+          "title": "🌟放~轻~松，试试卡芙卡的休息术",
+          "publishedAt": "2026-12-28T10:00:26Z",
+          "duration": 43,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "QerDIgIz9pc",
@@ -53567,5 +53624,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T10:00:39.819Z"
+  "updatedAt": "2026-12-28T10:30:21.329Z"
 }

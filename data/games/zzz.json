@@ -5548,6 +5548,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "-jABjUVODPI": {
+        "title": "Requiem Araneae W-Engine Showcase Video",
+        "publishedAt": "2026-12-28T10:00:01Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -9859,6 +9867,12 @@
           "publishedAt": "2026-12-28T04:00:00Z",
           "duration": 92,
           "captions": true
+        },
+        "BnUhRM1uK4M": {
+          "title": "「蜘蛛の遺せる楽章」音動機エキシビション",
+          "publishedAt": "2026-12-28T10:00:35Z",
+          "duration": 19,
+          "captions": false
         }
       },
       "kr": {
@@ -14217,6 +14231,12 @@
           "publishedAt": "2026-12-28T04:00:01Z",
           "duration": 92,
           "captions": true
+        },
+        "f_nPlzcWFT4": {
+          "title": "「거미가 남긴 악장」 W-엔진 프리뷰 영상",
+          "publishedAt": "2026-12-28T10:00:05Z",
+          "duration": 19,
+          "captions": false
         }
       },
       "cn": {
@@ -18077,12 +18097,55 @@
           "publishedAt": "2026-12-28T04:00:03Z",
           "duration": 92,
           "captions": true
+        },
+        "sO5nC7kgHok": {
+          "title": "「蛛蛻遺歌」音擎展示影片",
+          "publishedAt": "2026-12-28T10:00:04Z",
+          "duration": 19,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "-jABjUVODPI",
+        "title": "Requiem Araneae W-Engine Showcase Video",
+        "publishedAt": "2026-12-28T10:00:01Z",
+        "duration": 19,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "BnUhRM1uK4M",
+          "title": "「蜘蛛の遺せる楽章」音動機エキシビション",
+          "publishedAt": "2026-12-28T10:00:35Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "f_nPlzcWFT4",
+          "title": "「거미가 남긴 악장」 W-엔진 프리뷰 영상",
+          "publishedAt": "2026-12-28T10:00:05Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "sO5nC7kgHok",
+          "title": "「蛛蛻遺歌」音擎展示影片",
+          "publishedAt": "2026-12-28T10:00:04Z",
+          "duration": 19,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ZcnzP7AUke4",
@@ -41544,5 +41607,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T04:30:32.655Z"
+  "updatedAt": "2026-12-28T10:30:24.017Z"
 }
