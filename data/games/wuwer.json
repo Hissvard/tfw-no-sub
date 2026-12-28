@@ -6404,6 +6404,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "MrjnNo8Kexs": {
+        "title": "Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\"",
+        "publishedAt": "2026-12-28T12:14:11Z",
+        "duration": 714,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11693,6 +11701,12 @@
           "publishedAt": "2026-12-26T10:00:06Z",
           "duration": 31,
           "captions": false
+        },
+        "mNG7IagkKcQ": {
+          "title": "『鳴潮』ネオユニオン編OST Vol.1「錆と灰を辿り、古き邦の西へ Rustbound Trail, Westbound」",
+          "publishedAt": "2026-12-28T12:00:49Z",
+          "duration": 714,
+          "captions": false
         }
       },
       "cn": {
@@ -16530,6 +16544,12 @@
           "title": "[邀請……已通過]",
           "publishedAt": "2026-12-26T10:00:07Z",
           "duration": 31,
+          "captions": false
+        },
+        "ZUWBK9XKMCc": {
+          "title": "《鳴潮》新聯邦篇OST Vol.1《鏽燼循路，舊邦以西 Rustbound Trail, Westbound》",
+          "publishedAt": "2026-12-28T12:00:10Z",
+          "duration": 714,
           "captions": false
         }
       },
@@ -21657,12 +21677,61 @@
           "publishedAt": "2026-12-28T10:30:01Z",
           "duration": 61,
           "captions": false
+        },
+        "AWnjNbgFm30": {
+          "title": "🎭 『명조:워더링 웨이브』 연말연시 카멜탈 테마 특별 연극 「다녀올게」 | 「심월과 달의 노래」",
+          "publishedAt": "2026-12-28T12:10:09Z",
+          "duration": 154,
+          "captions": false
+        },
+        "PrLIBrQ7DGw": {
+          "title": "『명조:워더링 웨이브』 신 연방 OST Vol.1 「녹슨 불씨를 따라, 옛 땅의 서쪽으로 Rustbound Trail, Westbound」",
+          "publishedAt": "2026-12-28T12:00:19Z",
+          "duration": 714,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "MrjnNo8Kexs",
+        "title": "Wuthering Waves Chapter New Federation OST Vol.1 \"Rustbound Trail, Westbound\"",
+        "publishedAt": "2026-12-28T12:14:11Z",
+        "duration": 714,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "mNG7IagkKcQ",
+          "title": "『鳴潮』ネオユニオン編OST Vol.1「錆と灰を辿り、古き邦の西へ Rustbound Trail, Westbound」",
+          "publishedAt": "2026-12-28T12:00:49Z",
+          "duration": 714,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ZUWBK9XKMCc",
+          "title": "《鳴潮》新聯邦篇OST Vol.1《鏽燼循路，舊邦以西 Rustbound Trail, Westbound》",
+          "publishedAt": "2026-12-28T12:00:10Z",
+          "duration": 714,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "PrLIBrQ7DGw",
+          "title": "『명조:워더링 웨이브』 신 연방 OST Vol.1 「녹슨 불씨를 따라, 옛 땅의 서쪽으로 Rustbound Trail, Westbound」",
+          "publishedAt": "2026-12-28T12:00:19Z",
+          "duration": 714,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "5Q8ZOZ8I70Q",
@@ -47874,5 +47943,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T11:00:17.340Z"
+  "updatedAt": "2026-12-28T12:30:16.769Z"
 }
