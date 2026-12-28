@@ -5540,6 +5540,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "ZcnzP7AUke4": {
+        "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-28T03:59:59Z",
+        "duration": 92,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -9845,6 +9853,12 @@
           "publishedAt": "2026-12-28T02:00:32Z",
           "duration": 142,
           "captions": false
+        },
+        "Lo6JgV0hGuc": {
+          "title": "カフカ エキシビション「蜘蛛の糸を手繰っても」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-28T04:00:00Z",
+          "duration": 92,
+          "captions": true
         }
       },
       "kr": {
@@ -14197,6 +14211,12 @@
           "publishedAt": "2026-12-28T02:00:34Z",
           "duration": 108,
           "captions": false
+        },
+        "AToSQwNKeuQ": {
+          "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-28T04:00:01Z",
+          "duration": 92,
+          "captions": true
         }
       },
       "cn": {
@@ -18051,12 +18071,55 @@
           "publishedAt": "2026-12-27T10:00:14Z",
           "duration": 15,
           "captions": false
+        },
+        "65Tyf0Fl2ss": {
+          "title": "《絕區零》卡芙卡角色展示｜蛛絲馬跡",
+          "publishedAt": "2026-12-28T04:00:03Z",
+          "duration": 92,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ZcnzP7AUke4",
+        "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-28T03:59:59Z",
+        "duration": 92,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Lo6JgV0hGuc",
+          "title": "カフカ エキシビション「蜘蛛の糸を手繰っても」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-28T04:00:00Z",
+          "duration": 92,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "AToSQwNKeuQ",
+          "title": "카프카 캐릭터 플레이 「거미줄을 찾아서」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-28T04:00:01Z",
+          "duration": 92,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "65Tyf0Fl2ss",
+          "title": "《絕區零》卡芙卡角色展示｜蛛絲馬跡",
+          "publishedAt": "2026-12-28T04:00:03Z",
+          "duration": 92,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "8CXEJ4o-nhQ",
@@ -41481,5 +41544,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T02:30:21.912Z"
+  "updatedAt": "2026-12-28T04:30:32.655Z"
 }
