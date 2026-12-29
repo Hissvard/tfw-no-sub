@@ -7556,6 +7556,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "VPQOcw_626I": {
+        "title": "Costume Introduction - Dorothy: Goddess - Goddess of Victory | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-29T09:00:35Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -13648,6 +13656,12 @@
           "title": "コミカライズ『OVER ZONE』PV | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-29T08:01:41Z",
           "duration": 133,
+          "captions": false
+        },
+        "nXuJf2uIceY": {
+          "title": "コスチューム紹介 - ドロシー：ゴッデス(Dorothy: Goddess) - 勝利の女神 | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-29T09:00:54Z",
+          "duration": 25,
           "captions": false
         }
       },
@@ -25569,12 +25583,55 @@
           "publishedAt": "2026-12-29T02:05:16Z",
           "duration": 10,
           "captions": false
+        },
+        "vCX30N1dTuA": {
+          "title": "【桃樂絲：女神時裝介紹】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-29T09:08:07Z",
+          "duration": 25,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "VPQOcw_626I",
+        "title": "Costume Introduction - Dorothy: Goddess - Goddess of Victory | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-29T09:00:35Z",
+        "duration": 25,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nXuJf2uIceY",
+          "title": "コスチューム紹介 - ドロシー：ゴッデス(Dorothy: Goddess) - 勝利の女神 | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-29T09:00:54Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "SUkdPnYnUEQ",
+          "title": "NIKKE 코스튬 소개 - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-29T09:00:04Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "vCX30N1dTuA",
+          "title": "【桃樂絲：女神時裝介紹】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-29T09:08:07Z",
+          "duration": 25,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "itlQyiNBqRI",
@@ -55881,5 +55938,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T09:00:30.706Z"
+  "updatedAt": "2026-12-29T09:30:32.933Z"
 }
