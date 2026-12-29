@@ -19356,6 +19356,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "7leO9iMg_Rs": {
+        "title": "Anastasya Animated Music Video - \"And the Snow Falls\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-29T04:00:25Z",
+        "duration": 206,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35607,6 +35615,12 @@
           "publishedAt": "2026-12-27T10:00:35Z",
           "duration": 14,
           "captions": false
+        },
+        "0eCYVKe4LBY": {
+          "title": "【原神】アナスターシャ アニメーションMV -「雪降る刻」",
+          "publishedAt": "2026-12-29T04:00:25Z",
+          "duration": 206,
+          "captions": true
         }
       },
       "kr": {
@@ -50195,6 +50209,12 @@
           "publishedAt": "2026-12-28T09:00:06Z",
           "duration": 17,
           "captions": false
+        },
+        "aIda8pPjfrE": {
+          "title": "원신 | 아나스타샤 애니메이션 MV-「And the Snow Falls」",
+          "publishedAt": "2026-12-29T04:00:04Z",
+          "duration": 206,
+          "captions": true
         }
       },
       "cn": {
@@ -53527,12 +53547,55 @@
           "publishedAt": "2026-12-15T04:00:14Z",
           "duration": 162,
           "captions": false
+        },
+        "czuocmSslno": {
+          "title": "《原神》安娜丝塔夏 动画MV -「雪落」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-29T04:00:30Z",
+          "duration": 206,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "7leO9iMg_Rs",
+        "title": "Anastasya Animated Music Video - \"And the Snow Falls\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-29T04:00:25Z",
+        "duration": 206,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "0eCYVKe4LBY",
+          "title": "【原神】アナスターシャ アニメーションMV -「雪降る刻」",
+          "publishedAt": "2026-12-29T04:00:25Z",
+          "duration": 206,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "aIda8pPjfrE",
+          "title": "원신 | 아나스타샤 애니메이션 MV-「And the Snow Falls」",
+          "publishedAt": "2026-12-29T04:00:04Z",
+          "duration": 206,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "czuocmSslno",
+          "title": "《原神》安娜丝塔夏 动画MV -「雪落」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-29T04:00:30Z",
+          "duration": 206,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "p0_rcVli6J8",
@@ -124328,5 +124391,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T09:30:42.472Z"
+  "updatedAt": "2026-12-29T08:00:27.343Z"
 }
