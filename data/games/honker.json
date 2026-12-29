@@ -7172,6 +7172,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "QzbuN5ClsKc": {
+        "title": "🌟 Mind-Blowing Delicacies! Aventurine's Must-Eat List of the Year?",
+        "publishedAt": "2026-12-29T10:00:19Z",
+        "duration": 41,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12725,6 +12733,12 @@
           "publishedAt": "2026-12-28T10:00:20Z",
           "duration": 48,
           "captions": false
+        },
+        "xsLPuN4g7mU": {
+          "title": "🌟驚きの美味しさ！絶対に食べるべきアベンチュリンのおすすめグルメ！",
+          "publishedAt": "2026-12-29T10:00:09Z",
+          "duration": 44,
+          "captions": false
         }
       },
       "kr": {
@@ -18103,6 +18117,12 @@
           "publishedAt": "2026-12-28T10:00:21Z",
           "duration": 52,
           "captions": false
+        },
+        "f0EL61kzHc8": {
+          "title": "🌟 놀라운 맛! 어벤츄린의 올해의 먹킷리스트?",
+          "publishedAt": "2026-12-29T10:00:16Z",
+          "duration": 33,
+          "captions": false
         }
       },
       "cn": {
@@ -23211,12 +23231,55 @@
           "publishedAt": "2026-12-28T10:00:26Z",
           "duration": 43,
           "captions": false
+        },
+        "UexPRug_2hg": {
+          "title": "🌟震撼美味！砂金的年度必吃榜？",
+          "publishedAt": "2026-12-29T10:00:00Z",
+          "duration": 39,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "QzbuN5ClsKc",
+        "title": "🌟 Mind-Blowing Delicacies! Aventurine's Must-Eat List of the Year?",
+        "publishedAt": "2026-12-29T10:00:19Z",
+        "duration": 41,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "xsLPuN4g7mU",
+          "title": "🌟驚きの美味しさ！絶対に食べるべきアベンチュリンのおすすめグルメ！",
+          "publishedAt": "2026-12-29T10:00:09Z",
+          "duration": 44,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "f0EL61kzHc8",
+          "title": "🌟 놀라운 맛! 어벤츄린의 올해의 먹킷리스트?",
+          "publishedAt": "2026-12-29T10:00:16Z",
+          "duration": 33,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "UexPRug_2hg",
+          "title": "🌟震撼美味！砂金的年度必吃榜？",
+          "publishedAt": "2026-12-29T10:00:00Z",
+          "duration": 39,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "62CkHj9SUi0",
@@ -53624,5 +53687,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T10:30:21.329Z"
+  "updatedAt": "2026-12-29T10:30:23.044Z"
 }

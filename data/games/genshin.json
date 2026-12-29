@@ -19364,6 +19364,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "t6748THl-80": {
+        "title": "Cutscene Animation: \"The False Horned Steed\" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-29T10:00:15Z",
+        "duration": 113,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35621,6 +35629,12 @@
           "publishedAt": "2026-12-29T04:00:25Z",
           "duration": 206,
           "captions": true
+        },
+        "2gd-zYE02-4": {
+          "title": "【原神】ストーリームービー「贋作の駿角」",
+          "publishedAt": "2026-12-29T10:00:32Z",
+          "duration": 113,
+          "captions": true
         }
       },
       "kr": {
@@ -50215,6 +50229,12 @@
           "publishedAt": "2026-12-29T04:00:04Z",
           "duration": 206,
           "captions": true
+        },
+        "oa18wapDySY": {
+          "title": "원신 | 애니메이션 컷신-「모조된 일각수」",
+          "publishedAt": "2026-12-29T10:00:34Z",
+          "duration": 113,
+          "captions": true
         }
       },
       "cn": {
@@ -53553,12 +53573,55 @@
           "publishedAt": "2026-12-29T04:00:30Z",
           "duration": 206,
           "captions": true
+        },
+        "ukLhYRftXC4": {
+          "title": "《原神》过场动画-「赝造的角骏」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-29T10:00:31Z",
+          "duration": 113,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "t6748THl-80",
+        "title": "Cutscene Animation: \"The False Horned Steed\" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-29T10:00:15Z",
+        "duration": 113,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "2gd-zYE02-4",
+          "title": "【原神】ストーリームービー「贋作の駿角」",
+          "publishedAt": "2026-12-29T10:00:32Z",
+          "duration": 113,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "oa18wapDySY",
+          "title": "원신 | 애니메이션 컷신-「모조된 일각수」",
+          "publishedAt": "2026-12-29T10:00:34Z",
+          "duration": 113,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ukLhYRftXC4",
+          "title": "《原神》过场动画-「赝造的角骏」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-29T10:00:31Z",
+          "duration": 113,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "7leO9iMg_Rs",
@@ -124391,5 +124454,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T08:00:27.343Z"
+  "updatedAt": "2026-12-29T10:30:31.304Z"
 }
