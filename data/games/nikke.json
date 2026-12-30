@@ -7564,6 +7564,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "ujtIRUo22UQ": {
+        "title": "Motion Demonstration - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-30T08:00:16Z",
+        "duration": 55,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "PPA-Vd9brfg": {
+        "title": "Motion Demonstration - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-30T08:00:03Z",
+        "duration": 55,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -13662,6 +13678,18 @@
           "title": "コスチューム紹介 - ドロシー：ゴッデス(Dorothy: Goddess) - 勝利の女神 | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-29T09:00:54Z",
           "duration": 25,
+          "captions": false
+        },
+        "nPYzS8XUOv0": {
+          "title": "ニケモーション紹介 - ドロシー：ゴッデス(Dorothy: Goddess)  Short Ver. | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-30T08:01:57Z",
+          "duration": 55,
+          "captions": false
+        },
+        "HHJZ_k2ykP4": {
+          "title": "ニケモーション紹介 - ドロシー：ゴッデス(Dorothy: Goddess)  | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-30T08:01:45Z",
+          "duration": 55,
           "captions": false
         }
       },
@@ -20451,6 +20479,18 @@
           "publishedAt": "2026-12-29T09:00:04Z",
           "duration": 25,
           "captions": false
+        },
+        "IwIT-bugmVE": {
+          "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-30T08:00:44Z",
+          "duration": 55,
+          "captions": false
+        },
+        "GM4HaJFobUo": {
+          "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-30T08:00:26Z",
+          "duration": 55,
+          "captions": false
         }
       },
       "cn": {
@@ -25589,12 +25629,84 @@
           "publishedAt": "2026-12-29T09:08:07Z",
           "duration": 25,
           "captions": false
+        },
+        "_IwqNpgAI3g": {
+          "title": "桃樂絲：女神動作展示｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-30T08:05:19Z",
+          "duration": 55,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ujtIRUo22UQ",
+        "title": "Motion Demonstration - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-30T08:00:16Z",
+        "duration": 55,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "HHJZ_k2ykP4",
+          "title": "ニケモーション紹介 - ドロシー：ゴッデス(Dorothy: Goddess)  | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-30T08:01:45Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "GM4HaJFobUo",
+          "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-30T08:00:26Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "_IwqNpgAI3g",
+          "title": "桃樂絲：女神動作展示｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-30T08:05:19Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "PPA-Vd9brfg",
+        "title": "Motion Demonstration - Dorothy: Goddess | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-30T08:00:03Z",
+        "duration": 55,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "nPYzS8XUOv0",
+          "title": "ニケモーション紹介 - ドロシー：ゴッデス(Dorothy: Goddess)  Short Ver. | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-30T08:01:57Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "IwIT-bugmVE",
+          "title": "NIKKE 모션 VIEW - 도로시 : 갓데스(Dorothy: Goddess) | 승리의 여신: 니케",
+          "publishedAt": "2026-12-30T08:00:44Z",
+          "duration": 55,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "VPQOcw_626I",
@@ -55938,5 +56050,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T09:30:32.933Z"
+  "updatedAt": "2026-12-30T08:30:32.041Z"
 }
