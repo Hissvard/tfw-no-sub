@@ -6420,6 +6420,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "HwhUOh8SZ4s": {
+        "title": "Post-Lament Anthropocene: Stars Intertwined — Cairn",
+        "publishedAt": "2026-12-30T03:05:34Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11721,6 +11729,12 @@
           "publishedAt": "2026-12-29T03:05:00Z",
           "duration": 23,
           "captions": false
+        },
+        "x4URF3of94g": {
+          "title": "『後悲鳴人類記事：交錯する星群れ』——ケアン  #鳴潮 #ケアン",
+          "publishedAt": "2026-12-30T03:05:02Z",
+          "duration": 17,
+          "captions": false
         }
       },
       "cn": {
@@ -16570,6 +16584,12 @@
           "title": "《██████：████》",
           "publishedAt": "2026-12-29T03:05:34Z",
           "duration": 23,
+          "captions": false
+        },
+        "adZPxsM6GmM": {
+          "title": "《寰宇人類注疏：群星交錯》",
+          "publishedAt": "2026-12-30T03:05:07Z",
+          "duration": 17,
           "captions": false
         }
       },
@@ -21727,12 +21747,55 @@
           "publishedAt": "2026-12-29T03:05:13Z",
           "duration": 23,
           "captions": false
+        },
+        "7pVVuLkDxVs": {
+          "title": "〈유니버스 인류 기록: 뒤얽힌 별들〉──케언 #명조 #명조워더링웨이브 #케언",
+          "publishedAt": "2026-12-30T03:05:19Z",
+          "duration": 17,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "HwhUOh8SZ4s",
+        "title": "Post-Lament Anthropocene: Stars Intertwined — Cairn",
+        "publishedAt": "2026-12-30T03:05:34Z",
+        "duration": 17,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "x4URF3of94g",
+          "title": "『後悲鳴人類記事：交錯する星群れ』——ケアン  #鳴潮 #ケアン",
+          "publishedAt": "2026-12-30T03:05:02Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "adZPxsM6GmM",
+          "title": "《寰宇人類注疏：群星交錯》",
+          "publishedAt": "2026-12-30T03:05:07Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "7pVVuLkDxVs",
+          "title": "〈유니버스 인류 기록: 뒤얽힌 별들〉──케언 #명조 #명조워더링웨이브 #케언",
+          "publishedAt": "2026-12-30T03:05:19Z",
+          "duration": 17,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "-KBD1yZxCCc",
@@ -48018,5 +48081,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T03:30:40.271Z"
+  "updatedAt": "2026-12-30T08:00:19.362Z"
 }

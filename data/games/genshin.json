@@ -19372,6 +19372,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "M0zSvKh2HHs": {
+        "title": "Genshin Impact Special EP - \"And the Snow Falls\" MV #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-30T04:00:38Z",
+        "duration": 195,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35635,6 +35643,12 @@
           "publishedAt": "2026-12-29T10:00:32Z",
           "duration": 113,
           "captions": true
+        },
+        "A1mr88NYhSg": {
+          "title": "【原神】スペシャルEP「雪降る刻」MV",
+          "publishedAt": "2026-12-30T04:00:19Z",
+          "duration": 195,
+          "captions": true
         }
       },
       "kr": {
@@ -50235,6 +50249,12 @@
           "publishedAt": "2026-12-29T10:00:34Z",
           "duration": 113,
           "captions": true
+        },
+        "SxHfR-ubt_A": {
+          "title": "원신 | 스페셜 EP - 「And the Snow Falls」 MV",
+          "publishedAt": "2026-12-30T04:00:13Z",
+          "duration": 195,
+          "captions": false
         }
       },
       "cn": {
@@ -53579,12 +53599,55 @@
           "publishedAt": "2026-12-29T10:00:31Z",
           "duration": 113,
           "captions": false
+        },
+        "kJ28yxKjHgQ": {
+          "title": "《原神》特别EP -「雪落」MV #原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-30T04:00:24Z",
+          "duration": 195,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "M0zSvKh2HHs",
+        "title": "Genshin Impact Special EP - \"And the Snow Falls\" MV #Anastasya #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-30T04:00:38Z",
+        "duration": 195,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "A1mr88NYhSg",
+          "title": "【原神】スペシャルEP「雪降る刻」MV",
+          "publishedAt": "2026-12-30T04:00:19Z",
+          "duration": 195,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "SxHfR-ubt_A",
+          "title": "원신 | 스페셜 EP - 「And the Snow Falls」 MV",
+          "publishedAt": "2026-12-30T04:00:13Z",
+          "duration": 195,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "kJ28yxKjHgQ",
+          "title": "《原神》特别EP -「雪落」MV #原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-30T04:00:24Z",
+          "duration": 195,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "t6748THl-80",
@@ -124454,5 +124517,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T10:30:31.304Z"
+  "updatedAt": "2026-12-30T08:00:32.538Z"
 }
