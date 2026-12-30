@@ -5572,6 +5572,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "xshQmHAMGWI": {
+        "title": "Lore Teaser - \"Old Capital Reconstruction Plan\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-30T12:34:58Z",
+        "duration": 329,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -9906,6 +9914,18 @@
           "title": "『ゼンレスゾーンゼロ』Ver.3.5「われらの時代に」予告番組",
           "publishedAt": "2026-12-30T11:29:17Z",
           "duration": 3201,
+          "captions": true
+        },
+        "f9OINzXWFXs": {
+          "title": "世界観紹介PV「旧都再建計画」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-30T12:34:59Z",
+          "duration": 329,
+          "captions": true
+        },
+        "MSToiwE10ro": {
+          "title": "Ver.3.5 PV「われらの時代に」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-30T12:25:00Z",
+          "duration": 396,
           "captions": true
         }
       },
@@ -14289,6 +14309,18 @@
           "publishedAt": "2026-12-30T11:29:11Z",
           "duration": 3142,
           "captions": true
+        },
+        "y7pSlvLGSKw": {
+          "title": "세계관 PV 「옛 도시 재건 계획」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-30T12:35:00Z",
+          "duration": 329,
+          "captions": true
+        },
+        "dKC22SMf1I4": {
+          "title": "3.5 버전 PV 「우리들의 시대에」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-30T12:25:01Z",
+          "duration": 396,
+          "captions": true
         }
       },
       "cn": {
@@ -18167,12 +18199,55 @@
           "publishedAt": "2026-12-30T11:29:09Z",
           "duration": 3124,
           "captions": true
+        },
+        "blozVXPHomA": {
+          "title": "《絕區零》世界觀PV｜舊都重建計畫",
+          "publishedAt": "2026-12-30T12:35:00Z",
+          "duration": 329,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "xshQmHAMGWI",
+        "title": "Lore Teaser - \"Old Capital Reconstruction Plan\" | Zenless Zone Zero",
+        "publishedAt": "2026-12-30T12:34:58Z",
+        "duration": 329,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "f9OINzXWFXs",
+          "title": "世界観紹介PV「旧都再建計画」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-30T12:34:59Z",
+          "duration": 329,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "y7pSlvLGSKw",
+          "title": "세계관 PV 「옛 도시 재건 계획」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-30T12:35:00Z",
+          "duration": 329,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "blozVXPHomA",
+          "title": "《絕區零》世界觀PV｜舊都重建計畫",
+          "publishedAt": "2026-12-30T12:35:00Z",
+          "duration": 329,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "M2vNqmd_R_Q",
@@ -18184,6 +18259,22 @@
         "maxres": true
       },
       "voices": {
+        "jp": {
+          "id": "MSToiwE10ro",
+          "title": "Ver.3.5 PV「われらの時代に」｜ゼンレスゾーンゼロ",
+          "publishedAt": "2026-12-30T12:25:00Z",
+          "duration": 396,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "dKC22SMf1I4",
+          "title": "3.5 버전 PV 「우리들의 시대에」 | 젠레스 존 제로",
+          "publishedAt": "2026-12-30T12:25:01Z",
+          "duration": 396,
+          "captions": true,
+          "offset": 0
+        },
         "cn": {
           "id": "P7eY9kf253o",
           "title": "《絕區零》3.5版本PV｜在我們的時代裡",
@@ -41692,5 +41783,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T12:30:25.533Z"
+  "updatedAt": "2026-12-30T13:00:22.677Z"
 }
