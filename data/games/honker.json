@@ -7180,6 +7180,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "TqfEYIQ5YA8": {
+        "title": "🌟A Holiday Party on the Express? Himeko Has an Idea",
+        "publishedAt": "2026-12-30T10:00:07Z",
+        "duration": 42,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12739,6 +12747,12 @@
           "publishedAt": "2026-12-29T10:00:09Z",
           "duration": 44,
           "captions": false
+        },
+        "B1_RIpQfvd8": {
+          "title": "🌟列車でホリデーパーティー？姫子にアイデアがあるみたい",
+          "publishedAt": "2026-12-30T10:00:07Z",
+          "duration": 48,
+          "captions": false
         }
       },
       "kr": {
@@ -18123,6 +18137,12 @@
           "publishedAt": "2026-12-29T10:00:16Z",
           "duration": 33,
           "captions": false
+        },
+        "mzPLWDII6OU": {
+          "title": "🌟 열차의 휴일 파티? 히메코에게 좋은 생각이 있다고 하네요.",
+          "publishedAt": "2026-12-30T10:00:38Z",
+          "duration": 41,
+          "captions": false
         }
       },
       "cn": {
@@ -23237,12 +23257,55 @@
           "publishedAt": "2026-12-29T10:00:00Z",
           "duration": 39,
           "captions": false
+        },
+        "cObpVWt9FOM": {
+          "title": "🌟列车的假日派对？姬子有想法",
+          "publishedAt": "2026-12-30T10:00:00Z",
+          "duration": 40,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "TqfEYIQ5YA8",
+        "title": "🌟A Holiday Party on the Express? Himeko Has an Idea",
+        "publishedAt": "2026-12-30T10:00:07Z",
+        "duration": 42,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "B1_RIpQfvd8",
+          "title": "🌟列車でホリデーパーティー？姫子にアイデアがあるみたい",
+          "publishedAt": "2026-12-30T10:00:07Z",
+          "duration": 48,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "mzPLWDII6OU",
+          "title": "🌟 열차의 휴일 파티? 히메코에게 좋은 생각이 있다고 하네요.",
+          "publishedAt": "2026-12-30T10:00:38Z",
+          "duration": 41,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "cObpVWt9FOM",
+          "title": "🌟列车的假日派对？姬子有想法",
+          "publishedAt": "2026-12-30T10:00:00Z",
+          "duration": 40,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "QzbuN5ClsKc",
@@ -53687,5 +53750,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T10:30:23.044Z"
+  "updatedAt": "2026-12-30T10:30:17.318Z"
 }

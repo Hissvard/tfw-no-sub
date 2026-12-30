@@ -19380,6 +19380,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "2uFVucF3gGI": {
+        "title": "Cutscene Animation: \"To a Dawn Unstained\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-30T10:00:20Z",
+        "duration": 199,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35649,6 +35657,12 @@
           "publishedAt": "2026-12-30T04:00:19Z",
           "duration": 195,
           "captions": true
+        },
+        "m2HcJZ9Y9ck": {
+          "title": "【原神】ストーリームービー「無垢なる夜明けに捧ぐ」",
+          "publishedAt": "2026-12-30T10:00:31Z",
+          "duration": 199,
+          "captions": true
         }
       },
       "kr": {
@@ -50255,6 +50269,12 @@
           "publishedAt": "2026-12-30T04:00:13Z",
           "duration": 195,
           "captions": false
+        },
+        "tBziP3SZLW4": {
+          "title": "원신 | 애니메이션 컷신-「무구한 여명을 향해」",
+          "publishedAt": "2026-12-30T10:00:14Z",
+          "duration": 199,
+          "captions": true
         }
       },
       "cn": {
@@ -53605,12 +53625,55 @@
           "publishedAt": "2026-12-30T04:00:24Z",
           "duration": 195,
           "captions": false
+        },
+        "9lXdtH7xQLU": {
+          "title": "《原神》过场动画-「致无垢的黎明」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-30T10:00:29Z",
+          "duration": 199,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "2uFVucF3gGI",
+        "title": "Cutscene Animation: \"To a Dawn Unstained\" | Genshin Impact #Anastasya #TeyvatVSPhanes",
+        "publishedAt": "2026-12-30T10:00:20Z",
+        "duration": 199,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "m2HcJZ9Y9ck",
+          "title": "【原神】ストーリームービー「無垢なる夜明けに捧ぐ」",
+          "publishedAt": "2026-12-30T10:00:31Z",
+          "duration": 199,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "tBziP3SZLW4",
+          "title": "원신 | 애니메이션 컷신-「무구한 여명을 향해」",
+          "publishedAt": "2026-12-30T10:00:14Z",
+          "duration": 199,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "9lXdtH7xQLU",
+          "title": "《原神》过场动画-「致无垢的黎明」#原神 #安娜丝塔夏 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-30T10:00:29Z",
+          "duration": 199,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "M0zSvKh2HHs",
@@ -124517,5 +124580,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T08:00:32.538Z"
+  "updatedAt": "2026-12-30T10:30:22.595Z"
 }
