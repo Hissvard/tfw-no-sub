@@ -6541,6 +6541,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "sKXrNzSaNhc": {
+        "title": "Arknights EP - Play Time",
+        "publishedAt": "2026-12-31T08:00:33Z",
+        "duration": 204,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -18060,12 +18068,47 @@
           "publishedAt": "2026-12-28T07:04:42Z",
           "duration": 188,
           "captions": false
+        },
+        "d9YSwdSJKwI": {
+          "title": "명일방주 EP - Play Time",
+          "publishedAt": "2026-12-31T08:02:48Z",
+          "duration": 204,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "sKXrNzSaNhc",
+        "title": "Arknights EP - Play Time",
+        "publishedAt": "2026-12-31T08:00:33Z",
+        "duration": 204,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "shUwRBG85RM",
+          "title": "「Play Time」Megan Colton",
+          "publishedAt": "2026-12-31T08:00:06Z",
+          "duration": 204,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "d9YSwdSJKwI",
+          "title": "명일방주 EP - Play Time",
+          "publishedAt": "2026-12-31T08:02:48Z",
+          "duration": 204,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ccWuso0MoVo",
@@ -38512,5 +38555,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T08:00:26.592Z"
+  "updatedAt": "2026-12-31T08:30:32.595Z"
 }
