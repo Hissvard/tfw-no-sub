@@ -19396,6 +19396,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "6wyYT35ZfhQ": {
+        "title": "Story Teaser: What Cannot Be Remembered | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-31T10:10:37Z",
+        "duration": 130,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "BWz6cOuJ-so": {
+        "title": "Story Teaser: ...Be Remembered | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-31T10:00:27Z",
+        "duration": 118,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35689,6 +35705,18 @@
           "publishedAt": "2026-12-31T03:00:31Z",
           "duration": 15,
           "captions": false
+        },
+        "89LAZmOJ1Ek": {
+          "title": "【原神】ストーリームービー「叶わぬ追憶」",
+          "publishedAt": "2026-12-31T10:10:20Z",
+          "duration": 130,
+          "captions": true
+        },
+        "mfh4CpPa7zM": {
+          "title": "【原神】ストーリームービー「…追憶」",
+          "publishedAt": "2026-12-31T10:00:00Z",
+          "duration": 118,
+          "captions": true
         }
       },
       "kr": {
@@ -50313,6 +50341,18 @@
           "publishedAt": "2026-12-31T03:00:30Z",
           "duration": 15,
           "captions": false
+        },
+        "bPm_IqXJMUI": {
+          "title": "원신 | 스토리 PV-「떠올릴 수 없는 추억」",
+          "publishedAt": "2026-12-31T10:10:31Z",
+          "duration": 130,
+          "captions": true
+        },
+        "eT0hYYOPbok": {
+          "title": "원신 | 스토리 PV-「…추억」",
+          "publishedAt": "2026-12-31T10:00:39Z",
+          "duration": 118,
+          "captions": true
         }
       },
       "cn": {
@@ -53669,12 +53709,98 @@
           "publishedAt": "2026-12-30T10:00:29Z",
           "duration": 199,
           "captions": false
+        },
+        "bVfOHDRfFjA": {
+          "title": "《原神》剧情PV-「不可追忆」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-31T10:10:28Z",
+          "duration": 130,
+          "captions": false
+        },
+        "UOKIHiwic5E": {
+          "title": "《原神》剧情PV-「…追忆」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-31T10:00:05Z",
+          "duration": 118,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "6wyYT35ZfhQ",
+        "title": "Story Teaser: What Cannot Be Remembered | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-31T10:10:37Z",
+        "duration": 130,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "89LAZmOJ1Ek",
+          "title": "【原神】ストーリームービー「叶わぬ追憶」",
+          "publishedAt": "2026-12-31T10:10:20Z",
+          "duration": 130,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "bPm_IqXJMUI",
+          "title": "원신 | 스토리 PV-「떠올릴 수 없는 추억」",
+          "publishedAt": "2026-12-31T10:10:31Z",
+          "duration": 130,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "bVfOHDRfFjA",
+          "title": "《原神》剧情PV-「不可追忆」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-31T10:10:28Z",
+          "duration": 130,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "BWz6cOuJ-so",
+        "title": "Story Teaser: ...Be Remembered | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2026-12-31T10:00:27Z",
+        "duration": 118,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "mfh4CpPa7zM",
+          "title": "【原神】ストーリームービー「…追憶」",
+          "publishedAt": "2026-12-31T10:00:00Z",
+          "duration": 118,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "eT0hYYOPbok",
+          "title": "원신 | 스토리 PV-「…추억」",
+          "publishedAt": "2026-12-31T10:00:39Z",
+          "duration": 118,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "UOKIHiwic5E",
+          "title": "《原神》剧情PV-「…追忆」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2026-12-31T10:00:05Z",
+          "duration": 118,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "XVR9lCVJ1d8",
@@ -124647,5 +124773,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T08:00:24.386Z"
+  "updatedAt": "2026-12-31T10:30:27.497Z"
 }

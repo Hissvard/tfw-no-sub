@@ -7580,6 +7580,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "jJqAeU1cArY": {
+        "title": "New Fully Voiced Story Event FAIRY TALE'S END Is Ongoing | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-31T10:00:08Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -13690,6 +13698,12 @@
           "title": "ニケモーション紹介 - ドロシー：ゴッデス(Dorothy: Goddess)  | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-30T08:01:45Z",
           "duration": 55,
+          "captions": false
+        },
+        "l08lxmDhVwA": {
+          "title": "バージョンストーリーイベント「FAIRY TALE'S END」開催中！ │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-31T10:00:19Z",
+          "duration": 11,
           "captions": false
         }
       },
@@ -20491,6 +20505,12 @@
           "publishedAt": "2026-12-30T08:00:26Z",
           "duration": 55,
           "captions": false
+        },
+        "1xwd9UPD1DE": {
+          "title": "신규 풀 보이스 스토리 이벤트 : FAIRY TALE'S END | 승리의 여신: 니케",
+          "publishedAt": "2026-12-31T10:00:25Z",
+          "duration": 11,
+          "captions": false
         }
       },
       "cn": {
@@ -25635,12 +25655,55 @@
           "publishedAt": "2026-12-30T08:05:19Z",
           "duration": 55,
           "captions": false
+        },
+        "g5AN9gE2DaY": {
+          "title": "【全新全語音劇情活動：FAIRY TALE'S END進行中】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-31T10:05:05Z",
+          "duration": 11,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "jJqAeU1cArY",
+        "title": "New Fully Voiced Story Event FAIRY TALE'S END Is Ongoing | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-31T10:00:08Z",
+        "duration": 11,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "l08lxmDhVwA",
+          "title": "バージョンストーリーイベント「FAIRY TALE'S END」開催中！ │ 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-31T10:00:19Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "1xwd9UPD1DE",
+          "title": "신규 풀 보이스 스토리 이벤트 : FAIRY TALE'S END | 승리의 여신: 니케",
+          "publishedAt": "2026-12-31T10:00:25Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "g5AN9gE2DaY",
+          "title": "【全新全語音劇情活動：FAIRY TALE'S END進行中】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-31T10:05:05Z",
+          "duration": 11,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ujtIRUo22UQ",
@@ -56050,5 +56113,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T08:30:32.041Z"
+  "updatedAt": "2026-12-31T10:30:31.051Z"
 }

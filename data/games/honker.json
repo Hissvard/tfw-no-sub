@@ -7188,6 +7188,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "5ENpHGBCSP0": {
+        "title": "🌟 Aeon, Aeon! Please Hear My Wish~",
+        "publishedAt": "2026-12-31T10:00:37Z",
+        "duration": 45,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -12753,6 +12761,12 @@
           "publishedAt": "2026-12-30T10:00:07Z",
           "duration": 48,
           "captions": false
+        },
+        "p_bKptuCrek": {
+          "title": "🌟星神様、星神様、願いを聞いてくれますか？",
+          "publishedAt": "2026-12-31T10:00:24Z",
+          "duration": 40,
+          "captions": false
         }
       },
       "kr": {
@@ -18143,6 +18157,12 @@
           "publishedAt": "2026-12-30T10:00:38Z",
           "duration": 41,
           "captions": false
+        },
+        "Q69kSnIyW0Q": {
+          "title": "🌟 에이언즈님, 에이언즈님, 제 소원을 들어주세요~",
+          "publishedAt": "2026-12-31T10:00:06Z",
+          "duration": 40,
+          "captions": false
         }
       },
       "cn": {
@@ -23263,12 +23283,55 @@
           "publishedAt": "2026-12-30T10:00:00Z",
           "duration": 40,
           "captions": false
+        },
+        "H5VBWmsiwLk": {
+          "title": "🌟星神星神，请听我的愿望~",
+          "publishedAt": "2026-12-31T10:00:39Z",
+          "duration": 45,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "5ENpHGBCSP0",
+        "title": "🌟 Aeon, Aeon! Please Hear My Wish~",
+        "publishedAt": "2026-12-31T10:00:37Z",
+        "duration": 45,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "p_bKptuCrek",
+          "title": "🌟星神様、星神様、願いを聞いてくれますか？",
+          "publishedAt": "2026-12-31T10:00:24Z",
+          "duration": 40,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Q69kSnIyW0Q",
+          "title": "🌟 에이언즈님, 에이언즈님, 제 소원을 들어주세요~",
+          "publishedAt": "2026-12-31T10:00:06Z",
+          "duration": 40,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "H5VBWmsiwLk",
+          "title": "🌟星神星神，请听我的愿望~",
+          "publishedAt": "2026-12-31T10:00:39Z",
+          "duration": 45,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "TqfEYIQ5YA8",
@@ -53750,5 +53813,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T10:30:17.318Z"
+  "updatedAt": "2026-12-31T10:30:20.959Z"
 }
