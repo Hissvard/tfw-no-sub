@@ -5604,6 +5604,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "6f3S2Lsw3xc": {
+        "title": "Ridu Studio Behind-the-Scenes",
+        "publishedAt": "2026-12-31T04:30:39Z",
+        "duration": 42,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -9956,6 +9964,12 @@
           "title": "『ゼンレスゾーンゼロ』声優さんからの新年お祝いメッセージ - 邪兎屋編",
           "publishedAt": "2026-12-31T02:00:04Z",
           "duration": 252,
+          "captions": false
+        },
+        "cQ0NKTb6E2Y": {
+          "title": "エリー撮影メイキング",
+          "publishedAt": "2026-12-31T04:30:19Z",
+          "duration": 42,
           "captions": false
         }
       },
@@ -14357,6 +14371,12 @@
           "publishedAt": "2026-12-31T02:00:22Z",
           "duration": 238,
           "captions": false
+        },
+        "sx3CDOk2p7c": {
+          "title": "리두 촬영장 비하인드",
+          "publishedAt": "2026-12-31T04:30:35Z",
+          "duration": 42,
+          "captions": false
         }
       },
       "cn": {
@@ -18241,12 +18261,55 @@
           "publishedAt": "2026-12-30T12:35:00Z",
           "duration": 329,
           "captions": true
+        },
+        "ypBf7QIw9xQ": {
+          "title": "麗都片場拍攝花絮",
+          "publishedAt": "2026-12-31T04:30:10Z",
+          "duration": 42,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "6f3S2Lsw3xc",
+        "title": "Ridu Studio Behind-the-Scenes",
+        "publishedAt": "2026-12-31T04:30:39Z",
+        "duration": 42,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "cQ0NKTb6E2Y",
+          "title": "エリー撮影メイキング",
+          "publishedAt": "2026-12-31T04:30:19Z",
+          "duration": 42,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "sx3CDOk2p7c",
+          "title": "리두 촬영장 비하인드",
+          "publishedAt": "2026-12-31T04:30:35Z",
+          "duration": 42,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "ypBf7QIw9xQ",
+          "title": "麗都片場拍攝花絮",
+          "publishedAt": "2026-12-31T04:30:10Z",
+          "duration": 42,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "U7wQSxyWg4k",
@@ -41848,5 +41911,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T02:30:40.831Z"
+  "updatedAt": "2026-12-31T08:00:19.542Z"
 }

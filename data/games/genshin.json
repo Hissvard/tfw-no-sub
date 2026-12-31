@@ -19388,6 +19388,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "XVR9lCVJ1d8": {
+        "title": "\"The moon's blessing is yours, whenever you might find yourself in need.\" | Genshin Impact",
+        "publishedAt": "2026-12-31T03:00:08Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -35675,6 +35683,12 @@
           "publishedAt": "2026-12-30T10:30:08Z",
           "duration": 7813,
           "captions": false
+        },
+        "wh_xbp0tMFs": {
+          "title": "【原神】「もしキミが望むのなら、月の祝福を授けてあげる。」 #原神カレンダー #原神",
+          "publishedAt": "2026-12-31T03:00:31Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -50287,6 +50301,18 @@
           "publishedAt": "2026-12-30T10:00:14Z",
           "duration": 199,
           "captions": true
+        },
+        "TV8AL_O0qzM": {
+          "title": "원신｜「스네즈나야 특별 배급소」 여행자와 함께한 따뜻한 순간",
+          "publishedAt": "2026-12-31T06:00:32Z",
+          "duration": 80,
+          "captions": false
+        },
+        "WIPCV9pdCzA": {
+          "title": "원신 | 「원한다면, 달의 축복을 내려줄게」 #원신달력 #원신",
+          "publishedAt": "2026-12-31T03:00:30Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "cn": {
@@ -53649,6 +53675,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "XVR9lCVJ1d8",
+        "title": "\"The moon's blessing is yours, whenever you might find yourself in need.\" | Genshin Impact",
+        "publishedAt": "2026-12-31T03:00:08Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "wh_xbp0tMFs",
+          "title": "【原神】「もしキミが望むのなら、月の祝福を授けてあげる。」 #原神カレンダー #原神",
+          "publishedAt": "2026-12-31T03:00:31Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "WIPCV9pdCzA",
+          "title": "원신 | 「원한다면, 달의 축복을 내려줄게」 #원신달력 #원신",
+          "publishedAt": "2026-12-31T03:00:30Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "2uFVucF3gGI",
@@ -124592,5 +124647,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T13:00:28.141Z"
+  "updatedAt": "2026-12-31T08:00:24.386Z"
 }

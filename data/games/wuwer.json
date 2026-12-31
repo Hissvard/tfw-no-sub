@@ -6428,6 +6428,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "SdR5iTVlq0U": {
+        "title": "Resonator Preview | Cairn",
+        "publishedAt": "2026-12-31T04:05:31Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "3VQvmA2Il4A": {
+        "title": "Resonator Preview | Amethyst",
+        "publishedAt": "2026-12-31T03:05:10Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -11735,6 +11751,18 @@
           "publishedAt": "2026-12-30T03:05:02Z",
           "duration": 17,
           "captions": false
+        },
+        "LP78U65E3u4": {
+          "title": "共鳴者アーカイブプレビュー｜ケアン  #鳴潮 #ケアン",
+          "publishedAt": "2026-12-31T04:05:02Z",
+          "duration": 13,
+          "captions": false
+        },
+        "kAM4pFUHnUY": {
+          "title": "共鳴者アーカイブプレビュー｜アメシスト  #鳴潮 #アメシスト",
+          "publishedAt": "2026-12-31T03:05:27Z",
+          "duration": 12,
+          "captions": false
         }
       },
       "cn": {
@@ -16590,6 +16618,18 @@
           "title": "《寰宇人類注疏：群星交錯》",
           "publishedAt": "2026-12-30T03:05:07Z",
           "duration": 17,
+          "captions": false
+        },
+        "zvrvg6KWg6A": {
+          "title": "共鳴者檔案前瞻 | 砂",
+          "publishedAt": "2026-12-31T04:05:28Z",
+          "duration": 13,
+          "captions": false
+        },
+        "5LirmLRGhjU": {
+          "title": "共鳴者檔案前瞻 | 哀莫西什",
+          "publishedAt": "2026-12-31T03:05:27Z",
+          "duration": 12,
           "captions": false
         }
       },
@@ -21753,12 +21793,98 @@
           "publishedAt": "2026-12-30T03:05:19Z",
           "duration": 17,
           "captions": false
+        },
+        "nWcl42R9Ybw": {
+          "title": "공명자 아카이브 미리보기 | 케언 #명조 #명조워더링웨이브 #케언",
+          "publishedAt": "2026-12-31T04:05:14Z",
+          "duration": 13,
+          "captions": false
+        },
+        "boqwizMWh4c": {
+          "title": "공명자 아카이브 미리보기 | 에머시스트 #명조 #명조워더링웨이브 #에머시스트",
+          "publishedAt": "2026-12-31T03:05:29Z",
+          "duration": 12,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "SdR5iTVlq0U",
+        "title": "Resonator Preview | Cairn",
+        "publishedAt": "2026-12-31T04:05:31Z",
+        "duration": 13,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "LP78U65E3u4",
+          "title": "共鳴者アーカイブプレビュー｜ケアン  #鳴潮 #ケアン",
+          "publishedAt": "2026-12-31T04:05:02Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "zvrvg6KWg6A",
+          "title": "共鳴者檔案前瞻 | 砂",
+          "publishedAt": "2026-12-31T04:05:28Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "nWcl42R9Ybw",
+          "title": "공명자 아카이브 미리보기 | 케언 #명조 #명조워더링웨이브 #케언",
+          "publishedAt": "2026-12-31T04:05:14Z",
+          "duration": 13,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "3VQvmA2Il4A",
+        "title": "Resonator Preview | Amethyst",
+        "publishedAt": "2026-12-31T03:05:10Z",
+        "duration": 12,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "kAM4pFUHnUY",
+          "title": "共鳴者アーカイブプレビュー｜アメシスト  #鳴潮 #アメシスト",
+          "publishedAt": "2026-12-31T03:05:27Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "5LirmLRGhjU",
+          "title": "共鳴者檔案前瞻 | 哀莫西什",
+          "publishedAt": "2026-12-31T03:05:27Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "boqwizMWh4c",
+          "title": "공명자 아카이브 미리보기 | 에머시스트 #명조 #명조워더링웨이브 #에머시스트",
+          "publishedAt": "2026-12-31T03:05:29Z",
+          "duration": 12,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "HwhUOh8SZ4s",
@@ -48081,5 +48207,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T08:00:19.362Z"
+  "updatedAt": "2026-12-31T08:00:16.241Z"
 }
