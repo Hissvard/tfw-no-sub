@@ -7588,6 +7588,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "ugJtt3wqzHE": {
+        "title": "FAIRY TALE'S END Story Event OST - To a New Day (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-31T15:00:24Z",
+        "duration": 249,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -13704,6 +13712,12 @@
           "title": "バージョンストーリーイベント「FAIRY TALE'S END」開催中！ │ 勝利の女神：NIKKE",
           "publishedAt": "2026-12-31T10:00:19Z",
           "duration": 11,
+          "captions": false
+        },
+        "2kF97yslXCU": {
+          "title": "ストーリーイベントOST  - To a New Day | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-31T15:00:33Z",
+          "duration": 249,
           "captions": false
         }
       },
@@ -20511,6 +20525,12 @@
           "publishedAt": "2026-12-31T10:00:25Z",
           "duration": 11,
           "captions": false
+        },
+        "pX5nWFQcxK8": {
+          "title": "FAIRY TALE'S END 신규 스토리 이벤트 OST - To a New Day | 승리의 여신: 니케",
+          "publishedAt": "2026-12-31T15:00:09Z",
+          "duration": 249,
+          "captions": false
         }
       },
       "cn": {
@@ -25661,12 +25681,55 @@
           "publishedAt": "2026-12-31T10:05:05Z",
           "duration": 11,
           "captions": false
+        },
+        "7bbusPHBPhI": {
+          "title": "【FAIRY TALE'S END劇情活動 OST “To a New Day” - full ver.】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-31T15:05:24Z",
+          "duration": 249,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "ugJtt3wqzHE",
+        "title": "FAIRY TALE'S END Story Event OST - To a New Day (Full Ver.) | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2026-12-31T15:00:24Z",
+        "duration": 249,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "2kF97yslXCU",
+          "title": "ストーリーイベントOST  - To a New Day | 勝利の女神：NIKKE",
+          "publishedAt": "2026-12-31T15:00:33Z",
+          "duration": 249,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "pX5nWFQcxK8",
+          "title": "FAIRY TALE'S END 신규 스토리 이벤트 OST - To a New Day | 승리의 여신: 니케",
+          "publishedAt": "2026-12-31T15:00:09Z",
+          "duration": 249,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "7bbusPHBPhI",
+          "title": "【FAIRY TALE'S END劇情活動 OST “To a New Day” - full ver.】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2026-12-31T15:05:24Z",
+          "duration": 249,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "jJqAeU1cArY",
@@ -56113,5 +56176,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T10:30:31.051Z"
+  "updatedAt": "2026-12-31T15:30:41.261Z"
 }
