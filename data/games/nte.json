@@ -2941,6 +2941,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "7iZ7COdENSw": {
+        "title": "Slices of Life | Ellie",
+        "publishedAt": "2026-12-31T02:00:27Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -5326,6 +5334,12 @@
           "publishedAt": "2026-12-28T12:15:02Z",
           "duration": 14,
           "captions": false
+        },
+        "dHVaiplurQQ": {
+          "title": "【NTE】瞬刻フィルム丨エリ",
+          "publishedAt": "2026-12-31T02:00:22Z",
+          "duration": 15,
+          "captions": false
         }
       },
       "kr": {
@@ -7446,12 +7460,47 @@
           "publishedAt": "2026-12-27T03:00:00Z",
           "duration": 11,
           "captions": false
+        },
+        "4vX2Eo1_GDU": {
+          "title": "추억의 파편 | 앨리",
+          "publishedAt": "2026-12-31T02:00:30Z",
+          "duration": 15,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "7iZ7COdENSw",
+        "title": "Slices of Life | Ellie",
+        "publishedAt": "2026-12-31T02:00:27Z",
+        "duration": 15,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "dHVaiplurQQ",
+          "title": "【NTE】瞬刻フィルム丨エリ",
+          "publishedAt": "2026-12-31T02:00:22Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "4vX2Eo1_GDU",
+          "title": "추억의 파편 | 앨리",
+          "publishedAt": "2026-12-31T02:00:30Z",
+          "duration": 15,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "MQAKI8T9BPM",
@@ -17446,5 +17495,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T12:30:17.200Z"
+  "updatedAt": "2026-12-31T02:30:37.833Z"
 }
