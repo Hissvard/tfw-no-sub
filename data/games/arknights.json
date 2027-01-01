@@ -18088,6 +18088,12 @@
           "publishedAt": "2026-12-31T08:02:48Z",
           "duration": 204,
           "captions": true
+        },
+        "n26iCLkoJLM": {
+          "title": "명일방주 EP - What an Electromagnetic Night",
+          "publishedAt": "2027-01-01T08:23:17Z",
+          "duration": 197,
+          "captions": true
         }
       }
     }
@@ -18111,6 +18117,14 @@
           "publishedAt": "2027-01-01T07:58:23Z",
           "duration": 197,
           "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "n26iCLkoJLM",
+          "title": "명일방주 EP - What an Electromagnetic Night",
+          "publishedAt": "2027-01-01T08:23:17Z",
+          "duration": 197,
+          "captions": true,
           "offset": 0
         }
       }
@@ -38590,5 +38604,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T08:30:46.440Z"
+  "updatedAt": "2027-01-01T09:00:23.080Z"
 }
