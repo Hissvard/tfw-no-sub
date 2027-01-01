@@ -19428,6 +19428,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "UfqaEs4_6T0": {
+        "title": "Cutscene Animation: \"Born of Love\" | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2027-01-01T10:00:24Z",
+        "duration": 215,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35739,6 +35747,12 @@
           "publishedAt": "2027-01-01T04:00:30Z",
           "duration": 180,
           "captions": true
+        },
+        "hFKaGZFfExo": {
+          "title": "【原神】ストーリームービー「愛より生まれしもの」",
+          "publishedAt": "2027-01-01T10:00:13Z",
+          "duration": 215,
+          "captions": true
         }
       },
       "kr": {
@@ -50393,6 +50407,12 @@
           "publishedAt": "2027-01-01T04:00:10Z",
           "duration": 17,
           "captions": false
+        },
+        "Lkl7vGgObyw": {
+          "title": "원신 | 애니메이션 컷신-「사랑에서 태어난 존재」",
+          "publishedAt": "2027-01-01T10:00:06Z",
+          "duration": 215,
+          "captions": true
         }
       },
       "cn": {
@@ -53767,12 +53787,55 @@
           "publishedAt": "2027-01-01T04:00:01Z",
           "duration": 180,
           "captions": false
+        },
+        "0XqRsKwIpIs": {
+          "title": "《原神》过场动画-「因爱而生」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-01T10:00:28Z",
+          "duration": 215,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "UfqaEs4_6T0",
+        "title": "Cutscene Animation: \"Born of Love\" | Genshin Impact #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2027-01-01T10:00:24Z",
+        "duration": 215,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "hFKaGZFfExo",
+          "title": "【原神】ストーリームービー「愛より生まれしもの」",
+          "publishedAt": "2027-01-01T10:00:13Z",
+          "duration": 215,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "Lkl7vGgObyw",
+          "title": "원신 | 애니메이션 컷신-「사랑에서 태어난 존재」",
+          "publishedAt": "2027-01-01T10:00:06Z",
+          "duration": 215,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "0XqRsKwIpIs",
+          "title": "《原神》过场动画-「因爱而生」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-01T10:00:28Z",
+          "duration": 215,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "chV19iftsNY",
@@ -124877,5 +124940,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T08:00:24.294Z"
+  "updatedAt": "2027-01-01T10:30:18.722Z"
 }
