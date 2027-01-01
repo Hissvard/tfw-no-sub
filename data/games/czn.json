@@ -2141,6 +2141,14 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "_5vU2gnpsC0": {
+        "title": "[Chaos Zero Nightmare] Happy New Year 2027! | A Thank-You from the Developers",
+        "publishedAt": "2027-01-01T03:00:18Z",
+        "duration": 4431,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -5548,12 +5556,47 @@
           "publishedAt": "2026-12-23T04:00:16Z",
           "duration": 35,
           "captions": false
+        },
+        "vvegpnEM8Ms": {
+          "title": "[카오스 제로 나이트메어] 2027년 새해 복 많이 받으세요! | 개발진의 감사 인사",
+          "publishedAt": "2027-01-01T03:00:13Z",
+          "duration": 4431,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "_5vU2gnpsC0",
+        "title": "[Chaos Zero Nightmare] Happy New Year 2027! | A Thank-You from the Developers",
+        "publishedAt": "2027-01-01T03:00:18Z",
+        "duration": 4431,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "bQaIVj5AOt8",
+          "title": "【カオスゼロナイトメア】2027年、明けましておめでとうございます！ | 開発陣からの感謝のご挨拶",
+          "publishedAt": "2027-01-01T03:00:06Z",
+          "duration": 4431,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "vvegpnEM8Ms",
+          "title": "[카오스 제로 나이트메어] 2027년 새해 복 많이 받으세요! | 개발진의 감사 인사",
+          "publishedAt": "2027-01-01T03:00:13Z",
+          "duration": 4431,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "gOdWNQDH0JI",
@@ -12560,5 +12603,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T03:00:16.730Z"
+  "updatedAt": "2027-01-01T08:00:24.856Z"
 }

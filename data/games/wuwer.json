@@ -6444,6 +6444,22 @@
         "captions": false,
         "short": true,
         "maxres": true
+      },
+      "W620bRo9-3k": {
+        "title": "Wuthering Waves Story Cinematics | Now or Never",
+        "publishedAt": "2027-01-01T05:00:24Z",
+        "duration": 402,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "YTeo4fZQgSw": {
+        "title": "Wuthering Waves Story Cinematics | Old Dreams in a Haze",
+        "publishedAt": "2027-01-01T04:00:37Z",
+        "duration": 115,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11763,6 +11779,18 @@
           "publishedAt": "2026-12-31T03:05:27Z",
           "duration": 12,
           "captions": false
+        },
+        "jMu-3SHJPdQ": {
+          "title": "『鳴潮』カットシーン｜Now or Never",
+          "publishedAt": "2027-01-01T05:00:23Z",
+          "duration": 403,
+          "captions": false
+        },
+        "15kmRZaNRis": {
+          "title": "『鳴潮』カットシーン｜ピンボケした古き夢",
+          "publishedAt": "2027-01-01T04:00:33Z",
+          "duration": 116,
+          "captions": false
         }
       },
       "cn": {
@@ -16630,6 +16658,18 @@
           "title": "共鳴者檔案前瞻 | 哀莫西什",
           "publishedAt": "2026-12-31T03:05:27Z",
           "duration": 12,
+          "captions": false
+        },
+        "VkotkyvAHTo": {
+          "title": "《鳴潮》過場動畫 | 此刻或永不",
+          "publishedAt": "2027-01-01T05:00:02Z",
+          "duration": 402,
+          "captions": false
+        },
+        "sTZVGSuz0eA": {
+          "title": "《鳴潮》劇情動畫 | 失焦的舊夢",
+          "publishedAt": "2027-01-01T04:00:30Z",
+          "duration": 116,
           "captions": false
         }
       },
@@ -21805,12 +21845,98 @@
           "publishedAt": "2026-12-31T03:05:29Z",
           "duration": 12,
           "captions": false
+        },
+        "m2D3Uwo_aE8": {
+          "title": "『명조:워더링 웨이브』 스토리 컷신 | Now or Never",
+          "publishedAt": "2027-01-01T05:00:00Z",
+          "duration": 402,
+          "captions": false
+        },
+        "gx9W46AUf8M": {
+          "title": "『명조:워더링 웨이브』스토리 애니메이션 | 초점 잃은 오래된 꿈",
+          "publishedAt": "2027-01-01T04:00:14Z",
+          "duration": 115,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "W620bRo9-3k",
+        "title": "Wuthering Waves Story Cinematics | Now or Never",
+        "publishedAt": "2027-01-01T05:00:24Z",
+        "duration": 402,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "jMu-3SHJPdQ",
+          "title": "『鳴潮』カットシーン｜Now or Never",
+          "publishedAt": "2027-01-01T05:00:23Z",
+          "duration": 403,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "VkotkyvAHTo",
+          "title": "《鳴潮》過場動畫 | 此刻或永不",
+          "publishedAt": "2027-01-01T05:00:02Z",
+          "duration": 402,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "m2D3Uwo_aE8",
+          "title": "『명조:워더링 웨이브』 스토리 컷신 | Now or Never",
+          "publishedAt": "2027-01-01T05:00:00Z",
+          "duration": 402,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "YTeo4fZQgSw",
+        "title": "Wuthering Waves Story Cinematics | Old Dreams in a Haze",
+        "publishedAt": "2027-01-01T04:00:37Z",
+        "duration": 115,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "15kmRZaNRis",
+          "title": "『鳴潮』カットシーン｜ピンボケした古き夢",
+          "publishedAt": "2027-01-01T04:00:33Z",
+          "duration": 116,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "sTZVGSuz0eA",
+          "title": "《鳴潮》劇情動畫 | 失焦的舊夢",
+          "publishedAt": "2027-01-01T04:00:30Z",
+          "duration": 116,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "gx9W46AUf8M",
+          "title": "『명조:워더링 웨이브』스토리 애니메이션 | 초점 잃은 오래된 꿈",
+          "publishedAt": "2027-01-01T04:00:14Z",
+          "duration": 115,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "SdR5iTVlq0U",
@@ -48207,5 +48333,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T08:00:16.241Z"
+  "updatedAt": "2027-01-01T08:00:14.377Z"
 }

@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 735,
-      "latest": "2026-12-31T04:05:31Z",
-      "cover": "MrjnNo8Kexs"
+      "pairCount": 737,
+      "latest": "2027-01-01T05:00:24Z",
+      "cover": "W620bRo9-3k"
     },
     {
       "slug": "nte",
@@ -55,9 +55,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2321,
-      "latest": "2026-12-31T10:10:37Z",
-      "cover": "6wyYT35ZfhQ"
+      "pairCount": 2323,
+      "latest": "2027-01-01T04:00:22Z",
+      "cover": "4igAR_NdCkI"
     },
     {
       "slug": "czn",
@@ -66,9 +66,9 @@
         "jp",
         "kr"
       ],
-      "pairCount": 249,
-      "latest": "2026-12-23T04:00:37Z",
-      "cover": "aS_BqIFbXfg"
+      "pairCount": 250,
+      "latest": "2027-01-01T03:00:18Z",
+      "cover": "_5vU2gnpsC0"
     },
     {
       "slug": "nikke",
@@ -78,9 +78,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 890,
-      "latest": "2026-12-31T15:00:24Z",
-      "cover": "ugJtt3wqzHE"
+      "pairCount": 891,
+      "latest": "2027-01-01T05:03:49Z",
+      "cover": "DkTw2KgM-ww"
     },
     {
       "slug": "arknights",
@@ -114,5 +114,5 @@
       "cover": "RQ8gPbNV74k"
     }
   ],
-  "updatedAt": "2027-01-01T02:30:17.283Z"
+  "updatedAt": "2027-01-01T08:00:28.052Z"
 }

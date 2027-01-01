@@ -7596,6 +7596,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "DkTw2KgM-ww": {
+        "title": "Producer's New Year Greetings 2027 | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2027-01-01T05:03:49Z",
+        "duration": 508,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -13718,6 +13726,12 @@
           "title": "ストーリーイベントOST  - To a New Day | 勝利の女神：NIKKE",
           "publishedAt": "2026-12-31T15:00:33Z",
           "duration": 249,
+          "captions": false
+        },
+        "oohiVBWzb6U": {
+          "title": "『勝利の女神：NIKKE』開発陣より・謹賀新年ご挨拶 2027 | 勝利の女神：NIKKE",
+          "publishedAt": "2027-01-01T05:01:49Z",
+          "duration": 508,
           "captions": false
         }
       },
@@ -20531,6 +20545,12 @@
           "publishedAt": "2026-12-31T15:00:09Z",
           "duration": 249,
           "captions": false
+        },
+        "IS-sJjhcOpQ": {
+          "title": "2027 디렉터 새해 인사 | 승리의 여신: 니케",
+          "publishedAt": "2027-01-01T05:00:38Z",
+          "duration": 508,
+          "captions": false
         }
       },
       "cn": {
@@ -25693,6 +25713,35 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "DkTw2KgM-ww",
+        "title": "Producer's New Year Greetings 2027 | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2027-01-01T05:03:49Z",
+        "duration": 508,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "oohiVBWzb6U",
+          "title": "『勝利の女神：NIKKE』開発陣より・謹賀新年ご挨拶 2027 | 勝利の女神：NIKKE",
+          "publishedAt": "2027-01-01T05:01:49Z",
+          "duration": 508,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "IS-sJjhcOpQ",
+          "title": "2027 디렉터 새해 인사 | 승리의 여신: 니케",
+          "publishedAt": "2027-01-01T05:00:38Z",
+          "duration": 508,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "ugJtt3wqzHE",
@@ -56176,5 +56225,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T15:30:41.261Z"
+  "updatedAt": "2027-01-01T08:00:26.691Z"
 }
