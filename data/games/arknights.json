@@ -6549,6 +6549,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "TxcjV6ZCuC4": {
+        "title": "Arknights EP - What an Electromagnetic Night",
+        "publishedAt": "2027-01-01T08:00:34Z",
+        "duration": 197,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -18086,6 +18094,27 @@
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "TxcjV6ZCuC4",
+        "title": "Arknights EP - What an Electromagnetic Night",
+        "publishedAt": "2027-01-01T08:00:34Z",
+        "duration": 197,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "0IrOxYT4SOU",
+          "title": "「What an Electromagnetic Night」Mackenzie Sol",
+          "publishedAt": "2027-01-01T07:58:23Z",
+          "duration": 197,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "sKXrNzSaNhc",
@@ -38561,5 +38590,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T08:00:27.748Z"
+  "updatedAt": "2027-01-01T08:30:46.440Z"
 }
