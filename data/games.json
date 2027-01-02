@@ -94,6 +94,18 @@
       "cover": "vD0ghiulGaY"
     },
     {
+      "slug": "endfield",
+      "name": "Arknights: Endfield",
+      "languages": [
+        "jp",
+        "kr",
+        "cn"
+      ],
+      "pairCount": 428,
+      "latest": "2027-01-02T04:00:30Z",
+      "cover": "yfgJOoHzAFo"
+    },
+    {
       "slug": "ananta",
       "name": "Ananta",
       "languages": [
@@ -114,5 +126,5 @@
       "cover": "wI83Kexa6UU"
     }
   ],
-  "updatedAt": "2026-12-12T13:07:04.943Z"
+  "updatedAt": "2027-01-02T07:33:34.165Z"
 }

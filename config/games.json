@@ -78,6 +78,15 @@
                 "kr": "@Arknights_KR_Official"
             }
         }, {
+            "slug": "endfield",
+            "name": "Arknights: Endfield",
+            "picture": "@arknightsendfieldEN",
+            "voice": {
+                "jp": "@arknightsendfieldJP",
+                "kr": "@arknightsendfieldKR",
+                "cn": "@arknightsendfieldCHT"
+            }
+        }, {
             "slug": "ananta",
             "name": "Ananta",
             "picture": "@Ananta_Game",
