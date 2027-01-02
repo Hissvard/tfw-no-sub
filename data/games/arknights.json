@@ -6469,6 +6469,94 @@
         "short": false,
         "maxres": false,
         "captions": false
+      },
+      "RUCeaI4JHT0": {
+        "title": "Arknights Animation PV - Bolívar Diagnosed",
+        "publishedAt": "2026-12-14T09:00:09Z",
+        "duration": 16,
+        "captions": false,
+        "maxres": true,
+        "short": false
+      },
+      "a0EBZSXFCdM": {
+        "title": "[Arknights X My Little Pony] Collaboration Official Trailer",
+        "publishedAt": "2026-12-15T09:00:23Z",
+        "duration": 95,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "Oduro5RJ0Yk": {
+        "title": "Arknights Official Trailer - Bolívar Diagnosed",
+        "publishedAt": "2026-12-16T09:00:05Z",
+        "duration": 138,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "y96y0uwzXsY": {
+        "title": "Arknights EP - Conflicted Remedy",
+        "publishedAt": "2026-12-19T09:00:28Z",
+        "duration": 220,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "JwmIRZAW1VQ": {
+        "title": "Arknights Official Trailer - The Black Flow of the Drowning Seekers",
+        "publishedAt": "2026-12-21T09:00:13Z",
+        "duration": 108,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "hR-F3VS-S_U": {
+        "title": "Arknights Special PV - A Wish of Delicate Grace",
+        "publishedAt": "2026-12-24T09:13:16Z",
+        "duration": 116,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "XMIcjXafBa8": {
+        "title": "Arknights Animation PV - Act or Die",
+        "publishedAt": "2026-12-24T09:00:14Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "flHo2grskN0": {
+        "title": "Arknights EP - Slowly Flow, Hearthlight Glow",
+        "publishedAt": "2026-12-25T09:00:03Z",
+        "duration": 210,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "ccWuso0MoVo": {
+        "title": "Arknights - Black Flow: Survival",
+        "publishedAt": "2026-12-28T07:00:01Z",
+        "duration": 188,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "sKXrNzSaNhc": {
+        "title": "Arknights EP - Play Time",
+        "publishedAt": "2026-12-31T08:00:33Z",
+        "duration": 204,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "TxcjV6ZCuC4": {
+        "title": "Arknights EP - What an Electromagnetic Night",
+        "publishedAt": "2027-01-01T08:00:34Z",
+        "duration": 197,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11811,6 +11899,72 @@
           "title": "アークナイツ「危機契約#5」イベントPV",
           "publishedAt": "2026-12-09T09:00:20Z",
           "duration": 105,
+          "captions": false
+        },
+        "Kqy9C9sLZYU": {
+          "title": "アークナイツ「密林の腫瘍」アニメPV",
+          "publishedAt": "2026-12-14T08:55:10Z",
+          "duration": 16,
+          "captions": false
+        },
+        "tfy0PUz89hI": {
+          "title": "アークナイツ × マイリトルポニー コラボPV",
+          "publishedAt": "2026-12-15T09:00:15Z",
+          "duration": 93,
+          "captions": false
+        },
+        "sXLHq0d1jyk": {
+          "title": "アークナイツ「密林の腫瘍」イベントPV",
+          "publishedAt": "2026-12-16T09:00:15Z",
+          "duration": 139,
+          "captions": false
+        },
+        "H_sM4_XtK34": {
+          "title": "「Complicated Remedy」Monster Siren Records",
+          "publishedAt": "2026-12-19T09:00:02Z",
+          "duration": 220,
+          "captions": false
+        },
+        "4YCj_PByZbw": {
+          "title": "アークナイツ「堕落者の黒流樹海」イベントPV",
+          "publishedAt": "2026-12-21T09:00:36Z",
+          "duration": 108,
+          "captions": false
+        },
+        "j_mNytiyxjk": {
+          "title": "アークナイツ「玲瓏たる願い」スペシャル記念PV",
+          "publishedAt": "2026-12-23T12:29:43Z",
+          "duration": 115,
+          "captions": false
+        },
+        "VLnrKg224Ak": {
+          "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
+          "publishedAt": "2026-12-24T10:32:29Z",
+          "duration": 16,
+          "captions": false
+        },
+        "8ou44o3Kt_U": {
+          "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
+          "publishedAt": "2026-12-25T08:58:55Z",
+          "duration": 210,
+          "captions": false
+        },
+        "STA0GRKqGF8": {
+          "title": "アークナイツ特別PV「黒流樹海：生還者の記録」",
+          "publishedAt": "2026-12-28T07:00:31Z",
+          "duration": 188,
+          "captions": false
+        },
+        "shUwRBG85RM": {
+          "title": "「Play Time」Megan Colton",
+          "publishedAt": "2026-12-31T08:00:06Z",
+          "duration": 204,
+          "captions": false
+        },
+        "0IrOxYT4SOU": {
+          "title": "「What an Electromagnetic Night」Mackenzie Sol",
+          "publishedAt": "2027-01-01T07:58:23Z",
+          "duration": 197,
           "captions": false
         }
       },
@@ -17856,12 +18010,415 @@
           "publishedAt": "2026-12-09T09:02:35Z",
           "duration": 104,
           "captions": false
+        },
+        "_eqrnIR3bEg": {
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 애니메이션 PV",
+          "publishedAt": "2026-12-14T09:04:41Z",
+          "duration": 16,
+          "captions": false
+        },
+        "sA5CDlFs7Ks": {
+          "title": "[AGF 2026] 요스타 '명일방주' 부스 현장 스케치 영상",
+          "publishedAt": "2026-12-14T10:14:37Z",
+          "duration": 100,
+          "captions": false
+        },
+        "olfTWS-DXF8": {
+          "title": "명일방주 신규 오퍼레이터 '아프리사' 등장!",
+          "publishedAt": "2026-12-15T03:06:35Z",
+          "duration": 25,
+          "captions": false
+        },
+        "8pLg7wDDerM": {
+          "title": "[명일방주 X 마이 리틀 포니] 콜라보 이벤트 '우정은 마법' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-15T09:04:09Z",
+          "duration": 95,
+          "captions": false
+        },
+        "AXOg9IscPOA": {
+          "title": "신상 컬렉션 '여명의 찬가(프라마닉스 더 프레리타)' 공개!",
+          "publishedAt": "2026-12-16T06:04:59Z",
+          "duration": 31,
+          "captions": false
+        },
+        "OCfp-WAUJ74": {
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-16T09:02:05Z",
+          "duration": 139,
+          "captions": false
+        },
+        "siTvQfZPsvo": {
+          "title": "명일방주 EP - Conflicted Remedy",
+          "publishedAt": "2026-12-19T09:20:09Z",
+          "duration": 220,
+          "captions": true
+        },
+        "31riMr-Irlo": {
+          "title": "[통합 전략] '침몰자의 블랙 플로우' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-21T09:12:18Z",
+          "duration": 108,
+          "captions": false
+        },
+        "l4NVKrLMpXk": {
+          "title": "명일방주 기간 한정 이벤트 '영롱한 소원' PV",
+          "publishedAt": "2026-12-23T12:32:14Z",
+          "duration": 116,
+          "captions": false
+        },
+        "e7yNaNsjO8A": {
+          "title": "명일방주 재개방 SideStory '붉게 물든 벨벳' 애니메이션 PV",
+          "publishedAt": "2026-12-24T09:01:00Z",
+          "duration": 16,
+          "captions": false
+        },
+        "cSEFdecIkfo": {
+          "title": "명일방주 EP - Slowly Flow, Hearthlight Glow",
+          "publishedAt": "2026-12-25T09:01:36Z",
+          "duration": 210,
+          "captions": true
+        },
+        "gj8YFc0F8rE": {
+          "title": "명일방주 특별 PV [블랙 플로우: 생존 실록]",
+          "publishedAt": "2026-12-28T07:04:42Z",
+          "duration": 188,
+          "captions": false
+        },
+        "d9YSwdSJKwI": {
+          "title": "명일방주 EP - Play Time",
+          "publishedAt": "2026-12-31T08:02:48Z",
+          "duration": 204,
+          "captions": true
+        },
+        "n26iCLkoJLM": {
+          "title": "명일방주 EP - What an Electromagnetic Night",
+          "publishedAt": "2027-01-01T08:23:17Z",
+          "duration": 197,
+          "captions": true
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "TxcjV6ZCuC4",
+        "title": "Arknights EP - What an Electromagnetic Night",
+        "publishedAt": "2027-01-01T08:00:34Z",
+        "duration": 197,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "0IrOxYT4SOU",
+          "title": "「What an Electromagnetic Night」Mackenzie Sol",
+          "publishedAt": "2027-01-01T07:58:23Z",
+          "duration": 197,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "n26iCLkoJLM",
+          "title": "명일방주 EP - What an Electromagnetic Night",
+          "publishedAt": "2027-01-01T08:23:17Z",
+          "duration": 197,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "sKXrNzSaNhc",
+        "title": "Arknights EP - Play Time",
+        "publishedAt": "2026-12-31T08:00:33Z",
+        "duration": 204,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "shUwRBG85RM",
+          "title": "「Play Time」Megan Colton",
+          "publishedAt": "2026-12-31T08:00:06Z",
+          "duration": 204,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "d9YSwdSJKwI",
+          "title": "명일방주 EP - Play Time",
+          "publishedAt": "2026-12-31T08:02:48Z",
+          "duration": 204,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "ccWuso0MoVo",
+        "title": "Arknights - Black Flow: Survival",
+        "publishedAt": "2026-12-28T07:00:01Z",
+        "duration": 188,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "STA0GRKqGF8",
+          "title": "アークナイツ特別PV「黒流樹海：生還者の記録」",
+          "publishedAt": "2026-12-28T07:00:31Z",
+          "duration": 188,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "gj8YFc0F8rE",
+          "title": "명일방주 특별 PV [블랙 플로우: 생존 실록]",
+          "publishedAt": "2026-12-28T07:04:42Z",
+          "duration": 188,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "flHo2grskN0",
+        "title": "Arknights EP - Slowly Flow, Hearthlight Glow",
+        "publishedAt": "2026-12-25T09:00:03Z",
+        "duration": 210,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "8ou44o3Kt_U",
+          "title": "「Slowly Flow, Hearthlight Glow」Bonzie",
+          "publishedAt": "2026-12-25T08:58:55Z",
+          "duration": 210,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "cSEFdecIkfo",
+          "title": "명일방주 EP - Slowly Flow, Hearthlight Glow",
+          "publishedAt": "2026-12-25T09:01:36Z",
+          "duration": 210,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "hR-F3VS-S_U",
+        "title": "Arknights Special PV - A Wish of Delicate Grace",
+        "publishedAt": "2026-12-24T09:13:16Z",
+        "duration": 116,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "j_mNytiyxjk",
+          "title": "アークナイツ「玲瓏たる願い」スペシャル記念PV",
+          "publishedAt": "2026-12-23T12:29:43Z",
+          "duration": 115,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "l4NVKrLMpXk",
+          "title": "명일방주 기간 한정 이벤트 '영롱한 소원' PV",
+          "publishedAt": "2026-12-23T12:32:14Z",
+          "duration": 116,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "XMIcjXafBa8",
+        "title": "Arknights Animation PV - Act or Die",
+        "publishedAt": "2026-12-24T09:00:14Z",
+        "duration": 16,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "VLnrKg224Ak",
+          "title": "アークナイツ 復刻「緋染めのビロード」アニメPV",
+          "publishedAt": "2026-12-24T10:32:29Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "e7yNaNsjO8A",
+          "title": "명일방주 재개방 SideStory '붉게 물든 벨벳' 애니메이션 PV",
+          "publishedAt": "2026-12-24T09:01:00Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "JwmIRZAW1VQ",
+        "title": "Arknights Official Trailer - The Black Flow of the Drowning Seekers",
+        "publishedAt": "2026-12-21T09:00:13Z",
+        "duration": 108,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "4YCj_PByZbw",
+          "title": "アークナイツ「堕落者の黒流樹海」イベントPV",
+          "publishedAt": "2026-12-21T09:00:36Z",
+          "duration": 108,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "31riMr-Irlo",
+          "title": "[통합 전략] '침몰자의 블랙 플로우' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-21T09:12:18Z",
+          "duration": 108,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "y96y0uwzXsY",
+        "title": "Arknights EP - Conflicted Remedy",
+        "publishedAt": "2026-12-19T09:00:28Z",
+        "duration": 220,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "H_sM4_XtK34",
+          "title": "「Complicated Remedy」Monster Siren Records",
+          "publishedAt": "2026-12-19T09:00:02Z",
+          "duration": 220,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "siTvQfZPsvo",
+          "title": "명일방주 EP - Conflicted Remedy",
+          "publishedAt": "2026-12-19T09:20:09Z",
+          "duration": 220,
+          "captions": true,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "Oduro5RJ0Yk",
+        "title": "Arknights Official Trailer - Bolívar Diagnosed",
+        "publishedAt": "2026-12-16T09:00:05Z",
+        "duration": 138,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "sXLHq0d1jyk",
+          "title": "アークナイツ「密林の腫瘍」イベントPV",
+          "publishedAt": "2026-12-16T09:00:15Z",
+          "duration": 139,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "OCfp-WAUJ74",
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-16T09:02:05Z",
+          "duration": 139,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "a0EBZSXFCdM",
+        "title": "[Arknights X My Little Pony] Collaboration Official Trailer",
+        "publishedAt": "2026-12-15T09:00:23Z",
+        "duration": 95,
+        "captions": false,
+        "short": false,
+        "maxres": false
+      },
+      "voices": {
+        "jp": {
+          "id": "tfy0PUz89hI",
+          "title": "アークナイツ × マイリトルポニー コラボPV",
+          "publishedAt": "2026-12-15T09:00:15Z",
+          "duration": 93,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "8pLg7wDDerM",
+          "title": "[명일방주 X 마이 리틀 포니] 콜라보 이벤트 '우정은 마법' 메인 트레일러(PV)",
+          "publishedAt": "2026-12-15T09:04:09Z",
+          "duration": 95,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "RUCeaI4JHT0",
+        "title": "Arknights Animation PV - Bolívar Diagnosed",
+        "publishedAt": "2026-12-14T09:00:09Z",
+        "duration": 16,
+        "captions": false,
+        "maxres": true,
+        "short": false
+      },
+      "voices": {
+        "jp": {
+          "id": "Kqy9C9sLZYU",
+          "title": "アークナイツ「密林の腫瘍」アニメPV",
+          "publishedAt": "2026-12-14T08:55:10Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "_eqrnIR3bEg",
+          "title": "명일방주 스토리 모음집 '밀림의 화근' 애니메이션 PV",
+          "publishedAt": "2026-12-14T09:04:41Z",
+          "duration": 16,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "vD0ghiulGaY",
@@ -38047,5 +38604,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T22:27:12.739Z"
+  "updatedAt": "2027-01-01T09:00:23.080Z"
 }
