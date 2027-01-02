@@ -7604,6 +7604,14 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "rsTwGJw-q2U": {
+        "title": "Costume Introduction - Drake: Great Villain - Demon Lord | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2027-01-02T09:00:35Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
       }
     },
     "voices": {
@@ -13732,6 +13740,12 @@
           "title": "『勝利の女神：NIKKE』開発陣より・謹賀新年ご挨拶 2027 | 勝利の女神：NIKKE",
           "publishedAt": "2027-01-01T05:01:49Z",
           "duration": 508,
+          "captions": false
+        },
+        "3M3kplESJBY": {
+          "title": "コスチューム紹介 - ドレイク：グレイトヴィラン(Drake: Great Villain) - デーモンロード | 勝利の女神：NIKKE",
+          "publishedAt": "2027-01-02T09:00:25Z",
+          "duration": 10,
           "captions": false
         }
       },
@@ -20551,6 +20565,12 @@
           "publishedAt": "2027-01-01T05:00:38Z",
           "duration": 508,
           "captions": false
+        },
+        "qKTO5Rp5FGY": {
+          "title": "NIKKE 코스튬 소개 - 드레이크 : 그레이트 빌런(Drake: Great Villain) | 승리의 여신: 니케",
+          "publishedAt": "2027-01-02T09:00:32Z",
+          "duration": 10,
+          "captions": false
         }
       },
       "cn": {
@@ -25707,12 +25727,55 @@
           "publishedAt": "2026-12-31T15:05:24Z",
           "duration": 249,
           "captions": false
+        },
+        "jz1LTClT7iU": {
+          "title": "【時裝登場 - 德雷克：終極反派】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2027-01-02T09:05:16Z",
+          "duration": 10,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "rsTwGJw-q2U",
+        "title": "Costume Introduction - Drake: Great Villain - Demon Lord | GODDESS OF VICTORY: NIKKE",
+        "publishedAt": "2027-01-02T09:00:35Z",
+        "duration": 10,
+        "captions": false,
+        "short": true,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "3M3kplESJBY",
+          "title": "コスチューム紹介 - ドレイク：グレイトヴィラン(Drake: Great Villain) - デーモンロード | 勝利の女神：NIKKE",
+          "publishedAt": "2027-01-02T09:00:25Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "qKTO5Rp5FGY",
+          "title": "NIKKE 코스튬 소개 - 드레이크 : 그레이트 빌런(Drake: Great Villain) | 승리의 여신: 니케",
+          "publishedAt": "2027-01-02T09:00:32Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "jz1LTClT7iU",
+          "title": "【時裝登場 - 德雷克：終極反派】｜勝利女神 : 妮姬｜請從背後，看見真實的我",
+          "publishedAt": "2027-01-02T09:05:16Z",
+          "duration": 10,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "DkTw2KgM-ww",
@@ -56225,5 +56288,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T08:00:26.691Z"
+  "updatedAt": "2027-01-02T09:30:16.772Z"
 }
