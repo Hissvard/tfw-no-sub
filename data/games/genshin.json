@@ -19436,6 +19436,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "_kqt20fnwFE": {
+        "title": "Cutscene Animation: \"Matrix of Eternally Transcendent Algorithms\" | Genshin Impact #TeyvatVSPhanes",
+        "publishedAt": "2027-01-02T04:00:03Z",
+        "duration": 201,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35753,6 +35761,12 @@
           "publishedAt": "2027-01-01T10:00:13Z",
           "duration": 215,
           "captions": true
+        },
+        "Nx8PZz2t4Ow": {
+          "title": "【原神】ストーリームービー「永久超越統制マトリックス」",
+          "publishedAt": "2027-01-02T04:00:22Z",
+          "duration": 201,
+          "captions": true
         }
       },
       "kr": {
@@ -50413,6 +50427,12 @@
           "publishedAt": "2027-01-01T10:00:06Z",
           "duration": 215,
           "captions": true
+        },
+        "p-bL5ODFaow": {
+          "title": "원신 | 애니메이션 컷신-「메타트론」",
+          "publishedAt": "2027-01-02T04:00:01Z",
+          "duration": 201,
+          "captions": true
         }
       },
       "cn": {
@@ -53793,12 +53813,55 @@
           "publishedAt": "2027-01-01T10:00:28Z",
           "duration": 215,
           "captions": false
+        },
+        "bpHf4yWKTmc": {
+          "title": "《原神》过场动画-「永恒超验统辖矩阵」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-02T04:00:20Z",
+          "duration": 201,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "_kqt20fnwFE",
+        "title": "Cutscene Animation: \"Matrix of Eternally Transcendent Algorithms\" | Genshin Impact #TeyvatVSPhanes",
+        "publishedAt": "2027-01-02T04:00:03Z",
+        "duration": 201,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Nx8PZz2t4Ow",
+          "title": "【原神】ストーリームービー「永久超越統制マトリックス」",
+          "publishedAt": "2027-01-02T04:00:22Z",
+          "duration": 201,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "p-bL5ODFaow",
+          "title": "원신 | 애니메이션 컷신-「메타트론」",
+          "publishedAt": "2027-01-02T04:00:01Z",
+          "duration": 201,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "bpHf4yWKTmc",
+          "title": "《原神》过场动画-「永恒超验统辖矩阵」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-02T04:00:20Z",
+          "duration": 201,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "UfqaEs4_6T0",
@@ -124940,5 +125003,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T10:30:18.722Z"
+  "updatedAt": "2027-01-02T08:00:19.952Z"
 }

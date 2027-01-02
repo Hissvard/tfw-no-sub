@@ -8,9 +8,9 @@
         "cn",
         "kr"
       ],
-      "pairCount": 737,
-      "latest": "2027-01-01T05:00:24Z",
-      "cover": "W620bRo9-3k"
+      "pairCount": 739,
+      "latest": "2027-01-02T06:00:05Z",
+      "cover": "JMxkhlcaHf4"
     },
     {
       "slug": "nte",
@@ -55,9 +55,9 @@
         "kr",
         "cn"
       ],
-      "pairCount": 2324,
-      "latest": "2027-01-01T10:00:24Z",
-      "cover": "UfqaEs4_6T0"
+      "pairCount": 2325,
+      "latest": "2027-01-02T04:00:03Z",
+      "cover": "_kqt20fnwFE"
     },
     {
       "slug": "czn",
@@ -121,10 +121,10 @@
       "languages": [
         "jp"
       ],
-      "pairCount": 55,
-      "latest": "2026-12-14T02:00:17Z",
-      "cover": "RQ8gPbNV74k"
+      "pairCount": 56,
+      "latest": "2027-01-02T03:00:14Z",
+      "cover": "Vhm2PCC8IAQ"
     }
   ],
-  "updatedAt": "2027-01-02T07:33:34.165Z"
+  "updatedAt": "2027-01-02T08:00:24.256Z"
 }

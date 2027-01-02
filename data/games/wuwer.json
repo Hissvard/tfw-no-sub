@@ -6460,6 +6460,22 @@
         "captions": false,
         "short": false,
         "maxres": true
+      },
+      "JMxkhlcaHf4": {
+        "title": "Wuthering Waves Story Cinematics | Twilight of the Past",
+        "publishedAt": "2027-01-02T06:00:05Z",
+        "duration": 355,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "eGRf2hBAM8U": {
+        "title": "Wuthering Waves Story Cinematics | A Heart Born of a Lie",
+        "publishedAt": "2027-01-02T05:00:32Z",
+        "duration": 151,
+        "captions": false,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -11791,6 +11807,18 @@
           "publishedAt": "2027-01-01T04:00:33Z",
           "duration": 116,
           "captions": false
+        },
+        "PeO_OyJ-NRc": {
+          "title": "『鳴潮』カットシーン｜過ぎし日の黄昏",
+          "publishedAt": "2027-01-02T06:00:01Z",
+          "duration": 355,
+          "captions": false
+        },
+        "rGY55jt34Tc": {
+          "title": "『鳴潮』カットシーン｜嘘から生まれた心臓",
+          "publishedAt": "2027-01-02T05:00:32Z",
+          "duration": 151,
+          "captions": false
         }
       },
       "cn": {
@@ -16670,6 +16698,18 @@
           "title": "《鳴潮》劇情動畫 | 失焦的舊夢",
           "publishedAt": "2027-01-01T04:00:30Z",
           "duration": 116,
+          "captions": false
+        },
+        "NFzpNNRtP3k": {
+          "title": "《鳴潮》過場動畫 | 舊日的黃昏",
+          "publishedAt": "2027-01-02T06:00:38Z",
+          "duration": 355,
+          "captions": false
+        },
+        "CyPyvZ9MxbY": {
+          "title": "《鳴潮》劇情動畫 | 謊言誕生的心臟",
+          "publishedAt": "2027-01-02T05:00:08Z",
+          "duration": 151,
           "captions": false
         }
       },
@@ -21857,12 +21897,98 @@
           "publishedAt": "2027-01-01T04:00:14Z",
           "duration": 115,
           "captions": false
+        },
+        "dOmLZsiG4AE": {
+          "title": "『명조:워더링 웨이브』 스토리 컷신 | 지난날의 노을빛",
+          "publishedAt": "2027-01-02T06:00:23Z",
+          "duration": 355,
+          "captions": false
+        },
+        "3PEDuL79Kn8": {
+          "title": "『명조:워더링 웨이브』스토리 애니메이션 | 거짓이 태어나는 심장",
+          "publishedAt": "2027-01-02T05:00:29Z",
+          "duration": 151,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "JMxkhlcaHf4",
+        "title": "Wuthering Waves Story Cinematics | Twilight of the Past",
+        "publishedAt": "2027-01-02T06:00:05Z",
+        "duration": 355,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "PeO_OyJ-NRc",
+          "title": "『鳴潮』カットシーン｜過ぎし日の黄昏",
+          "publishedAt": "2027-01-02T06:00:01Z",
+          "duration": 355,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "NFzpNNRtP3k",
+          "title": "《鳴潮》過場動畫 | 舊日的黃昏",
+          "publishedAt": "2027-01-02T06:00:38Z",
+          "duration": 355,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "dOmLZsiG4AE",
+          "title": "『명조:워더링 웨이브』 스토리 컷신 | 지난날의 노을빛",
+          "publishedAt": "2027-01-02T06:00:23Z",
+          "duration": 355,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
+    {
+      "picture": {
+        "id": "eGRf2hBAM8U",
+        "title": "Wuthering Waves Story Cinematics | A Heart Born of a Lie",
+        "publishedAt": "2027-01-02T05:00:32Z",
+        "duration": 151,
+        "captions": false,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "rGY55jt34Tc",
+          "title": "『鳴潮』カットシーン｜嘘から生まれた心臓",
+          "publishedAt": "2027-01-02T05:00:32Z",
+          "duration": 151,
+          "captions": false,
+          "offset": 0
+        },
+        "cn": {
+          "id": "CyPyvZ9MxbY",
+          "title": "《鳴潮》劇情動畫 | 謊言誕生的心臟",
+          "publishedAt": "2027-01-02T05:00:08Z",
+          "duration": 151,
+          "captions": false,
+          "offset": 0
+        },
+        "kr": {
+          "id": "3PEDuL79Kn8",
+          "title": "『명조:워더링 웨이브』스토리 애니메이션 | 거짓이 태어나는 심장",
+          "publishedAt": "2027-01-02T05:00:29Z",
+          "duration": 151,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "W620bRo9-3k",
@@ -48333,5 +48459,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T08:00:14.377Z"
+  "updatedAt": "2027-01-02T08:00:11.202Z"
 }
