@@ -19444,6 +19444,14 @@
         "captions": true,
         "short": false,
         "maxres": true
+      },
+      "iNqNk1nWeYw": {
+        "title": "Cutscene Animation: \"Here Falls a God\" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2027-01-02T10:00:35Z",
+        "duration": 288,
+        "captions": true,
+        "short": false,
+        "maxres": true
       }
     },
     "voices": {
@@ -35767,6 +35775,12 @@
           "publishedAt": "2027-01-02T04:00:22Z",
           "duration": 201,
           "captions": true
+        },
+        "Bmeqwh2E4JY": {
+          "title": "【原神】ストーリームービー「ここで神を射落とす」",
+          "publishedAt": "2027-01-02T10:00:30Z",
+          "duration": 288,
+          "captions": true
         }
       },
       "kr": {
@@ -50433,6 +50447,12 @@
           "publishedAt": "2027-01-02T04:00:01Z",
           "duration": 201,
           "captions": true
+        },
+        "yKOWHFr77Ao": {
+          "title": "원신 | 애니메이션 컷신-「이곳에서 신을 꿰뚫으리」",
+          "publishedAt": "2027-01-02T10:00:12Z",
+          "duration": 288,
+          "captions": true
         }
       },
       "cn": {
@@ -53819,12 +53839,55 @@
           "publishedAt": "2027-01-02T04:00:20Z",
           "duration": 201,
           "captions": false
+        },
+        "QOvclhDSfE8": {
+          "title": "《原神》过场动画-「于此击落神明」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-02T10:00:19Z",
+          "duration": 288,
+          "captions": false
         }
       }
     }
   },
   "unavailable": [],
   "pairs": [
+    {
+      "picture": {
+        "id": "iNqNk1nWeYw",
+        "title": "Cutscene Animation: \"Here Falls a God\" | Genshin Impact #TeyvatVSPhanes #TeamCryoArchon",
+        "publishedAt": "2027-01-02T10:00:35Z",
+        "duration": 288,
+        "captions": true,
+        "short": false,
+        "maxres": true
+      },
+      "voices": {
+        "jp": {
+          "id": "Bmeqwh2E4JY",
+          "title": "【原神】ストーリームービー「ここで神を射落とす」",
+          "publishedAt": "2027-01-02T10:00:30Z",
+          "duration": 288,
+          "captions": true,
+          "offset": 0
+        },
+        "kr": {
+          "id": "yKOWHFr77Ao",
+          "title": "원신 | 애니메이션 컷신-「이곳에서 신을 꿰뚫으리」",
+          "publishedAt": "2027-01-02T10:00:12Z",
+          "duration": 288,
+          "captions": true,
+          "offset": 0
+        },
+        "cn": {
+          "id": "QOvclhDSfE8",
+          "title": "《原神》过场动画-「于此击落神明」#原神 #提瓦特vs法涅斯 #GenshinImpact #TeyvatVSPhanes #TeamCryoArchon",
+          "publishedAt": "2027-01-02T10:00:19Z",
+          "duration": 288,
+          "captions": false,
+          "offset": 0
+        }
+      }
+    },
     {
       "picture": {
         "id": "_kqt20fnwFE",
@@ -125003,5 +125066,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T08:00:19.952Z"
+  "updatedAt": "2027-01-02T10:30:19.779Z"
 }
